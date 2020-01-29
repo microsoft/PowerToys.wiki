@@ -1,1 +1,1 @@
-Welcome to the PowerToys wiki!
+Testing out if wiki could be a good spot for specs :)
