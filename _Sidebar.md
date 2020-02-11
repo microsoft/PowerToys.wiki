@@ -8,6 +8,7 @@
 ## Working on
 
 - [Keyboard Manager](./specs/KeyboardManager.md)
+- Launcher (coming soon)
 
 ## System knowledge
 
