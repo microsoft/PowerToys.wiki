@@ -60,7 +60,7 @@ To use this PowerToy, a user will:
 - Release the left mouse button over the new app to kill it.
 - Once they are done with the utility, user closes the terminate window to exit.
 
-![Terminate](./specs/images/terminate/Terminate%20Blurred.png "Terminate")
+![Terminate](./images/specs/terminate/Terminate%20Blurred.png "Terminate")
 
 - Keyboard shortcut
   - Alt + Shift + X
