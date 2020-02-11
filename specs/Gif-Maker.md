@@ -1,6 +1,6 @@
 # GIF Maker Spec
 
-![Terminate](../images/Logo.jpg "Power Toys")
+<img align="right" width="200" src="./images/Logo.jpg" />
 
 - **What is it:** Users can record their screen and turn the recording into a GIF.
 - **Authors:** Benjamin Leverette and Prudence Phillips
