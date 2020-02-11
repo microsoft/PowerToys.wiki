@@ -5,7 +5,7 @@
 - [Terminate](./specs/Terminate%20Spec.md)
 - [GIF Maker](./specs/Gif-Maker.md)
 
-## PowerToys we are working on
+## Working on
 
 - [Keyboard Manager](./specs/KeyboardManager.md)
 
