@@ -1,9 +1,10 @@
+# Keyboard manager
+
 <img align="right" width="200" src="./images/Logo.jpg" />
 
 - **What is it:** Users can remap their keys 
 - **Authors:** Sakariya Ahmed
 - **Spec Status:** Draft
-
 
 # 1. Overview
 
@@ -246,21 +247,19 @@ A brief survey was sent to the Windows Developer community during the planning s
 ### 4.6 Detecting Shortcut Key Presses
 ![alt text][ui_editshortcuts2] 
 
-[cross]: ./images/keymanager/icon-cross.png "Does not do"
-[check]: ./images/keymanager/icon-check.png "Feature"
-[karabiner_landing]: ./images/keymanager/karabiner_landingpage.png "Karabiner landing page"
-[karabiner_complex]: ./images/keymanager/karabiner_complexmodifications.png "Karabiner complex settings"
-[ahk_documentation]: ./images/keymanager/autohotkey_landingpage.png "AutoHotKey landing page"
-[sharpkey_landing]: ./images/keymanager/sharpkeys_landingpage.png "SharpKeys landing page"
-[sharpkey_setting]: ./images/keymanager/sharpkeys_selectkey.png "SharpKeys detecting key settings"
-[PowerToys_Logo]: ./images/keymanager/PowerToys_Logo.png "PowerToys Logo"
-[ui_Main]: ./images/keymanager/UI_mainsettings.png "Settings Landing page "
-[ui_main2]: ./images/keymanager/UI_mainsettings2.png "Settings Landing page continued"
-[ui_remap1]: ./images/keymanager/UI_remapsettings.png "Remapping Keys"
-[ui_remap2]: ./images/keymanager/UI_remapsettings2.png "Drop down "
-[ui_remap3]: ./images/keymanager/UI_remapsettings3.png "Remapping key pop up"
+[cross]: ./images/specs/keymanager/icon-cross.png "Does not do"
+[check]: ./images/specs/keymanager/icon-check.png "Feature"
+[karabiner_landing]: ./images/specs/keymanager/karabiner_landingpage.png "Karabiner landing page"
+[karabiner_complex]: ./images/specs/keymanager/karabiner_complexmodifications.png "Karabiner complex settings"
+[ahk_documentation]: ./images/specs/keymanager/autohotkey_landingpage.png "AutoHotKey landing page"
+[sharpkey_landing]: ./images/specs/keymanager/sharpkeys_landingpage.png "SharpKeys landing page"
+[sharpkey_setting]: ./images/specs/keymanager/sharpkeys_selectkey.png "SharpKeys detecting key settings"
+[PowerToys_Logo]: ./images/specs/keymanager/PowerToys_Logo.png "PowerToys Logo"
+[ui_Main]: ./images/specs/keymanager/UI_mainsettings.png "Settings Landing page "
+[ui_main2]: ./images/specs/keymanager/UI_mainsettings2.png "Settings Landing page continued"
+[ui_remap1]: ./images/specs/keymanager/UI_remapsettings.png "Remapping Keys"
+[ui_remap2]: ./images/specs/keymanager/UI_remapsettings2.png "Drop down "
+[ui_remap3]: ./images/specs/keymanager/UI_remapsettings3.png "Remapping key pop up"
 [ui_editshortcuts1]: ./images/keymanager/UI_editshortcut.png "Edit Shortcuts Settings"
-[ui_editshortcuts2]: ./images/keymanager/UI_editshortcut2.png "Edit Shortcuts key pop up"
-[winlogo]: ./images/keymanager/winkey.png 
-
-
+[ui_editshortcuts2]: ./images/specs/keymanager/UI_editshortcut2.png "Edit Shortcuts key pop up"
+[winlogo]: ./images/specs/keymanager/winkey.png 
