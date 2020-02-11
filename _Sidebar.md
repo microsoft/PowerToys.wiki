@@ -14,7 +14,7 @@
 - [PowerToys Settings](./specs/PowerToys-fancyzones.md)
 - [PowerToys shared hooks](./specs/Shared-hooks.md)
 
-## Done
+## Shipping
 
 - [FancyZones](./specs/PowerToys-fancyzones.md)
 - [PowerRename](./specs/PowerRename.md)
