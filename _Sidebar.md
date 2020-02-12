@@ -7,7 +7,7 @@
 
 ## Working on
 
-- [Keyboard Manager](./specs/KeyboardManager.md)
+- [Keyboard Manager](https://github.com/microsoft/PowerToys/wiki/Keyboard-Manager)
 - Launcher (coming soon)
 
 ## System knowledge
