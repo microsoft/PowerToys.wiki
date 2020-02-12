@@ -17,5 +17,10 @@
 
 ## Shipping
 
-- [FancyZones](./specs/PowerToys-fancyzones.md)
 - [PowerRename](https://github.com/microsoft/PowerToys/wiki/PowerRename)
+
+### FancyZones
+
+- [Deep Dive](https://github.com/microsoft/PowerToys/wiki/Fancy-Zones-deep-dive)
+
+
