@@ -7,6 +7,7 @@
 
 ## Working on
 
+- v1.0 strategy (coming soon, in PR)
 - [Keyboard Manager](https://github.com/microsoft/PowerToys/wiki/Keyboard-Manager)
 - Launcher (coming soon)
 
