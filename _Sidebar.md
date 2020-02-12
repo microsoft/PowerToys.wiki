@@ -3,7 +3,7 @@
 ## Planning
 
 - [Terminate](https://github.com/microsoft/PowerToys/wiki/Terminate-Spec)
-- [GIF Maker](./specs/Gif-Maker.md)
+- [GIF Maker](https://github.com/microsoft/PowerToys/wiki/Gif-Maker)
 
 ## Working on
 
