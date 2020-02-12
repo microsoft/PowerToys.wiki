@@ -18,4 +18,4 @@
 ## Shipping
 
 - [FancyZones](./specs/PowerToys-fancyzones.md)
-- [PowerRename](./specs/PowerRename.md)
+- [PowerRename](https://github.com/microsoft/PowerToys/wiki/PowerRename)
