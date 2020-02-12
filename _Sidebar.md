@@ -12,7 +12,7 @@
 
 ## System knowledge
 
-- [PowerToys Settings](./specs/PowerToys-fancyzones.md)
+- [PowerToys Settings](https://github.com/microsoft/PowerToys/wiki/PowerToys-settings)
 - [PowerToys shared hooks](./specs/Shared-hooks.md)
 
 ## Shipping
