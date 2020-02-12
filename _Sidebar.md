@@ -1,5 +1,3 @@
-# Specs
-
 ## Planning
 
 - [Terminate](https://github.com/microsoft/PowerToys/wiki/Terminate-Spec)
@@ -13,15 +11,12 @@
 
 ## System knowledge
 
-- [PowerToys Settings](https://github.com/microsoft/PowerToys/wiki/PowerToys-settings)
-- [PowerToys shared hooks](./specs/Shared-hooks.md)
+- [Dev Docs](https://github.com/microsoft/PowerToys/tree/master/doc/devdocs)
 
-## Shipping
+## Shipped utilities 
 
 - [PowerRename](https://github.com/microsoft/PowerToys/wiki/PowerRename)
 
 ### FancyZones
 
 - [Deep Dive](https://github.com/microsoft/PowerToys/wiki/Fancy-Zones-deep-dive)
-
-
