@@ -6,7 +6,7 @@
 ## Working on
 
 - v1.0 strategy (coming soon, in PR)
-- [Keyboard Manager](/wiki/Keyboard-Manager)
+- [Keyboard Manager](./wiki/Keyboard-Manager)
 - [Launcher](/wiki/Launcher)
 
 ## System knowledge
