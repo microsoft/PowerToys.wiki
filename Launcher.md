@@ -1,10 +1,10 @@
-# Launcher  
+# Launcher Spec
+
+<img align="right" width="200" src="./images/Logo.jpg" />
 
   - **What is it:** Quick launcher for power users which has additional capabilities
     without sacrificing performance
-
   - **Author:** Jessica Yuwono
-
   - **Spec Status:** Review
 
 # 1\. Overview
