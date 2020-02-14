@@ -1,1 +1,1 @@
-Placeholder for pending PR
+Placeholder for pending PR - https://github.com/microsoft/PowerToys/pull/1275
