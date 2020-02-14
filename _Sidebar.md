@@ -1,13 +1,13 @@
 ## Planning
 
-- [Terminate](/wiki/Terminate-Spec)
-- [GIF Maker](/wiki/Gif-Maker)
+- [Terminate](./Terminate-Spec)
+- [GIF Maker](./Gif-Maker)
 
 ## Working on
 
 - v1.0 strategy (coming soon, in PR)
 - [Keyboard Manager](./Keyboard-Manager)
-- [Launcher](/wiki/Launcher)
+- [Launcher](./Launcher)
 
 ## System knowledge
 
@@ -15,5 +15,5 @@
 
 ## Shipped utilities 
 
-- [PowerRename](/wiki/PowerRename)
-- [FancyZones Deep Dive](/wiki/Fancy-Zones-deep-dive)
+- [PowerRename](./PowerRename)
+- [FancyZones Deep Dive](./Fancy-Zones-deep-dive)
