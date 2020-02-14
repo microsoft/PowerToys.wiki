@@ -1,13 +1,13 @@
 ## Planning
 
-- [Terminate](https://github.com/microsoft/PowerToys/wiki/Terminate-Spec)
-- [GIF Maker](https://github.com/microsoft/PowerToys/wiki/Gif-Maker)
+- [Terminate](/wiki/Terminate-Spec)
+- [GIF Maker](/wiki/Gif-Maker)
 
 ## Working on
 
 - v1.0 strategy (coming soon, in PR)
-- [Keyboard Manager](https://github.com/microsoft/PowerToys/wiki/Keyboard-Manager)
-- Launcher (coming soon)
+- [Keyboard Manager](/wiki/Keyboard-Manager)
+- [Launcher](/wiki/Launcher)
 
 ## System knowledge
 
@@ -15,5 +15,5 @@
 
 ## Shipped utilities 
 
-- [PowerRename](https://github.com/microsoft/PowerToys/wiki/PowerRename)
-- [FancyZones Deep Dive](https://github.com/microsoft/PowerToys/wiki/Fancy-Zones-deep-dive)
+- [PowerRename](/wiki/PowerRename)
+- [FancyZones Deep Dive](/wiki/Fancy-Zones-deep-dive)
