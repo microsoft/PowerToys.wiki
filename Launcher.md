@@ -1,4 +1,4 @@
-# PowerLauncher  
+# Launcher  
 
   - **What is it:** Quick launcher for power users which has additional capabilities
     without sacrificing performance
