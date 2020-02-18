@@ -5,7 +5,7 @@
 
 ## Working on
 
-- v1.0 strategy (coming soon, in PR)
+- [v1.0 strategy](./Version-1.0-Strategy)
 - [Keyboard Manager](./Keyboard-Manager)
 - [Launcher](./Launcher)
 
