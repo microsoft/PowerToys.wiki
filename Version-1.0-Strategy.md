@@ -26,11 +26,11 @@ There are a bunch of one-off applications in the Windows ecosystem. Each new Pow
 
 - Quickly iterate and test new functionality that blocks Power users such as developers from adopting Windows
 - Have functionality be designed in a way where the code could migrate back into Windows
-- PowerToys only uses public APIs only.
+- PowerToys uses public APIs only.
 
 **Non-goals:**
 
-- Create a custom shell
+- Create a custom shell for Windows
 - Full transition to new UX
 
 # 2. Definition of Success
