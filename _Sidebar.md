@@ -11,6 +11,7 @@
 
 ## System knowledge
 
+- [Organization](./How-organization-happens-for-PowerToys)
 - [Dev Docs](https://github.com/microsoft/PowerToys/tree/master/doc/devdocs)
 
 ## Shipped utilities 
