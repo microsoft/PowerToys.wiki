@@ -57,7 +57,7 @@ Users may or may not have any open windows on their screen. They can access this
   - Ctrl + Alt + R
   - Ctrl + Alt + G
 
-![GIF Maker UI](images/GIF%20Maker%20Spec.png "GIF Maker UI")
+![GIF Maker UI](./images/specs/GIF%20Maker%20Spec.png "GIF Maker UI")
 
 #### 3.1.2. File Button Features
 
