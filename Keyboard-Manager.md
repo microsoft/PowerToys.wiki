@@ -4,7 +4,7 @@
 
 - **What is it:** Users can remap their keys 
 - **Authors:** Sakariya Ahmed
-- **Spec Status:** Draft
+- **Spec Status:** Review
 
 # 1. Overview
 
