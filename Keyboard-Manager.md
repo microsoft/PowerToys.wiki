@@ -144,9 +144,11 @@ A brief survey was sent to the Windows Developer community during the planning s
 |  5  | The Powertoys Shortcut Guide needs to be aware of keyboard remaps. Example: If <kbd>![Windows Key][winlogo]</kbd> + <kbd>G</kbd> locks the computer the Shortcut Guide needs to list this as the method to lock a computer, not <kbd>![Windows Key][winlogo]</kbd> + <kbd>L</kbd>. | P1  |
 |  6  | A Mac ready profile that is prepopulated with commonly used remappings and adjustments.                                                                                                                | P1  |
 |  6  | A Linux ready profile that is prepopulated with commonly used remappings and adjustments.                                                                                                              | P1  |
-|  7  | Multiple keyboard support. Example: Surface Laptop and Surface keyboard have different layout and a remap maybe needed.                                                                                | P1  |
-|  8  | The KSM needs to meet accessibility requirements.                                                                                                                                                      | P1  |
-|  9  | The KSM needs to meet localization requirements.                                                                                                                                                       | P1  |
+|  7  | The KSM needs to meet Microsoft accessibility requirements.                                                                            | P1  |
+|  8  | The KSM needs to meet Microsoft localization requirements.                                                                                                                                                    | P1  |
+|  9  | Multiple keyboard support. Example: Surface Laptop and Surface keyboard have different layout and a remap maybe needed*                                                                                                                                                    | P3  |
+
+*Multiple keyboard support was moved down in priority as there are currently no public APIs that can accomplish this. As a result we're working on having those APIs available down the road, but it will not be part of our V1 product.
 
 ###  2.2 Functional Requirements for remapping of keys
 
