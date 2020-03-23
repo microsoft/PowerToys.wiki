@@ -148,7 +148,7 @@ A brief survey was sent to the Windows Developer community during the planning s
 |  8  | The KSM needs to meet Microsoft localization requirements.                                                                                                                                                    | P1  |
 |  9  | Multiple keyboard support. Example: Surface Laptop and Surface keyboard have different layout and a remap maybe needed*                                                                                                                                                    | P3  |
 
-*Multiple keyboard support was moved down in priority as there are currently no public APIs that can accomplish this. As a result we're working on having those APIs available down the road, but it will not be part of our V1 product.
+###### *Multiple keyboard support was moved down in priority as there are currently no public APIs that can accomplish this. As a result we're working on having those APIs available down the road, but it will not be part of our V1 product.
 
 ###  2.2 Functional Requirements for remapping of keys
 
