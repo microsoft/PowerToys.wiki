@@ -13,6 +13,7 @@
    - uninstall PT
 
 **Functional tests:**
+
  Regressions:  
  - https://github.com/microsoft/PowerToys/issues/1414#issuecomment-593529038
  - https://github.com/microsoft/PowerToys/issues/1524
