@@ -120,7 +120,7 @@ Expected Impact: Business, Customer, and Technology Outcomes, Experiments ...
 - SVG preview pane for Explorer (#963)
 - Alt-Tab launcher (#861)
 
-## 4.0. Timelines for v1.0
+# 4. Timelines for v1.0
 
 - 0.16 (March)
   - SVG/Markdown panes, image resizer, 
@@ -141,7 +141,7 @@ Expected Impact: Business, Customer, and Technology Outcomes, Experiments ...
 - 1.0 (September)
   - Stability / quality / fit and finish
 
-## 5.0. Utilities suggested for beyond v1
+# 5. Utilities suggested for beyond v1
 
 - Virtual Desktop++ v1.0
 - Maximize to new virtual desktop
