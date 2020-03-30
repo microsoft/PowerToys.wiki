@@ -9,7 +9,7 @@
       - one from columns template adding a splitter to a column
       - one from grid template using 4 zones and splitting one zone
       - one from priority grid splitting it several times
-      - use unicode chars in some of the layout names
+      - use unicode chars in some of the layout names when testing 0.14.x, don't use unicode when testing 0.15.x
       - apply layouts to all monitors (when migrating from 0.15.x and later, the per-monitor setting should still work)
    - use PowerRename with history ON
    - install the new PT version and verify the version number in the General Settings
