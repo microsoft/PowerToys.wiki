@@ -1,4 +1,4 @@
-**Install tests :**
+**Install tests**
  - install on a clean machine (a clean machine doesn't have the `SuperFancyZones` regkey and the `AppData\Local\Microsoft\PowerToys` folder
  - run all functional tests on the clean machine
  - uninstall PT
@@ -19,8 +19,26 @@
    - run all functional tests
    - uninstall PT
 
-**Functional tests:**
+**Functional tests**
 
  Regressions:  
  - https://github.com/microsoft/PowerToys/issues/1414#issuecomment-593529038
  - https://github.com/microsoft/PowerToys/issues/1524
+
+**General Settings**
+
+Admin mode:
+ - restart as admin and verify FZ can snap an elevated window
+ - restart PT and verify it now runs as user
+ - restart as admin and set "Always run as admin"
+ - restart PT and verify it still runs as admin
+ - if it's not on, turn on "Run at startup"
+ - reboot the machine and verify PT runs as admin (it should not prompt the UAC dialog)
+ - turn Always run as admin" off
+ - reboot the machine and verify it now runs as user
+
+Modules on/off:
+ - turn off all the modules, save the settings and verify all module are off
+ - restart PT and verify that all module are still off in the settings page and they are actually inactive
+ - turn on all the module, save the settings and verify all module are now working
+ - restart PT and verify that all module are still off in the settings page and they are actually working
