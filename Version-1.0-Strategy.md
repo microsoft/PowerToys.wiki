@@ -120,7 +120,28 @@ Expected Impact: Business, Customer, and Technology Outcomes, Experiments ...
 - SVG preview pane for Explorer (#963)
 - Alt-Tab launcher (#861)
 
-### Utilities suggested for beyond v1
+## 4.0. Timelines for v1.0
+
+- 0.16 (March)
+  - SVG/Markdown panes, image resizer, 
+  - Additional quality tests
+- 0.17 (April)
+  - Auto-updating
+- 0.18 (May)
+  - Launcher init release
+  - Keyboard remapper init release
+  - settings v2 initial release
+- 0.19 (June)
+  - Stability / bug fixes / quality push
+- 0.20 (July)
+  - FZ Editor v2 init release
+  - OOBE ships
+- 0.21 (August)
+  - Shortcut guide init release
+- 1.0 (September)
+  - Stability / quality / fit and finish
+
+## 5.0. Utilities suggested for beyond v1
 
 - Virtual Desktop++ v1.0
 - Maximize to new virtual desktop
