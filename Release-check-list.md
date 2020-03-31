@@ -42,3 +42,12 @@ Modules on/off:
  - restart PT and verify that all module are still off in the settings page and they are actually inactive
  - turn on all the module, save the settings and verify all module are now working
  - restart PT and verify that all module are still off in the settings page and they are actually working
+
+Elevated app notification:
+ - run PT as a user
+ - open an elevated app (i.e. Task Manager)
+ - shift-drag the elevated app window
+ - verify that a notification appears
+ - restart PT as admin
+ - shift-drag the elevated app window
+ - verify the notification doesn't appear
