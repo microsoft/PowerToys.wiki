@@ -230,6 +230,10 @@ A brief survey was sent to the Windows Developer community during the planning s
 
 *Please understand that these are preliminary and requirements that are Priority level 3 are not fully defined in the design**
 
+### Below is a *perliminary* gif of the app. This is being changed frequently and is simply a show of the basic functionality we hope for our v1.
+
+![alt text][specgif]
+
 ### 4.1 Main UI Settings
 
 ![alt text][ui_main]
@@ -274,3 +278,4 @@ A brief survey was sent to the Windows Developer community during the planning s
 [ui_editshortcuts1]: ./images/keymanager/UI_editshortcut.png "Edit Shortcuts Settings"
 [ui_editshortcuts2]: ./images/specs/keymanager/UI_editshortcut2.png "Edit Shortcuts key pop up"
 [winlogo]: ./images/specs/keymanager/winkey.png 
+[specgif]: ./images/specs/keymanager/specv1.gif
