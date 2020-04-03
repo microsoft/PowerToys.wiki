@@ -246,21 +246,13 @@ A brief survey was sent to the Windows Developer community during the planning s
 
 ![alt text][ui_remap1]
 
-### 4.4 Keyboard Selection
+### 4.4 Edit Shortcuts Settings
 
-![alt text][ui_remap2]
+![alt text][ui_editshortcuts]
 
-### 4.5 Detecting Key Presses
+### 4.5 Detecting Shortcut Key Presses
 
-![alt text][ui_remap3]
-
-### 4.6 Edit Shortcuts Settings
-
-![alt text][ui_editshortcuts1]
-
-### 4.6 Detecting Shortcut Key Presses
-
-![alt text][ui_editshortcuts2]
+![alt text][ui_detect]
 
 [cross]: ./images/specs/keymanager/icon-cross.png "Does not do"
 [check]: ./images/specs/keymanager/icon-check.png "Feature"
@@ -273,9 +265,7 @@ A brief survey was sent to the Windows Developer community during the planning s
 [ui_Main]: ./images/specs/keymanager/UI_mainsettings.png "Settings Landing page "
 [ui_main2]: ./images/specs/keymanager/UI_mainsettings2.png "Settings Landing page continued"
 [ui_remap1]: ./images/specs/keymanager/UI_remapsettings.png "Remapping Keys"
-[ui_remap2]: ./images/specs/keymanager/UI_remapsettings2.png "Drop down "
-[ui_remap3]: ./images/specs/keymanager/UI_remapsettings3.png "Remapping key pop up"
-[ui_editshortcuts1]: ./images/keymanager/UI_editshortcut.png "Edit Shortcuts Settings"
-[ui_editshortcuts2]: ./images/specs/keymanager/UI_editshortcut2.png "Edit Shortcuts key pop up"
+[ui_editshortcuts]: ./images/keymanager/UI_editshortcut.png "Edit Shortcuts Settings"
+[ui_detect]: ./images/keymanager/ui_detectingkeypresses "Detecting Key Presses"
 [winlogo]: ./images/specs/keymanager/winkey.png 
 [specgif]: ./images/specs/keymanager/specv1.gif
