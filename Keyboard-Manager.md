@@ -252,7 +252,7 @@ A brief survey was sent to the Windows Developer community during the planning s
 
 ### 4.5 Detecting Shortcut Key Presses
 
-![alt text][ui_detect]
+![alt text][UI_detect]
 
 [cross]: ./images/specs/keymanager/icon-cross.png "Does not do"
 [check]: ./images/specs/keymanager/icon-check.png "Feature"
@@ -266,6 +266,7 @@ A brief survey was sent to the Windows Developer community during the planning s
 [ui_main2]: ./images/specs/keymanager/UI_mainsettings2.png "Settings Landing page continued"
 [ui_remap1]: ./images/specs/keymanager/UI_remapsettings.png "Remapping Keys"
 [ui_editshortcuts]: ./images/specs/keymanager/UI_editshortcut.png "Edit Shortcuts Settings"
-[ui_detect]: ./images/specs/keymanager/ui_detectingkeypresses.png "Detecting Key Presses"
+[UI_detect]: ./images/specs/keymanager/ui_detect.png "Detecting Key Presses"
+[ui_editshortcuts]: ./images/specs/keymanager/UI_editshortcut.png "Edit Shortcuts Settings"
 [winlogo]: ./images/specs/keymanager/winkey.png 
 [specgif]: ./images/specs/keymanager/specv1.gif
