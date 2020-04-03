@@ -265,7 +265,7 @@ A brief survey was sent to the Windows Developer community during the planning s
 [ui_Main]: ./images/specs/keymanager/UI_mainsettings.png "Settings Landing page "
 [ui_main2]: ./images/specs/keymanager/UI_mainsettings2.png "Settings Landing page continued"
 [ui_remap1]: ./images/specs/keymanager/UI_remapsettings.png "Remapping Keys"
-[ui_editshortcuts]: ./images/keymanager/UI_editshortcut.png "Edit Shortcuts Settings"
-[ui_detect]: ./images/keymanager/ui_detectingkeypresses "Detecting Key Presses"
+[ui_editshortcuts]: ./images/specs/keymanager/UI_editshortcut.png "Edit Shortcuts Settings"
+[ui_detect]: ./images/specs/keymanager/ui_detectingkeypresses.png "Detecting Key Presses"
 [winlogo]: ./images/specs/keymanager/winkey.png 
 [specgif]: ./images/specs/keymanager/specv1.gif
