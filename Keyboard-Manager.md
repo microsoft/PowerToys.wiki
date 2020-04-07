@@ -234,8 +234,8 @@ A brief survey was sent to the Windows Developer community during the planning s
 
 ![alt text][specgif]
 
-### 4.1 Main UI Settings
-
+### 4.1 Main UI Settings 
+![alt text][giflanding]
 ![alt text][ui_main]
 
 ### 4.2 Main UI Settings Cont'd
@@ -243,15 +243,14 @@ A brief survey was sent to the Windows Developer community during the planning s
 ![alt text][ui_main2]
 
 ### 4.3 Remapping Keys Settings
-
+![alt text][gifremap]
 ![alt text][ui_remap1]
 
 ### 4.4 Edit Shortcuts Settings
-
+![alt text][gifshortcuts]
 ![alt text][ui_editshortcuts]
 
 ### 4.5 Detecting Shortcut Key Presses
-
 ![alt text][UI_detect]
 
 [cross]: ./images/specs/keymanager/icon-cross.png "Does not do"
@@ -270,3 +269,7 @@ A brief survey was sent to the Windows Developer community during the planning s
 [ui_editshortcuts]: ./images/specs/keymanager/UI_editshortcut.png "Edit Shortcuts Settings"
 [winlogo]: ./images/specs/keymanager/winkey.png 
 [specgif]: ./images/specs/keymanager/specv1.gif
+[giflanding]: ./images/specs/keymanager/landingpage_ui.gif
+[gifremap]: ./images/specs/keymanager/remap_ui.gif
+[gifshortcuts]: ./images/specs/keymanager/shortcuts_ui.gif
+
