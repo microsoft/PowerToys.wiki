@@ -226,11 +226,11 @@ A brief survey was sent to the Windows Developer community during the planning s
 
 ## 4. UI Mockup
 
-### See below for screenshots of the UI mockups:
+### See below for gifs/screenshots of the UI mockups:
 
-*Please understand that these are preliminary and requirements that are Priority level 3 are not fully defined in the design**
+*Please understand that these are preliminary and requirements thate not fully defined may be in the design and others may be missing**
 
-### Below is a *perliminary* gif of the app. This is being changed frequently and is simply a show of the basic functionality we hope for our v1.
+### Below are *perliminary* screenshots and gifs of the app. This is being changed frequently and is simply a show of the basic functionality we hope for our v1. 
 
 ![alt text][specgif]
 
