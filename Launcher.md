@@ -353,28 +353,7 @@ The following mockups only contain designs for requirements in priority 1.
 
 ![](images/PowerLauncher/UI9.png)
 
-There are 2 behaviour options for <kbd>Tab</kbd>:
-
-1.  Use <kbd>Tab</kbd> to auto-complete a word. For example, if the auto-complete
-    text suggestion is for “Command Prompt”, pressing <kbd>Tab</kbd> after typing
-    “co” will only complete the word “Command”.
-
-2.  Use <kbd>Tab</kbd> to go to the next option which is similar behavior as to how
-    Command Prompt works.
-
 ![](images/PowerLauncher/UI10.png)
-
-![](images/PowerLauncher/UI11.png)
-
-![](images/PowerLauncher/UI12.png)
-
-![](images/PowerLauncher/UI13.png)
-
-![](images/PowerLauncher/UI14.png)
-
-![](images/PowerLauncher/UI15.png)
-
-![](images/PowerLauncher/UI16.png)
 
 # 4\. Dependencies
 
@@ -409,6 +388,8 @@ There are 2 behaviour options for <kbd>Tab</kbd>:
     Windows 10](https://support.microsoft.com/en-us/help/4098843/windows-10-search-indexing-faq)
 
 3.  [Collect known PowerShell installations for settings](https://github.com/microsoft/terminal/commit/bba0527af9853f984a30183c2d9d5bfca7469f09)
+
+4. [Original launcher mockup by Niels Laute](https://github.com/microsoft/PowerToys/issues/44#issuecomment-585337044)
 
 [cross]: ./images/PowerLauncher/cross.png
 [check]: ./images/PowerLauncher/check.png
