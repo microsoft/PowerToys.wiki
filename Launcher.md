@@ -205,12 +205,12 @@ launchers:
 | 14     | If name or location path is trimmed, users can hover on the name or location path and see the full text                                                              | 1            |
 | 15     | Users can see the icon of the application/file/folder next to the application/file/folder name                                                           | 1            |
 | 16     | Users can see the executable type (App/File Folder/Documents) of each search result                                                                      | 1            |
-| 17     |   Users can see buttons to run as administrator, open file location, copy path location, and open in console when the search result is in focus                                              | 1            |
-| 18     |  Users can navigate through PowerLauncher by using up, down, left, and right arrow from their keyboard                     | 1            |
-| 19     |  Pressing up and down arrow on the keyboard will switch between previous and next search result                                      | 1            |
-| 20     |  Pressing right and left arrow on the keyboard will switch focus between the buttons on the focused search result                      | 1            |
-| 21     | Users can see the keyboard shortcut to run as administrator, open file location, copy path location, and open in console when the buttons are hovered or are in focus                                              | 1            |
-| 22     |  Users can see a tooltip describing actions to run as administrator, open file location, copy path location, and open in console when the buttons are hovered or are in focus                                            | 1            |
+| 17     |  Users can see buttons to run as administrator, open file location, copy path location, and open in console when the search result is in focus                                              | 1            |
+| 18     |  Users can see a tooltip describing actions to run as administrator, open file location, copy path location, and open in console when the buttons are hovered or are in focus                     | 1            |
+| 19     |  Users can see the keyboard shortcut to run as administrator, open file location, copy path location, and open in console when the buttons are hovered or are in focus                                     | 1            |
+| 20     |  Users can navigate through PowerLauncher by using up, down, left, and right arrow from their keyboard                      | 1            |
+| 21     | Pressing up and down arrow on the keyboard will switch between previous and next search result                                              | 1            |
+| 22     | Pressing right and left arrow on the keyboard will switch focus between the buttons on the focused search result                                             | 1            |
 | 23     |  The first search result should be in focus automatically when users are typing in the search box                                              | 1            |                                                  | 1            |
 | 24     | For multiple monitors, the interface should follow where the mouse cursor is located                                                                     | 1            |
 | 25     | Users can navigate and open currently running applications/processes with at least one opened window                                                     | 2            |
