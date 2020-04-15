@@ -7,7 +7,7 @@ Untriaged
 ## Keyboard manager
 
 ### Untriaged
-https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3A%22Product-Keyboard+Shortcut+Manager%22+no%3Amilestone
+[KBM + no milestone](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3A%22Product-Keyboard+Shortcut+Manager%22+no%3Amilestone)
 
 ### Build
 https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+label%3A%22Product-Keyboard+Shortcut+Manager%22+milestone%3A%22Build+2020%22
