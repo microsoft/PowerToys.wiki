@@ -22,3 +22,13 @@ Untriaged
 | Build | [Launcher + Build](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+label%3AProduct-Launcher+milestone%3A%22Build+2020%22+-label%3AResolution-Fix-Committed+)|
 | v1 | [Launcher + v1](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+label%3AProduct-Launcher+milestone%3A%22v1.0+Release%22+-label%3AResolution-Fix-Committed+)|
 | Open PRs | [PRs](https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Aopen+label%3AProduct-Launcher)
+
+## Settings
+
+| Query | Link |
+|---|---|
+| Untriaged | [Settings+ no milestone](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AProduct-Settings+no%3Amilestone+-label%3AResolution-Fix-Committed+)|
+| Build Demo | [Settings+ Build + p0](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+label%3AProduct-Settings+milestone%3A%22Build+2020%22+label%3APriority-0+-label%3AResolution-Fix-Committed+)|
+| Build | [Settings+ Build](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+label%3AProduct-Settings+milestone%3A%22Build+2020%22+-label%3AResolution-Fix-Committed+)|
+| v1 | [Settings+ v1](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+label%3AProduct-Settings+milestone%3A%22v1.0+Release%22+-label%3AResolution-Fix-Committed+)|
+| Open PRs | [PRs](https://github.com/microsoft/PowerToys/pulls?q=is%3Apr+is%3Aopen+label%3AProduct-Settings)
