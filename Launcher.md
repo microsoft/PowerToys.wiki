@@ -302,7 +302,8 @@ In PowerToys General Settings:
 | 5      | Users can open selected result in console when executing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>                            | 1            |
 | 6      | PowerLauncher should open when <kbd>Alt</kbd>+<kbd>Space</kbd> is executed                                                | 1            |
 | 7      | Users can close PowerLauncher by pressing <kbd>Esc</kbd> if the search box is empty                         | 1            |
-| 8      | Users can auto-complete text suggestions (per words) by pressing <kbd>Tab</kbd>                                | 1            |
+| ~~8~~      | ~~Users can auto-complete text suggestions (per words) by pressing <kbd>Tab</kbd>~~                                | ~~1~~            |
+| 8      | Users can navigate through search result and context menu buttons by pressing <kbd>Tab</kbd> | 1            |
 | 9      | Any changes in the keyboard shortcut in PowerLauncher should be reflected in Windows Shortcut Guide | 1            |
 | 10      | Users can use <kbd>Ctrl</kbd>+\<insert number> to launch from the search result | 2            |
 | 11      | Users can add custom aliases which tie to a specific application                                    | 3            |
