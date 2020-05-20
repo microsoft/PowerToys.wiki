@@ -233,13 +233,13 @@ launchers:
 | **No** | **Requirement**                                                               | **Priority** |
 | ------ | ----------------------------------------------------------------------------- | ------------ |
 | 1      | Users can set their own preference on search result                           | 1            |
-| 2      | Users can set their own preference on preferred search type                   | 1            |
+| ~~2~~      | ~~Users can set their own preference on preferred search type~~                   | ~~1~~            |
 | 3      | Users can set the number of results shown on the menu                         | 1            |
 | 4      | Users can modify default keyboard shortcut to open PowerLauncher              | 1            |
-| 5      | Users can modify default keyboard shortcut to open right-click context menu   | 1            |
-| 6      | Users can modify default keyboard shortcut to open file location            | 1            |
-| 7      | Users can modify default keyboard shortcut to copy path location            | 1            |
-| 8      | Users can modify default keyboard shortcut to open in console            | 1            |
+| ~~5~~      | ~~Users can modify default keyboard shortcut to open right-click context menu~~   | ~~1~~            |
+| ~~6~~      | ~~Users can modify default keyboard shortcut to open file location~~            | ~~1~~            |
+| ~~7~~      | ~~Users can modify default keyboard shortcut to copy path location~~ | ~~1~~            |
+| ~~8~~      | ~~Users can modify default keyboard shortcut to open in console~~            | ~~1~~            |
 | 9      | Users can set customize text size and text font                               | 2            |
 | 10     | Users can change the theme of PowerLauncher                                   | 3            |
 | 11     | Users can see third-party terminals in the dropdown list for default terminal | 3            |
