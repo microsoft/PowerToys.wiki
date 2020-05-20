@@ -258,13 +258,13 @@ preference as follows:
     
     4.  Running processes/opened applications
 
-2.  \[Dropdown\] Preferred search type
-    
-    1.  Application name (default)
-    
-    2.  A string that is contained in the application
-    
-    3.  Executable name
+~~2.  \[Dropdown\] Preferred search type~~
+
+   ~~1.  Application name (default)~~
+
+   ~~2.  A string that is contained in the application~~
+
+   ~~3.  Executable name~~
 
 3.  \[Number\] Maximum results shown. Default to 4.
 
