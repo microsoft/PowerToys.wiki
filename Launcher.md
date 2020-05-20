@@ -272,13 +272,13 @@ preference as follows:
     
     1.  \[Hotkey editor box\] Open PowerLauncher
     
-    2.  \[Hotkey editor box\] Open right-click context menu
+    ~~2.  \[Hotkey editor box\] Open right-click context menu~~
     
-    3.  \[Hotkey editor box\] Open file location
+    ~~3.  \[Hotkey editor box\] Open file location~~
 
-    4. \[Hotkey editor box\] Copy path location
+    ~~4. \[Hotkey editor box\] Copy path location~~
 
-    5. \[Hotkey editor box\] Open in console
+    ~~5. \[Hotkey editor box\] Open in console~~
 
 5.  \[Boolean\] Override Win+R key. Default to yes.
 
