@@ -1,5 +1,3 @@
-# PowerToys v1 strategy
-
 <img align="right" width="200" src="./images/Logo.jpg" />
 
 - **What is it:** Defining what work items need to happen for v1.0.  From here we can determine our workback schedule.
