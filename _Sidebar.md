@@ -1,6 +1,6 @@
 ## Shipped utilities 
 
-- [FancyZones Overview](./)
+- [FancyZones Overview](./FancyZones-Overview)
 - [File Explorer Add-ons Overview](./)
 - [Image Resizer Overview](./)
 - [Keyboard Manager Overview](./)
@@ -15,6 +15,7 @@
 ## Planning
 
 - [Specs](./Specs)
+- [Triage](./Triage-queries)
 
 ## System knowledge
 
