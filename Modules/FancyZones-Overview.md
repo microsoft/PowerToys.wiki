@@ -10,18 +10,18 @@ If you have multiple monitors, to edit the zone settings on each monitor, move t
 
 When first launched, the UI presents a list of zone layouts that can be quickly adjusted by how many windows are on the monitor.  Choosing a layout shows a preview of that layout on the monitor.  Pressing the save and close button sets that layout to the monitor.  
 
-![FancyZones Picker](Picker.png)
+![FancyZones Picker](./images/fancyzones/Picker.png)
 
 The editor also supports creating and saving custom layouts.  This functionality is in the `Custom` tab in the editor UI.  
 There are two ways to create custom zone layouts, window layout and table layout.  These can also be thought of as additive and subtractive models.  
 The additive window layout model starts with a blank layout and supports adding zones that can be dragged and resized similar to windows.  
 
-![FancyZones Window Editor Mode](WindowEditor.png)
+![FancyZones Window Editor Mode](./images/fancyzones/WindowEditor.png)
 
 The subtractive table layout model starts with a table layout and allows zones to be created by splitting and merging zones and then resizing the gutter between zones.  
 To merge two zone, press and hold the left mouse button and drag the mouse until a second zone is selected, then release the button and a popup menu will show up.
 
-![FancyZones Table Editor Mode](TableEditor.png)
+![FancyZones Table Editor Mode](./images/fancyzones/TableEditor.png)
 
 The backlog for the utility can be found [here](https://github.com/Microsoft/PowerToys/tree/master/doc/planning/FancyZonesBacklog.md) and the source code is [here](https://github.com/Microsoft/PowerToys/tree/master/src/modules/fancyzones).
 
@@ -30,7 +30,7 @@ The backlog for the utility can be found [here](https://github.com/Microsoft/Pow
 If two zones are adjacent, a window can be snapped to the sum of their area (rounded to the minimum rectangle that contains both). When the mouse cursor in near the common edge of two zones, both zones are activated simultaneously, allowing to drop the window on both.  
 **NOTE:** when snapping a window to two zones, restoring the window when the app is restarted is not supported yet.
 
-![Two Zones Activation](TwoZonesActivation.png)
+![Two Zones Activation](./images/fancyzones/TwoZonesActivation.png)
 
 # Shortcut Keys
 | Shortcut      | Action |
@@ -59,6 +59,6 @@ FancyZones doesn't override the Windows 10 `Win+Shift+Arrow` to quickly move a w
 | Zone opacity (%) (Default 50%) | The percentage of opacity of active and inactive zones |
 | Exclude applications from snapping to zones | Add the applications name, or part of the name, one per line (e.g., adding `Notepad` will match both `Notepad.exe` and `Notepad++.exe`, to match only `Notepad.exe` add the `.exe` extension) | 
 
-![FancyZones Settings UI](FancyZonesSettings1.png)
+![FancyZones Settings UI](./images/fancyzones/FancyZonesSettings1.png)
 
-![FancyZones Settings UI](FancyZonesSettings2.png)
+![FancyZones Settings UI](./images/fancyzones/FancyZonesSettings2.png)
