@@ -16,6 +16,7 @@
 
 - [Specs](./Specs)
 - [Triage](./Triage-queries)
+- [Release check list](./Release-check-list)
 
 ## System knowledge
 
