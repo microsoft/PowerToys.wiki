@@ -15,11 +15,11 @@
 ## Planning
 
 - [Specs](./Specs)
-- [Triage](./Triage-queries)
-- [Release check list](./Release-check-list)
 
 ## System knowledge
 
+- [Triage](./Triage-queries)
+- [Release check list](./Release-check-list)
 - [Organization](./How-organization-happens-for-PowerToys)
 - [Dev Docs](https://github.com/microsoft/PowerToys/tree/master/doc/devdocs)
 
