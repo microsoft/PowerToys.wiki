@@ -2,7 +2,7 @@
 
 FancyZones is a window manager that is designed to make it easy to arrange and snap windows into efficient layouts for your workflow and also to restore these layouts quickly.  FancyZones allows the user to define a set of window locations for a desktop that are drag targets for windows.  When the user drags a window into a zone, the window is resized and repositioned to fill that zone.  
 
-![FancyZones](.images/fancyzones/FancyZones.png)
+![FancyZones](./images/fancyzones/FancyZones.png)
 
 To get started with FancyZones, you need to enable the utility in PowerToys settings and then invoke the FancyZones editor UI.  
 There is a button in settings to invoke the editor, or you can press <code>Win+&grave;</code> (note that this shortcut can be changed in the settings dialog) to launch it.  
