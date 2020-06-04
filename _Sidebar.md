@@ -1,12 +1,12 @@
 ## Shipped utilities 
 
 - [FancyZones Overview](./FancyZones-Overview)
-- [File Explorer Add-ons Overview](./)
-- [Image Resizer Overview](./)
-- [Keyboard Manager Overview](./)
-- [PowerRename Overview](./)
-- [PowerToys Run Overview](./)
-- [Shortcut Guide Overview](./)
+- [File Explorer Add-ons Overview](./File-Explorer-Add-ons-Overview)
+- [Image Resizer Overview](./Image-Resizer-Overview)
+- [Keyboard Manager Overview](./Keyboard-Manager-Overview)
+- [PowerRename Overview](./PowerRename-Overview)
+- [PowerToys Run Overview](./PowerToys-Run-Overview)
+- [Shortcut Guide Overview](./Shortcut-Guide-Overview)
 
 ## Roadmap
 
