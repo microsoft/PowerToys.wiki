@@ -1,12 +1,12 @@
 ## Shipped utilities 
 
-- [FancyZones](./FancyZones-Overview)
-- [File Explorer Add-ons](./File-Explorer-Add-ons-Overview)
-- [Image Resizer](./Image-Resizer-Overview)
-- [Keyboard Manager](./Keyboard-Manager-Overview)
-- [PowerRename](./PowerRename-Overview)
-- [PowerToys Run](./PowerToys-Run-Overview)
-- [Shortcut Guide](./Shortcut-Guide-Overview)
+- [FancyZones](https://aka.ms/PowerToysOverview_FancyZones)
+- [File Explorer Add-ons](https://aka.ms/PowerToysOverview_FileExplorerAddOns)
+- [Image Resizer](https://aka.ms/PowerToysOverview_ImageResizer)
+- [Keyboard Manager](https://aka.ms/PowerToysOverview_KeyboardManager)
+- [PowerRename](https://aka.ms/PowerToysOverview_PowerRename)
+- [PowerToys Run](https://aka.ms/PowerToysOverview_PowerToysRun)
+- [Shortcut Guide](https://aka.ms/PowerToysOverview_ShortcutGuide)
 
 ## Roadmap
 
