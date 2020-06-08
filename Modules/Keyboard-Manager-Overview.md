@@ -85,7 +85,7 @@ Orphaning a key means that you mapped it to another key and no longer have anyth
 For a list of all known issues/suggestions, check it out
 [here](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3A%22Product-Keyboard+Shortcut+Manager%22).
 
-[example]: .images/keyboardmanager/example.gif "Example"
+[example]: ./images/keyboardmanager/example.gif "Example"
 [remapkey]: ./images/keyboardmanager/remapkeyboard_both.gif "Remap a Key"
 [remapshort]: ./images/keyboardmanager/remapshort_both.gif "Remap a Shortcut"
 [dropdowntypekey]: ./images/keyboardmanager/dropdownstypekey.gif "Drop-downs and Type Features"
