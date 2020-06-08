@@ -12,4 +12,4 @@ To enable it, you just click the View tab in the ribbon and then click `Preview 
 
 Below is an example of Markdown and Svg files previews in File Explorer with PowerToys.
 
-![PowerToys Preview Pane Demo](../../../doc/images/preview_pane/demo.gif)
+![PowerToys Preview Pane Demo](./images/FileExplorer/demo.gif)
