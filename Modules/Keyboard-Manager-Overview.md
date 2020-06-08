@@ -88,6 +88,6 @@ For a list of all known issues/suggestions, check it out
 [example]: .images/keyboardmanager/example.gif "Example"
 [remapkey]: ./images/keyboardmanager/remapkeyboard_both.gif "Remap a Key"
 [remapshort]: ./images/keyboardmanager/remapshort_both.gif "Remap a Shortcut"
-[dropdowntypekey]: .doc/images/keyboardmanager/dropdownstypekey.gif "Drop-downs and Type Features"
-[orphaned]: ./doc/images/keyboardmanager/orphanedkey.gif "Orphaned key warning"
+[dropdowntypekey]: ./images/keyboardmanager/dropdownstypekey.gif "Drop-downs and Type Features"
+[orphaned]: ./images/keyboardmanager/orphanedkey.gif "Orphaned key warning"
 [winlogo]: ./images/keyboardmanager/winkey.png 
