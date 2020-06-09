@@ -25,14 +25,15 @@ To merge two zone, press and hold the left mouse button and drag the mouse until
 
 The backlog for the utility can be found [here](https://github.com/Microsoft/PowerToys/tree/master/doc/planning/FancyZonesBacklog.md) and the source code is [here](https://github.com/Microsoft/PowerToys/tree/master/src/modules/fancyzones).
 
-# Snapping a window to two zones (EXPERIMENTAL)
+## Snapping a window to two zones (EXPERIMENTAL)
 
 If two zones are adjacent, a window can be snapped to the sum of their area (rounded to the minimum rectangle that contains both). When the mouse cursor in near the common edge of two zones, both zones are activated simultaneously, allowing to drop the window on both.  
 **NOTE:** when snapping a window to two zones, restoring the window when the app is restarted is not supported yet.
 
 ![Two Zones Activation](./images/fancyzones/TwoZonesActivation.png)
 
-# Shortcut Keys
+## Shortcut Keys
+
 | Shortcut      | Action |
 | ----------- | ----------- |
 | Win + `      | Launches editor (this shortcut is editable in the settings dialog)       |
@@ -40,7 +41,8 @@ If two zones are adjacent, a window can be snapped to the sum of their area (rou
 
 FancyZones doesn't override the Windows 10 `Win+Shift+Arrow` to quickly move a window to an adjacent monitor.
 
-# Settings
+## Settings
+
 | Setting | Description |
 | --------- | ------------- |
 | Configure the zone editor hotkey | To change the default hotkey, click on the textbox (it's not necessary to select or delete the text) and then press on the keyboard the desired key combination |
