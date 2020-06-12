@@ -216,7 +216,7 @@ launchers:
 | 25     | Users can navigate and open currently running applications/processes with at least one opened window                                                     | 2            | Done |
 | 26     | Users can pin selected application/file/folder at the top of the search result which ties to the search term they input in the search box                | 2            | [#3839](https://github.com/microsoft/PowerToys/issues/3839) |
 | 27     | Users can use keyboard shortcuts to open the search result                | 2            | [#4285](https://github.com/microsoft/PowerToys/issues/4285) |
-| 28     | When using multiple keyboard layouts, users can type using any keyboard which will map to the pressed keys                 | 2            | 
+| 28     | When using multiple keyboard layouts, users can type using any keyboard to get search result ~~which will map to the pressed keys~~ | 2            | [#3773](https://github.com/microsoft/PowerToys/issues/3773)
 | 29     | Users can search based on specified category | 2            | [#3347](https://github.com/microsoft/PowerToys/issues/3347) |
 | 30     | Users can install their own plugin to add additional capability to PowerLauncher                                                                         | 3            | [#3200](https://github.com/microsoft/PowerToys/issues/3200) |
 | 31     | Users should be able to use PowerLauncher as a calculator                                                                                                | 3            | Done, improvements: [#2265](https://github.com/microsoft/PowerToys/issues/2265) |
