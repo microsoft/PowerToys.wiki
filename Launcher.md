@@ -187,63 +187,63 @@ launchers:
 
 ### 2.1.1 User Experience
 
-| **No** | **Requirement**                                                                                                                                          | **Priority** |
-| ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| 1      | Users can navigate through PowerLauncher by using their keyboard                                                                                         | 1            |
-| 2      | Users can see their previously typed text on PowerLauncher                                                                                               | 1            |
-| 3      | PowerLauncher should use fuzzy search to provide search results based on any typed character                                                                                                                   | 1            |
-| 4      | PowerLauncher should appear in the center of the screen                                                                                                                    | 1            |
-| 5      | Users can directly call command like they would via Run prompt                                                                                           | 1            |
-| 6      | PowerLauncher should meet [accessibility requirements](https://docs.microsoft.com/en-us/style-guide/accessibility/accessibility-guidelines-requirements) | 1            |
-| 7      | PowerLauncher should respect light, dark, and high-contrast mode                                                                                         | 1            |
-| 8      | PowerLauncher should meet [localization](https://docs.microsoft.com/en-us/dotnet/standard/globalization-localization/localization) requirements          | 1            |
-| 9      | Users should be notified if they have indexer turned off                                                                                                 | 1            |
-| 10      | Users will get text suggestion as they type in the launcher                                                                                              | 1            |
-| 11     | Users can see the name of the application/file/folder on the search result                                                                               | 1            |
-| 12     | Users can see path location of each search result                                                                                                        | 1            |
-| 13     | If name or location path is too long to display, the path location should be trimmed                                       | 1            |
-| 14     | If name or location path is trimmed, users can hover on the name or location path and see the full text                                                              | 1            |
-| 15     | Users can see the icon of the application/file/folder next to the application/file/folder name                                                           | 1            |
-| 16     | Users can see the executable type (App/File Folder/Documents) of each search result                                                                      | 1            |
-| 17     |  Users can see buttons to run as administrator, open file location, copy path location, and open in console when the search result is in focus                                              | 1            |
-| 18     |  Users can see a tooltip describing actions to run as administrator, open file location, copy path location, and open in console when the buttons are hovered or are in focus                     | 1            |
-| 19     |  Users can see the keyboard shortcut to run as administrator, open file location, copy path location, and open in console when the buttons are hovered or are in focus                                     | 1            |
-| 20     |  Users can navigate through PowerLauncher by using up, down, left, and right arrow from their keyboard                      | 1            |
-| 21     | Pressing up and down arrow on the keyboard will switch between previous and next search result                                              | 1            |
-| 22     | Pressing right and left arrow on the keyboard will switch focus between the buttons on the focused search result                                             | 1            |
-| 23     |  The first search result should be in focus automatically when users are typing in the search box                                              | 1            |                                                  | 1            |
-| 24     | For multiple monitors, the interface should follow where the mouse cursor is located                                                                     | 1            |
-| 25     | Users can navigate and open currently running applications/processes with at least one opened window                                                     | 2            |
-| 26     | Users can pin selected application/file/folder at the top of the search result which ties to the search term they input in the search box                | 2            |
-| 27     | Users can use keyboard shortcuts to open the search result                | 2            |
-| 28     | When using multiple keyboard layouts, users can type using any keyboard which will map to the pressed keys                 | 2            |
-| 29     | Users can search based on specified category | 2            |
-| 30     | Users can install their own plugin to add additional capability to PowerLauncher                                                                         | 3            |
-| 31     | Users should be able to use PowerLauncher as a calculator                                                                                                | 3            |
-| 32     | If user selects enter on a result of calculator, PowerLauncher should copy the result to clipboard                                                       | 3            |
-| 33     | PowerLauncher should respect users’ default browser setting for web searches                                                                             | 3            |
-| 34     | Users can search websites                                                                                                                                | 3            |
-| 35     | Users should be able to use PowerLauncher as a dictionary                                                                                                | 3            |
-| 36     | Users should be able to see clipboard history                                                                                                            | 3            |
-| 37     | Users should be able to see options in the context menu which are similar to explorer                                                                                                            | 3            |
-| 38     | Users can see preview of selected search result                                                                                                            | 3            |
+| **No** | **Requirement**                                                                                                                                          | **Priority** | **Status/Issue #** |
+| ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ----|
+| 1      | Users can navigate through PowerLauncher by using their keyboard                                                                                         | 1            | Done |
+| 2      | Users can see their previously typed text on PowerLauncher                                                                                               | 1            | Done |
+| 3      | PowerLauncher should use fuzzy search to provide search results based on any typed character                                                                                                                   | 1            | [#3624](https://github.com/microsoft/PowerToys/issues/3624) |
+| 4      | PowerLauncher should appear in the center of the screen                                                                                                                    | 1            | Done |
+| 5      | Users can directly call command like they would via Run prompt                                                                                           | 1            | [#4143](https://github.com/microsoft/PowerToys/issues/4143), [#3251](https://github.com/microsoft/PowerToys/issues/3251), [#3206](https://github.com/microsoft/PowerToys/issues/3206) |
+| 6      | PowerLauncher should meet [accessibility requirements](https://docs.microsoft.com/en-us/style-guide/accessibility/accessibility-guidelines-requirements) | 1            | [#3445](https://github.com/microsoft/PowerToys/issues/3445), [#3483](https://github.com/microsoft/PowerToys/issues/3483) |
+| 7      | PowerLauncher should respect light, dark, and high-contrast mode                                                                                         | 1            | Done ([#3485](https://github.com/microsoft/PowerToys/issues/3485)) |
+| 8      | PowerLauncher should meet [localization](https://docs.microsoft.com/en-us/dotnet/standard/globalization-localization/localization) requirements          | 1            | [#4146](https://github.com/microsoft/PowerToys/issues/4146), [#3367](https://github.com/microsoft/PowerToys/issues/3367), [#3659](https://github.com/microsoft/PowerToys/issues/3659), [#3773](https://github.com/microsoft/PowerToys/issues/3773), [#2175](https://github.com/microsoft/PowerToys/issues/2175), [#3538](https://github.com/microsoft/PowerToys/issues/3538), [#4147](https://github.com/microsoft/PowerToys/issues/4147) |
+| 9      | Users should be notified if they have indexer turned off                                                                                                 | 1            | [#2041](https://github.com/microsoft/PowerToys/issues/) |
+| 10      | Users will get text suggestion as they type in the launcher                                                                                              | 1            | Done |
+| 11     | Users can see the name of the application/file/folder on the search result                                                                               | 1            | Done |
+| 12     | Users can see path location of each search result                                                                                                        | 1            | [#3218](https://github.com/microsoft/PowerToys/issues/) |
+| 13     | If name or location path is too long to display, the path location should be trimmed                                       | 1            | Done for name, [#3218](https://github.com/microsoft/PowerToys/issues/3218) |
+| 14     | If name or location path is trimmed, users can hover on the name or location path and see the full text                                                              | 1            | [#3173](https://github.com/microsoft/PowerToys/issues/3173) |
+| 15     | Users can see the icon of the application/file/folder next to the application/file/folder name                                                           | 1            | Done |
+| 16     | Users can see the executable type (App/File Folder/Documents) of each search result                                                                      | 1            | Done |
+| 17     |  Users can see buttons to run as administrator, open file location, copy path location, and open in console when the search result is in focus                                              | 1            | Missing open in console [#2257](https://github.com/microsoft/PowerToys/issues/2257) |
+| 18     |  Users can see a tooltip describing actions to run as administrator, open file location, copy path location, and open in console when the buttons are hovered or are in focus                     | 1            | Done except open in console [#2257](https://github.com/microsoft/PowerToys/issues/2257) |
+| 19     |  Users can see the keyboard shortcut to run as administrator, open file location, copy path location, and open in console when the buttons are hovered or are in focus                                     | 1            | [#3419](https://github.com/microsoft/PowerToys/issues/3419) |
+| 20     |  Users can navigate through PowerLauncher by using up, down arrow ~~left, and right arrow~~ , and <kbd>Tab</kbd> from their keyboard                      | 1            | Done |
+| 21     | Pressing up and down arrow on the keyboard will switch between previous and next search result                                              | 1            | Done |
+| 22     | Pressing ~~right and left arrow~~ <kbd>Tab</kbd> on the keyboard will switch focus between the buttons on the focused search result                                             | 1            | Done |
+| 23     |  The first search result should be in focus automatically when users are typing in the search box                                              | 1            |                                                  | 1            | Done |
+| 24     | For multiple monitors, the interface should follow where the mouse cursor is located                                                                     | 1            | Done |
+| 25     | Users can navigate and open currently running applications/processes with at least one opened window                                                     | 2            | Done |
+| 26     | Users can pin selected application/file/folder at the top of the search result which ties to the search term they input in the search box                | 2            | [#3839](https://github.com/microsoft/PowerToys/issues/3839) |
+| 27     | Users can use keyboard shortcuts to open the search result                | 2            | [#4285](https://github.com/microsoft/PowerToys/issues/4285) |
+| 28     | When using multiple keyboard layouts, users can type using any keyboard which will map to the pressed keys                 | 2            | 
+| 29     | Users can search based on specified category | 2            | [#3347](https://github.com/microsoft/PowerToys/issues/3347) |
+| 30     | Users can install their own plugin to add additional capability to PowerLauncher                                                                         | 3            | [#3200](https://github.com/microsoft/PowerToys/issues/3200) |
+| 31     | Users should be able to use PowerLauncher as a calculator                                                                                                | 3            | Done, improvements: [#3697](https://github.com/microsoft/PowerToys/issues/3697) |
+| 32     | If user selects enter on a result of calculator, PowerLauncher should copy the result to clipboard                                                       | 3            | Done |
+| 33     | PowerLauncher should respect users’ default browser setting for web searches                                                                             | 3            | [#3245](https://github.com/microsoft/PowerToys/issues/3245) |
+| 34     | Users can search websites                                                                                                                                | 3            | [#3245](https://github.com/microsoft/PowerToys/issues/3245)
+| 35     | Users should be able to use PowerLauncher as a dictionary                                                                                                | 3            | [#3309](https://github.com/microsoft/PowerToys/issues/3309)
+| ~~36~~ | ~~Users should be able to see clipboard history~~                                                                                                            | ~~3~~            |
+| ~~37~~     | ~~Users should be able to see options in the context menu which are similar to explorer~~                                                                                                            | ~~3~~            |
+| 38     | Users can see preview of selected search result                                                                                                            | 3            | [#3310](https://github.com/microsoft/PowerToys/issues/3310) |
 
 ### 2.1.2 Settings
 
-| **No** | **Requirement**                                                               | **Priority** |
-| ------ | ----------------------------------------------------------------------------- | ------------ |
-| 1      | Users can set their own preference on search result                           | 1            |
+| **No** | **Requirement**                                                               | **Priority** | **Status/Issue #** |
+| ------ | ----------------------------------------------------------------------------- | ------------ |----------------|
+| 1      | Users can set their own preference on search result                           | 1            | [#3371](https://github.com/microsoft/PowerToys/issues/3371)
 | ~~2~~      | ~~Users can set their own preference on preferred search type~~                   | ~~1~~            |
-| 3      | Users can set the number of results shown on the menu                         | 1            |
-| 4      | Users can modify default keyboard shortcut to open PowerLauncher              | 1            |
+| 3      | Users can set the number of results shown on the menu                         | 1            | Done |
+| 4      | Users can modify default keyboard shortcut to open PowerLauncher              | 1            | Done |
 | ~~5~~      | ~~Users can modify default keyboard shortcut to open right-click context menu~~   | ~~1~~            |
 | ~~6~~      | ~~Users can modify default keyboard shortcut to open file location~~            | ~~1~~            |
 | ~~7~~      | ~~Users can modify default keyboard shortcut to copy path location~~ | ~~1~~            |
 | ~~8~~      | ~~Users can modify default keyboard shortcut to open in console~~            | ~~1~~            |
-| 9      | Users can set customize text size and text font                               | 2            |
-| 10     | Users can change the theme of PowerLauncher                                   | 3            |
-| 11     | Users can see third-party terminals in the dropdown list for default terminal | 3            |
-| 12     | Users can customize icon size in the search result | 3            |
+| 9      | Users can set customize text size and text font                               | 2            | [#3539](https://github.com/microsoft/PowerToys/issues/3539) |
+| 10     | Users can change the theme of PowerLauncher                                   | 3            | [#4034](https://github.com/microsoft/PowerToys/issues/4034) |
+| 11     | Users can see third-party terminals in the dropdown list for default terminal | 3            | [#4283](https://github.com/microsoft/PowerToys/issues/4283) |
+| 12     | Users can customize icon size in the search result | 3            | [#3503](https://github.com/microsoft/PowerToys/issues/3503) |
 
 PowerLauncher will have a settings UI to allow users to set their
 preference as follows:
@@ -293,20 +293,20 @@ In PowerToys General Settings:
 
 ### 2.1.3 Keyboard Shortcuts
 
-| **No** | **Requirement**                                                                                     | **Priority** |
-| ------ | --------------------------------------------------------------------------------------------------- | ------------ |
-| 1      | Users can choose to remove override of <kbd>Win</kbd>+<kbd>R</kbd> or <kbd>Win</kbd>+<kbd>S</kbd> to launch PowerLauncher                       | 1            |
-| 2      | Users can run an application as administrator when executing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> | 1 |
-| 3      | Users can copy path location when executing <kbd>Ctrl</kbd>+<kbd>C</kbd>                            | 1            |
-| 4      | Users can open file location when executing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>                            | 1            |
-| 5      | Users can open selected result in console when executing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>                            | 1            |
-| 6      | PowerLauncher should open when <kbd>Alt</kbd>+<kbd>Space</kbd> is executed                                                | 1            |
-| 7      | Users can close PowerLauncher by pressing <kbd>Esc</kbd> if the search box is empty                         | 1            |
+| **No** | **Requirement**                                                                                     | **Priority** | **Status/Issue #** |
+| ------ | --------------------------------------------------------------------------------------------------- | ------------ |-----|
+| 1      | Users can choose to override <kbd>Win</kbd>+<kbd>R</kbd> or <kbd>Win</kbd>+<kbd>S</kbd> to launch PowerLauncher                       | 1            | Done ([#2325](https://github.com/microsoft/PowerToys/issues/2325)) |
+| 2      | Users can run an application as administrator when executing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> | 1 | Done |
+| 3      | Users can copy path location when executing <kbd>Ctrl</kbd>+<kbd>C</kbd>                            | 1            | Done |
+| 4      | Users can open file location when executing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>                            | 1            | Done |
+| 5      | Users can open selected result in console when executing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd>                            | 1            | [#2257](https://github.com/microsoft/PowerToys/issues/2257) |
+| 6      | PowerLauncher should open when <kbd>Alt</kbd>+<kbd>Space</kbd> is executed                                                | 1            | Done |
+| 7      | Users can close PowerLauncher by pressing <kbd>Esc</kbd> ~~if the search box is empty~~ | 1            | Done |
 | ~~8~~      | ~~Users can auto-complete text suggestions (per words) by pressing <kbd>Tab</kbd>~~                                | ~~1~~            |
-| 8      | Users can navigate through search result and context menu buttons by pressing <kbd>Tab</kbd> | 1            |
-| 9      | Any changes in the keyboard shortcut in PowerLauncher should be reflected in Windows Shortcut Guide | 1            |
-| 10      | Users can use <kbd>Ctrl</kbd>+\<insert number> to launch from the search result | 2            |
-| 11      | Users can add custom aliases which tie to a specific application                                    | 3            |
+| 8      | Users can navigate through search result and context menu buttons by pressing <kbd>Tab</kbd> | 1            | Done |
+| 9      | Any changes in the keyboard shortcut in PowerLauncher should be reflected in Windows Shortcut Guide | 1            | [#4284](https://github.com/microsoft/PowerToys/issues/4284) |
+| 10      | Users can use <kbd>Ctrl</kbd>+\<insert number> to launch from the search result | 2            | [#4285](https://github.com/microsoft/PowerToys/issues/4285) |
+| 11      | Users can add custom aliases which tie to a specific application                                    | 3            | [#3363](https://github.com/microsoft/PowerToys/issues/3363) |
 
 ## 2.2 Measure Requirements
 
