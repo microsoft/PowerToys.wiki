@@ -219,7 +219,7 @@ launchers:
 | 28     | When using multiple keyboard layouts, users can type using any keyboard which will map to the pressed keys                 | 2            | 
 | 29     | Users can search based on specified category | 2            | [#3347](https://github.com/microsoft/PowerToys/issues/3347) |
 | 30     | Users can install their own plugin to add additional capability to PowerLauncher                                                                         | 3            | [#3200](https://github.com/microsoft/PowerToys/issues/3200) |
-| 31     | Users should be able to use PowerLauncher as a calculator                                                                                                | 3            | Done, improvements: [#3697](https://github.com/microsoft/PowerToys/issues/3697) |
+| 31     | Users should be able to use PowerLauncher as a calculator                                                                                                | 3            | Done, improvements: [#2265](https://github.com/microsoft/PowerToys/issues/2265) |
 | 32     | If user selects enter on a result of calculator, PowerLauncher should copy the result to clipboard                                                       | 3            | Done |
 | 33     | PowerLauncher should respect users’ default browser setting for web searches                                                                             | 3            | [#3245](https://github.com/microsoft/PowerToys/issues/3245) |
 | 34     | Users can search websites                                                                                                                                | 3            | [#3245](https://github.com/microsoft/PowerToys/issues/3245)
