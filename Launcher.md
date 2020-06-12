@@ -211,7 +211,7 @@ launchers:
 | 20     |  Users can navigate through PowerLauncher by using up, down arrow ~~left, and right arrow~~ , and <kbd>Tab</kbd> from their keyboard                      | 1            | Done |
 | 21     | Pressing up and down arrow on the keyboard will switch between previous and next search result                                              | 1            | Done |
 | 22     | Pressing ~~right and left arrow~~ <kbd>Tab</kbd> on the keyboard will switch focus between the buttons on the focused search result                                             | 1            | Done |
-| 23     |  The first search result should be in focus automatically when users are typing in the search box                                              | 1            |                                                  | 1            | Done |
+| 23     |  The first search result should be in focus automatically when users are typing in the search box                                              | 1            | Done |
 | 24     | For multiple monitors, the interface should follow where the mouse cursor is located                                                                     | 1            | Done |
 | 25     | Users can navigate and open currently running applications/processes with at least one opened window                                                     | 2            | Done |
 | 26     | Users can pin selected application/file/folder at the top of the search result which ties to the search term they input in the search box                | 2            | [#3839](https://github.com/microsoft/PowerToys/issues/3839) |
