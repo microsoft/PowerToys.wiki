@@ -4,16 +4,27 @@ FancyZones is a window manager that is designed to make it easy to arrange and s
 
 ![FancyZones](./images/fancyzones/FancyZones.png)
 
+## Getting started
+
 To get started with FancyZones, you need to enable the utility in PowerToys settings and then invoke the FancyZones editor UI.  
+
 There is a button in settings to invoke the editor, or you can press <code>Win+&grave;</code> (note that this shortcut can be changed in the settings dialog) to launch it.  
+
+### Multi-monitor help
+
 If you have multiple monitors, to edit the zone settings on each monitor, move the mouse to the desired monitor and then press <code>Win+&grave;</code> to launch the editor UI for that monitor, or move the PowerToys settings window to the desired monitor and then launch the editor UI using the `Edit zones` button.  
+
+## Picking a layout
 
 When first launched, the UI presents a list of zone layouts that can be quickly adjusted by how many windows are on the monitor.  Choosing a layout shows a preview of that layout on the monitor.  Pressing the save and close button sets that layout to the monitor.  
 
 ![FancyZones Picker](./images/fancyzones/Picker.png)
 
+### Creating a custom layout
+
 The editor also supports creating and saving custom layouts.  This functionality is in the `Custom` tab in the editor UI.  
 There are two ways to create custom zone layouts, window layout and table layout.  These can also be thought of as additive and subtractive models.  
+
 The additive window layout model starts with a blank layout and supports adding zones that can be dragged and resized similar to windows.  
 
 ![FancyZones Window Editor Mode](./images/fancyzones/WindowEditor.png)
@@ -22,8 +33,6 @@ The subtractive table layout model starts with a table layout and allows zones t
 To merge two zone, press and hold the left mouse button and drag the mouse until a second zone is selected, then release the button and a popup menu will show up.
 
 ![FancyZones Table Editor Mode](./images/fancyzones/TableEditor.png)
-
-The backlog for the utility can be found [here](https://github.com/Microsoft/PowerToys/tree/master/doc/planning/FancyZonesBacklog.md) and the source code is [here](https://github.com/Microsoft/PowerToys/tree/master/src/modules/fancyzones).
 
 ## Snapping a window to two zones (EXPERIMENTAL)
 
