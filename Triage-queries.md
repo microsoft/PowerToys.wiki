@@ -1,4 +1,4 @@
-Untriaged
+## Untriaged
 
 - [No labels](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+no%3Alabel)
 - [Triage needed](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+label%3ATriage-Needed)
