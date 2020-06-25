@@ -1,6 +1,5 @@
 ## Untriaged
 
-- [No labels](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+no%3Alabel)
 - [Triage needed](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+label%3ATriage-Needed)
 - [Backlog issues, not backlogged](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+-label%3AIdea-Enhancement+-label%3A%22Idea-New+PowerToy%22+-label%3AResolution-Fix-Committed+-milestone%3ABacklog+)
 
