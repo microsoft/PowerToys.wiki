@@ -56,6 +56,8 @@ FancyZones doesn't override the Windows 10 `Win+Shift+Arrow` to quickly move a w
 | --------- | ------------- |
 | Configure the zone editor hotkey | To change the default hotkey, click on the textbox (it's not necessary to select or delete the text) and then press on the keyboard the desired key combination |
 | Enable zones while dragging with the shift key | Toggles between auto-snap mode with the shift key disabling snapping during a drag and manual snap mode where pressing the shift key during a drag enables snapping |
+| Use a non-primary mouse button to toggle zone activation | When this option is on, clicking a non-primary mouse button toggles the zones activation |
+| Move windows between zones across all monitors when snapping with Win + Arrow | When this option is off, snapping with Win + Arrow cycles the window through the zones on the current monitor, when is on, it cycles the window through all the zones on all monitors |
 | Override Windows Snap hotkeys (Win+Arrow) to move between zones | When this option is on and FancyZones is running, it overrides two Windows Snap keys: `Win+Left Arrow` and `Win+Right Arrow` |
 | Keep windows in their zones when the screen resolution changes | After a screen resolution change, if this setting is enabled, FancyZones will resize and reposition windows into the zones they were previously in |
 | Keep windows in their zones when the active FancyZones layout changes | When this option is on, FancyZones will resize and position windows into the new zone layout by maintaining the previous zone number location of each window |
@@ -63,7 +65,7 @@ FancyZones doesn't override the Windows 10 `Win+Shift+Arrow` to quickly move a w
 | Move newly created windows to the last known zone | Automatically move a newly opened window into the last zone location that application was in |
 | Follow mouse cursor instead of focus when launching editor in a multi-monitor  environment | When this option is on, the editor hotkey will launch the editor on the monitor where the mouse cursor is, when this option is off, the editor hotkey will launch the editor on monitor where the current active window is  |
 | Show zones on all monitors while dragging a window | By default FancyZones shows only the zones available on the current monitor, this feature may have performance impact when turned on |
-| Show zones on all monitors while dragging a window | When the zones are activated, the dragged window is made transparent to improve the zones visibility |
+| Make dragged window transparent | When the zones are activated, the dragged window is made transparent to improve the zones visibility |
 | Zone highlight color (Default #008CFF) | The color that a zone becomes when it is the active drop target during a window drag |
 | Zone Inactive color (Default #F5FCFF) | The color that zones become when they are not an active drop during a window drag |
 | Zone border color (Default #FFFFFF) | The color of the border of active and inactive zones |
