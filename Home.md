@@ -10,6 +10,7 @@ Welcome to PowerToys!
 - [PowerRename](https://aka.ms/PowerToysOverview_PowerRename)
 - [PowerToys Run](https://aka.ms/PowerToysOverview_PowerToysRun)
 - [Shortcut Guide](https://aka.ms/PowerToysOverview_ShortcutGuide)
+- [Running PowerToys elevated](https://aka.ms/powertoysDetectedElevatedHelp)
 
 ## PowerToys core team items
 
