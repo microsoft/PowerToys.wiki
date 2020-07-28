@@ -44,5 +44,5 @@ These are the two scenarios we will not work in:
    - Global level shortcuts remapping
    - App-targeted shortcuts remapping
 
-[uac]: ..mages/runAsAdmin/uac.png "User access control (UAC)"
-[elevatedWindow]: ../images/runAsAdmin/elevatedWindows.png "Run as admin"
+[uac]: images/runAsAdmin/uac.png "User access control (UAC)"
+[elevatedWindow]: images/runAsAdmin/elevatedWindows.png "Run as admin"
