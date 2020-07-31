@@ -15,18 +15,43 @@ To remap a key to another key, click the <kbd>Remap a Key</kbd> button to launch
 
 ![alt text][remapkey]
 
-## 1.3 Remap Shortcuts (Global-only)
-Currently you are only able to remap global level shortcuts (they apply to your whole OS), but **app-specific shortcuts are coming soon!**
+## 1.2.1 Key to Shortcut
+To remap a key to a shortcut, you are now able to enter a shortcut in the second column. For example, if you want physically press "C" and that result in "Ctrl + V", "C" would be in your Key column and "Ctrl + V" in your second column. **Remember, any mappings will be maintained even if part of a larger shortcut.** This means pressing "Win + C" would result in "Win + Ctrl + V" (since C is mapped to "Ctrl + V")
+
+## 1.3 Remap Shortcuts
 
 To change how you invoke a particular shortcut, click the <kbd>Remap a shortcut</kbd> button to
 launch the Remap Shortcuts UI. When first launched, you are met with no predefined mappings and must click the <kbd>+</kbd> button to add a new remap. The "Shortcut" is the shortcut you want to change and the "Mapped To" is the shortcut you want to change it
-to. Ex. If you want <kbd>Ctrl</kbd>+<kbd>C</kbd> to paste, <kbd>Ctrl</kbd>+<kbd>C</kbd> is the "Shortcut" and <kbd>Ctrl</kbd>+<kbd>V</kbd> is the "Mapped To". Here are a few rules to shortcuts as you get started:
+to. Ex. If you want <kbd>Ctrl</kbd>+<kbd>C</kbd> to paste, <kbd>Ctrl</kbd>+<kbd>C</kbd> is the "Shortcut" and <kbd>Ctrl</kbd>+<kbd>V</kbd> is the "Mapped To". Here are a few rules to shortcuts as you get started (these rules only apply on the Shortcut column):
    
 - Shortcuts must begin with a modifier key (<kbd>Ctrl</kbd>, <kbd>Shift</kbd>, <kbd>Alt</kbd>, <kbd>![alt text][winlogo]</kbd>)
 - Shortcuts must end with an action key (all non-modifier keys) 
 - Shortcuts cannot be longer than 3 keys  
 
 ![alt text][remapshort]
+
+## 1.2.1 Shortcut to Key
+To remap a shortcut to a key, you are now able to enter a single action key in the second column. For example, if you want physically press "Win + D" and that result in "Alt", "Win + D" would be in your first column and "Alt" in your second column. **Remember, any mappings will be maintained even if part of a larger shortcut.** This means pressing "Win + D + A" would result in "Alt + A" (since "Win + D" is mapped to "Alt").
+
+## 1.2.2 App-specific shortcuts
+KBM introduced app-specific shortcuts which means you can now remap shortcuts (modifier(s) + action key) in specific apps. If you've been frustrated that searching your inbox in Outlook is "Ctrl + E" and you want to instead use "Ctrl + F", you can enter the remapping and enter "outlook" as your "Target App"! Remember, **the KBM app will only accept process-names not application names**, so for Microsoft Edge that would be "msedge" not Microsoft Edge.
+
+Here are a few handy process names for popular apps! If you want to find a process name, open Powershell and enter the command "get-process". This will result in a list of all open applications process names. 
+
+  | **Application**   |   **Process name** |
+  | ------------------| ---------------------------------------------------------------------------------|
+  | Microsoft Edge    |  msedge.exe   |
+  | OneNote           |  onenote.exe  |
+  | Outlook           |  outlook.exe  |
+  | Teams             |  Teams.exe    |
+  | Adobe Photoshop   |               |
+  | File Explorer     |  explorer.exe |
+  | Spotify Music     |  spotify.exe  |
+  | Google Chrome     |  chrome.exe   |
+  | Excel             |  excel.exe    |
+  | Word              |  winword.exe  |
+  | Powerpoint        |  powerpnt.exe |
+
 
 ### 1.4 Keys that cannot be remapped:
 
