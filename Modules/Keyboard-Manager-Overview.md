@@ -36,7 +36,7 @@ To remap a shortcut to a key, you are now able to enter a single action key in t
 ## 1.2.2 App-specific shortcuts
 KBM introduced app-specific shortcuts which means you can now remap shortcuts (modifier(s) + action key) in specific apps. If you've been frustrated that searching your inbox in Outlook is "Ctrl + E" and you want to instead use "Ctrl + F", you can enter the remapping and enter "outlook" as your "Target App"! Remember, **the KBM app will only accept process-names not application names**, so for Microsoft Edge that would be "msedge" not Microsoft Edge.
 
-Here are a few handy process names for popular apps! If you want to find a process name, open Powershell and enter the command "get-process". This will result in a list of all open applications process names. 
+Here are a few handy process names for popular apps! If you want to find a process name, open powershell and enter the command "get-process" or terminal and enter the command "tasklist". This will result in a list of all open applications process names. 
 
   | **Application**   |   **Process name** |
   | ------------------| ---------------------------------------------------------------------------------|
@@ -44,7 +44,7 @@ Here are a few handy process names for popular apps! If you want to find a proce
   | OneNote           |  onenote.exe  |
   | Outlook           |  outlook.exe  |
   | Teams             |  Teams.exe    |
-  | Adobe Photoshop   |               |
+  | Adobe Photoshop   |  Photoshop.exe|
   | File Explorer     |  explorer.exe |
   | Spotify Music     |  spotify.exe  |
   | Google Chrome     |  chrome.exe   |
