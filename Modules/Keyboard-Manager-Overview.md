@@ -81,13 +81,7 @@ Orphaning a key means that you mapped it to another key and no longer have anyth
 - **Question**: *Do I have to turn off my computer for the remapping to take effect?*
   - No, as of now, all you need to do is press apply.
 
-- **Question**: *Can I remap a shortcut to a single key?*
-  - No, we hope to support this soon.
-
 - **Question**: *Where are the Mac/Linux profiles?*
-  - This is the beta release; we will have these features in our V1
-
-- **Question**: *Why can’t I remap a shortcut for a specific app?*
   - This is the beta release; we will have these features in our V1
 
 - **Question**: *Will this work on video games?*
