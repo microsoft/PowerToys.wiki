@@ -12,6 +12,9 @@ Press and hold the keyboard Windows key for about 1 second, an overlay appears s
 
 Releasing the Windows key will make the overlay disappear.  If the shortcut guide was visible for less than a second, the start menu will appear after the shortcut guide is dismissed.
 
+As an alternative shortcut, press the keyboard Windows key and the `?` key once to make it appear, press it again to dismiss it.
+Depending on the keyboard layout, you may have to press `Win + Shift + ?`.
+
 ![Image of the Overlay](./images/shortcut_guide/usage.png)
 
 Windows key keyboard shortcuts can be used while the guide is being shown and the result of those shortcuts (active window moved, arrow shortcut behavior changes, etc) will be displayed in the guide.
