@@ -61,6 +61,20 @@ Ex: txt.txt ->  NewName.txt
 Only the file extension portion (not the file name) is modified by the operation.
 Ex: txt.txt -> txt.NewExtension
 
+## File Creation Date Replace Notation
+
+File's creation date and time attributes can be used while renaming. Simply use variable pattern in `Replace with` text area according to the table to retrieve related info from files attributes.
+Assume a file is created at 20.07.2020 19:30:32:125
+|Attribute|Usage|Retrieved value
+|---|:---:|:---:|
+|Year|$YYYY|2020
+|Month|$MM|07
+|Day|$DD|20
+|Hours|$hh|19
+|Minutes|$mm|30
+|Seconds|$ss|32
+|Milliseconds|$fff|125
+
 ## Regular Expressions
 
 For most use cases, a simple search and replace is sufficient.  Other users will need more control over.  That is where Regular Expressions come in.  Regular Expressions define a search pattern for text.  Regular expressions can be used to search, edit and manipulate text. The pattern defined by the regular expression may match one or several times or not at all for a given string.  PowerRename uses the ECMAScript grammar, which is common amongst modern programming languages.
