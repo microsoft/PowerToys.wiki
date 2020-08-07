@@ -9,8 +9,7 @@
 - [Color picker - #864](https://github.com/microsoft/PowerToys/issues/864) - **done in 0.20**
 
 ## Presenter utilities
-- [On-screen overlay of commands / shortcuts - #981
-https://github.com/microsoft/PowerToys/issues/981
+- [On-screen overlay of commands / shortcuts - #981](https://github.com/microsoft/PowerToys/issues/981)
 - highlight mouse when clicked - no issue yet
 
 ## Ease of use utilities
