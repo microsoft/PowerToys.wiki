@@ -34,10 +34,11 @@ To merge two zone, press and hold the left mouse button and drag the mouse until
 
 ![FancyZones Table Editor Mode](./images/fancyzones/TableEditor.png)
 
-## Snapping a window to two zones (EXPERIMENTAL)
+## Snapping a window to two or more zones
 
 If two zones are adjacent, a window can be snapped to the sum of their area (rounded to the minimum rectangle that contains both). When the mouse cursor in near the common edge of two zones, both zones are activated simultaneously, allowing to drop the window on both.  
-**NOTE:** when snapping a window to two zones, restoring the window when the app is restarted is not supported yet.
+
+It's also possible to snap to any number of zones: first drag we window until one zone is activated, then press and hold the `Control` key while dragging the window to select multiple zones.
 
 ![Two Zones Activation](./images/fancyzones/TwoZonesActivation.png)
 
