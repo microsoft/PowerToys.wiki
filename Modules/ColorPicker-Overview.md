@@ -19,6 +19,5 @@ Copied color will be stored in your clipboard in the format that is configured i
 Color picker will let you change following settings:
 * Activation shortcut 
 * The format of a copied color (HEX or RGB)
-* You can choose to switch your cursor when picking a color or keep your current one
 
 ![ColorPickerSettings](./images/colorpicker/ColorPickerSettings.png)
