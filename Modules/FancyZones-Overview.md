@@ -14,6 +14,10 @@ There is a button in settings to invoke the editor, or you can press <code>Win+&
 
 If you have multiple monitors, to edit the zone settings on each monitor, move the mouse to the desired monitor and then press <code>Win+&grave;</code> to launch the editor UI for that monitor, or move the PowerToys settings window to the desired monitor and then launch the editor UI using the `Edit zones` button.  
 
+### Applications running as admin (elevated) and having FancyZones react to them
+
+If you have applications that are elevated, please read [PowerToys and running as Administrator](https://github.com/microsoft/PowerToys/wiki/PowerToys-and-running-as-Administrator) for more information.
+
 ## Picking a layout
 
 When first launched, the UI presents a list of zone layouts that can be quickly adjusted by how many windows are on the monitor.  Choosing a layout shows a preview of that layout on the monitor.  Pressing the save and close button sets that layout to the monitor.  
