@@ -43,6 +43,8 @@ These are the two scenarios we will not work in:
    - key to key remapping
    - Global level shortcuts remapping
    - App-targeted shortcuts remapping
+4. PowerToys Run
+   - Display shortcut
 
 [uac]: images/runAsAdmin/uac.png "User access control (UAC)"
 [elevatedWindow]: images/runAsAdmin/elevatedWindows.png "Run as admin"
