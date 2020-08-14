@@ -35,8 +35,8 @@ These are the two scenarios we will not work in:
 ### PowerToys affected
 
 1. FancyZones
-   - Snapping a window into a zone
-   - Moving the window to a different zone
+   - Snapping an elevated window (e.g. command prompt) into a Fancy Zone
+   - Moving the elevated window to a different zone
 2. Shortcut guide
    - Display shortcut
 3. Keyboard remapper
