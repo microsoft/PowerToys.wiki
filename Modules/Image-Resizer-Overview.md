@@ -25,3 +25,17 @@ The user can change the fallback encoder (the one it uses when it can't save as 
 ## File
 
 The user can modify the format of the file name of the resized image. They can also choose to retain the original _last modified_ date on the resized image.
+
+## Additional features
+
+### Auto width/height
+
+You can leave the height or width empty. This will honor the specified dimension and "lock" the other dimension to a value proportional to the original image's aspect ratio.
+
+### Flipping
+
+If you specify a negative width and/or height, the image will be flipped horizontally and/or vertically.
+
+### Sub-directories
+
+You can specify a directory in the filename format to group resized images into sub-directories. For example, a value of `%2\%1` would save the resized image to `Small\Sample.jpg`
