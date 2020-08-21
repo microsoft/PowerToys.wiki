@@ -18,9 +18,9 @@ TEXT
 
 TEXT
 
-## 9. Existing solutions and expectations 
+## 2. Existing solutions and expectations 
 
-#### 9.X Name
+#### 2.X Name
 
 Include positives about the existing solution and things that we should be aware for a positive experience inside PowerToys
 
