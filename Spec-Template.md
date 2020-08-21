@@ -80,7 +80,21 @@ TEXT
 | 1 | TEXT | P0 |
 | 2 | | |
 
-### 6.x additional detail (6.3 to 6.x)
+### 6.3 Accessibility 
+
+| # | Definition | Priority |
+|---|------------|----------|
+| 1 | TEXT | P0 |
+| 2 | | |
+
+### 6.4 Security
+
+| # | Definition | Priority |
+|---|------------|----------|
+| 1 | TEXT | P0 |
+| 2 | | |
+
+### 6.x additional detail (6.5 to 6.x)
 
 | # | Definition | Pri |
 |---|------------|-----|
