@@ -6,7 +6,7 @@
 
 - **What is it:** quick TLDR 
 - **Authors:** who wrote it
-- **Spec Status:** Review
+- **Spec Status:** Draft|In Review|Final
 
 ## 1. Overview
 
