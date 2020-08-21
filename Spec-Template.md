@@ -16,7 +16,7 @@ TEXT
 
 ### 1.2 Core Scenarios
 
-TEXT
+- Item
 
 ### 1.3. Existing solutions and expectations 
 
