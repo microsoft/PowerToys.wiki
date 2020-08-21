@@ -118,5 +118,9 @@ TEXT + imgs
 | 1 | TEXT | TEXT | P0 |
 | 1 | | | |
 
+## 9. Future considerations
+
+TEXT
+
 ## 9. Appendix
 
