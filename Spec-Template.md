@@ -1,3 +1,5 @@
+#DRAFT
+
 # Name of feature
 
 <img align="right" width="200" src="./images/Logo.jpg" />
@@ -12,21 +14,17 @@
 
 TEXT
 
-## 2. Comms
-
-### 2.1 Press release
+### 1.2 Narr (max 150 words)
 
 TEXT
 
-### 2.2 Elevator pitch
+## 9. Existing solutions and expectations 
 
-TEXT
+#### 9.X Name
 
-### 2.3 Tweet (280 char)
+Include positives about the existing solution and things that we should be aware for a positive experience inside PowerToys
 
-TEXT
-
-## 2. Goals/Non-goals
+## 3. Goals/Non-goals
 
 ### 3.1 Goals
 
@@ -43,6 +41,20 @@ TEXT
 TEXT
 
 ### 4.X Additional paths / scenarios (4.2 to 4.x)
+
+TEXT
+
+## 2. Comms
+
+### 2.1 Press release
+
+TEXT
+
+### 2.2 Elevator pitch
+
+TEXT
+
+### 2.3 Tweet (280 char)
 
 TEXT
 
@@ -94,8 +106,3 @@ TEXT + imgs
 
 ## 9. Appendix
 
-### 9.1 Existing solutions and expectations 
-
-#### 9.1.1 Name
-
-Include positives about the existing solution and things that we should be aware for a positive experience inside PowerToys
