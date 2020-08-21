@@ -1,5 +1,11 @@
 # DRAFT
 
+## Ongoing improvements
+
+- Unify UX onto WinUI 3
+- Accessibility work
+- FancyZones Editor v2
+
 ## Dev focused utilities
 
 - [Quick Terminate App - #322](https://github.com/microsoft/PowerToys/issues/322)
