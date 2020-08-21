@@ -14,7 +14,7 @@
 
 TEXT
 
-### 1.2 Narr (max 150 words)
+### 1.2 Core Scenarios
 
 TEXT
 
