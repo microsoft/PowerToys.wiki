@@ -18,47 +18,47 @@ TEXT
 
 TEXT
 
-## 2. Existing solutions and expectations 
+### 1.3. Existing solutions and expectations 
 
-#### 2.X Name
+#### 1.3.X Name
 
 Include positives about the existing solution and things that we should be aware for a positive experience inside PowerToys
 
-## 3. Goals/Non-goals
+### 1.4 Goals/Non-goals
 
-### 3.1 Goals
-
- - Item
-
-### 3.2 Non-goals
+#### 1.4.1 Goals
 
  - Item
 
-## 4. Scenarios
+#### 1.4.2 Non-goals
 
-### 4.1 Golden path
+ - Item
 
-TEXT
+## 2. Scenarios
 
-### 4.X Additional paths / scenarios (4.2 to 4.x)
-
-TEXT
-
-## 2. Comms
-
-### 2.1 Press release
+### 2.1 Golden path
 
 TEXT
 
-### 2.2 Elevator pitch
+### 2.X Additional paths / scenarios (4.2 to 4.x)
 
 TEXT
 
-### 2.3 Tweet (280 char)
+## 3. Comms
+
+### 3.1 Press release
 
 TEXT
 
-## 5. Key definitions
+### 3.2 Elevator pitch
+
+TEXT
+
+### 3.3 Tweet (280 char)
+
+TEXT
+
+## 4. Key definitions
 
 | Term | Definition |
 |------|------------|
