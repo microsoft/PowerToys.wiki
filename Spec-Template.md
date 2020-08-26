@@ -1,4 +1,4 @@
-# DRAFT - NUMBERS AND SECTIONS OFF
+# DRAFT
 
 # Name of feature
 
