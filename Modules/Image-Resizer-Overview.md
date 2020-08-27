@@ -18,6 +18,12 @@ Image Resizer allows the user to configure the following settings:
 
 The user can add new preset sizes. Each size can be configured as Fill, Fit or Stretch. The dimension to be used for resizing can also be configured as Centimeters, Inches, Percent and Pixels.
 
+### Fill vs Fit vs Stretch
+
+- **Fill:** Takes the larger of the width and height scale value and applies that to the other scale value, zoom in and crop the image.
+- **Fit:** Takes the smaller of the width and height scale value and applies that to the other scale value.
+- **Stretch:** Will make the image fit within the height/width bounding box. There is an excellent chance the image will distort since the scaling ratio won't be the same in the new image size.
+
 ## Encoding
 
 The user can change the fallback encoder (the one it uses when it can't save as the original format) and modify PNG, JPEG and TIFF settings.
