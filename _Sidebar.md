@@ -11,7 +11,8 @@
 
 ## Roadmap
 
-- [v1.0 strategy](./Version-1.0-Strategy)
+- [Roadmap](./Roadmap)
+- [Stable strategy](./Version-1.0-Strategy)
 
 ## Planning
 
