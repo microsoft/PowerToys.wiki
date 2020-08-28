@@ -20,9 +20,11 @@ The user can add new preset sizes. Each size can be configured as Fill, Fit or S
 
 ### Fill vs Fit vs Stretch
 
-- **Fill:** Takes the larger of the width and height scale value and applies that to the other scale value, zoom in and crop the image.
-- **Fit:** Takes the smaller of the width and height scale value and applies that to the other scale value.
-- **Stretch:** Will make the image fit within the height/width bounding box. There is an excellent chance the image will distort since the scaling ratio won't be the same in the new image size.
+- **Fill:** Fills the entire specified size with the image. Scales the image proportionally. Crops the image as needed.
+- **Fit:** Fits the entire image into the specified size. Scales the image proportionally. Does not crop the image.
+- **Stretch:** Fills the entire specified size with the image. Stretches the image disproportionally as needed. Does not crop the image
+
+ℹ The width and height of the specified size may be swapped to match the orientation (portrait/landscape) of the current image. To always use the width and height as specified, uncheck `Ignore the orientation of pictures`.
 
 ## Encoding
 
