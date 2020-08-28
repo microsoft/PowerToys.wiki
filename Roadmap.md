@@ -13,30 +13,31 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 ## Backlog priority list (in order)
 
 1. Video conference mute utility
-2. Stability for all PT
-3. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker)
-4. Localization pipeline
-5. FZ Editor get multi-mon support
-6. FZ Editor get hotkey layout swap
-7. OOBE
+1. Stability for all PT
+1. OS Detection fix
+1. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker)
+1. Localization pipeline
+1. FZ Editor get multi-mon support
+1. FZ Editor get hotkey layout swap
+1. OOBE
    1. FZ Default layout to 3 zone priority grid so it is on by default
    1. New user prompt with TLDR for hot keys
    1. Upgrade prompt with what is new
-8. Shortcut Guide v2 - #890
-9. Accessibility work for all PT
-10. Settings to WinUI3. (including KBM)
-11. Support x86 and ARM processor support
-11. PT Run Plugin management screen (enable / disable, could add in extra weighting option)
-2. Migrate UX's to standardize on WinUI 3
-3. GIF / Video Screen Record - #143
+1. Shortcut Guide v2 - #890
+1. Accessibility work for all PT
+1. Settings to WinUI3. (including KBM)
+1. Support x86 and ARM processor support
+1. PT Run Plugin management screen (enable / disable, could add in extra weighting option)
+1. Migrate UX's to standardize on WinUI 3
+1. GIF / Video Screen Record - #143
    1. On-screen overlay of commands / shortcuts - #981
    1. highlight mouse when clicked - no issue
-4. Always on top - #13
-5. Font Rendering - no issue
-6. Quick Terminate App - #322
-10. Virtual Desktop++
-11. FancyZone editor v2
-7. Mac Style "Find cursor" ease of access (shake to find) - #131
-8. Paste as plain text - #1684
-9. Who has my file in use - #114
+1. Always on top - #13
+1. Font Rendering - no issue
+1. Quick Terminate App - #322
+1. Virtual Desktop++
+1. FancyZone editor v2
+1. Mac Style "Find cursor" ease of access (shake to find) - #131
+1. Paste as plain text - #1684
+1. Who has my file in use - #114
 
