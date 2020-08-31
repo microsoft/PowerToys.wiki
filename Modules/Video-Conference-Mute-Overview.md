@@ -18,14 +18,31 @@ Due to these known issues, we're only putting this in a pre-release installer fo
 - <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> to toggle video
 - <kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>A</kbd> to toggle microphone
 
-When the camera is in use, you'll see this wonderful dialog on where you set it on your screen.
+When the camera is in use, you'll see this wonderful dialog on where you set it on your screen to get your state.  With a quick click or a keystroke, your state will be updated.
 
 ![Image of the Overlay option in Windows](./images/videoConference/vcWindow.png)
 
 ## Setup
+
+To have the camera set, all you need to do is select the PowerToys camera.
 
 ![Image of the Teams changing default camera](./images/videoConference/CameraSelection.png)
 
 ## Settings 
 
 ![Image of the Teams changing default camera](./images/videoConference/settings.png)
+
+- **Hot keys:** Shortcut to trigger actions
+- **Selected camera to stream:** What camera does PowerToys use to stream from
+- **Camera overlay image:** an image to inject versus a black screen
+- **Control overlay:** Where on the screen do you want the overlay dialog
+- **Show overlay on:** What monitor(s) do you want the control 
+
+## How does this work under the hood
+
+Why do we do this you may ask?  Well, an application interacting with audio is different than video.  If a webcam stops working, the applications tend to not recover until the API does a full reset. If you were to toggle the global privacy webcam on / off while using your webcam, you'll experience most things won't recover.
+
+So, how does PowerToys handle this so you can keep streaming?
+
+- **Audio:** PowerToys uses global microphone mute API in Windows.  Apps should recover when this is toggled on and off.
+- **Video:** PowerToys has a virtual driver for the webcam. We route the video through the driver and back to the application.  When a user tells us to stop broadcasting the video, we stop streaming.  The application itself still thinks it is getting video except all it is getting is a stream of black. When you toggle the stream back on, the driver just stops injecting black 😊
