@@ -13,9 +13,9 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 ## Backlog priority list (in order)
 
 1. Video conference mute utility
+1. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker)
 1. Stability for all PT
 1. OS Detection fix
-1. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker)
 1. Localization pipeline
 1. FZ Editor get multi-mon support
 1. FZ Editor get hotkey layout swap
