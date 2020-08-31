@@ -19,25 +19,25 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. Localization pipeline
 1. FZ Editor get multi-mon support
 1. FZ Editor get hotkey layout swap
-1. Initial Onboarding / OOBE [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
-   1. FZ Default layout to 3 zone priority grid so it is on by default [#4292](https://github.com/microsoft/PowerToys/issues/4292)
-   1. New user prompt with TLDR for hot keys [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
-   1. Upgrade prompt with what is new [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
-1. Shortcut Guide v2 - #890
+1. Initial Onboarding / OOBE - [#1285](https://github.com/microsoft/PowerToys/issues/1285)
+   1. FZ Default layout to 3 zone priority grid so it is on by default - [#4292](https://github.com/microsoft/PowerToys/issues/4292)
+   1. New user prompt with TLDR for hot keys - [#1285 /w design mock link](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
+   1. Upgrade prompt with what is new - [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
+1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
 1. Accessibility work for all PT
 1. Settings to WinUI3. (including KBM)
-1. Support x86 and ARM processor support
+1. Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
 1. PT Run Plugin management screen (enable / disable, could add in extra weighting option)
 1. Migrate UX's to standardize on WinUI 3
-1. GIF / Video Screen Record - #143
-   1. On-screen overlay of commands / shortcuts - #981
+1. GIF / Video Screen Record - [#143](https://github.com/microsoft/PowerToys/issues/143)
+   1. On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
    1. highlight mouse when clicked - no issue
-1. Always on top - #13
+1. Always on top - [#13](https://github.com/microsoft/PowerToys/issues/13)
 1. Font Rendering - no issue
-1. Quick Terminate App - #322
+1. Quick Terminate App - [#322](https://github.com/microsoft/PowerToys/issues/322)
 1. Virtual Desktop++
 1. FancyZone editor v2
-1. Mac Style "Find cursor" ease of access (shake to find) - #131
-1. Paste as plain text - #1684
-1. Who has my file in use - #114
-
+1. Mac Style "Find cursor" ease of access (shake to find) - [#131](https://github.com/microsoft/PowerToys/issues/131)
+1. Paste as plain text - [#1684](https://github.com/microsoft/PowerToys/issues/1684)
+1. Who has my file in use - [#114](https://github.com/microsoft/PowerToys/issues/114)
+1. Support x86 processor support - [#602](https://github.com/microsoft/PowerToys/issues/602)
