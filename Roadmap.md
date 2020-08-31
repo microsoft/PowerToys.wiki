@@ -19,10 +19,10 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. Localization pipeline
 1. FZ Editor get multi-mon support
 1. FZ Editor get hotkey layout swap
-1. OOBE
-   1. FZ Default layout to 3 zone priority grid so it is on by default
-   1. New user prompt with TLDR for hot keys
-   1. Upgrade prompt with what is new
+1. Initial Onboarding / OOBE [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
+   1. FZ Default layout to 3 zone priority grid so it is on by default [#4292](https://github.com/microsoft/PowerToys/issues/4292)
+   1. New user prompt with TLDR for hot keys [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
+   1. Upgrade prompt with what is new [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
 1. Shortcut Guide v2 - #890
 1. Accessibility work for all PT
 1. Settings to WinUI3. (including KBM)
