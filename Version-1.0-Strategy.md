@@ -134,8 +134,9 @@ We are driving to what we are calling "stability".  Stability is defined by [thi
 - 0.19 (June)
   - Stability / bug fixes / quality push
 - 0.20 (July)
-  - FZ Editor v2 init release
-  - OOBE ships
+  - Stability / bug fixes / quality push
+  - ~~FZ Editor v2 init release~~
+  - ~~OOBE ships~~
 - 0.21 (August)
   - ~~Shortcut guide init release~~
   - Stability / bug fixes / quality push
@@ -146,9 +147,10 @@ We are driving to what we are calling "stability".  Stability is defined by [thi
   - Keystroke elevation issue
 - 0.24 (October)
   - Stability / bug fixes / quality push
-   - OS Detection fix
+  - OS Detection fix
 - 0.25 (November)
   - Stability / bug fixes / quality push
+  - OOBE
   - See prioritized list
 - 0.26 (December)
   - Stability / bug fixes / quality push
