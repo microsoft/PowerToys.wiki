@@ -12,13 +12,16 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 ## Backlog priority list (in order)
 
+### Road to stabilization
+
 1. Video conference mute utility
 1. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker)
-1. Stability for all PT
+1. Stability for all existing PT
 1. OS Detection fix
 1. Localization pipeline
-1. FZ Editor get multi-mon support
-1. FZ Editor get hotkey layout swap
+1. FancyZone improvements
+   1. FZ Editor get multi-mon support
+   1. FZ Editor get hotkey layout swap
 1. Initial Onboarding / OOBE - [#1285](https://github.com/microsoft/PowerToys/issues/1285)
    1. FZ Default layout to 3 zone priority grid so it is on by default - [#4292](https://github.com/microsoft/PowerToys/issues/4292)
    1. New user prompt with TLDR for hot keys - [#1285 /w design mock link](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
@@ -28,6 +31,9 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. Settings to WinUI3. (including KBM)
 1. Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
 1. PT Run Plugin management screen (enable / disable, could add in extra weighting option)
+
+## Post-stabilization
+
 1. Migrate UX's to standardize on WinUI 3
 1. GIF / Video Screen Record - [#143](https://github.com/microsoft/PowerToys/issues/143)
    1. On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
