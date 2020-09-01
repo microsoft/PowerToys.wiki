@@ -2,7 +2,7 @@
 
 - **What is it:** Defining what work items need to happen for v1.0.  From here we can determine our workback schedule.
 - **Authors:** Clint Rutkas
-- **Spec Status:** Draft
+- **Spec Status:** Living document 
 
 # 1. Overview
 
@@ -118,7 +118,9 @@ Expected Impact: Business, Customer, and Technology Outcomes, Experiments ...
 - SVG preview pane for Explorer (#963)
 - Alt-Tab launcher (#861)
 
-# 4. Timelines for v1.0
+# 4. Timelines for stability
+
+We are driving to what we are calling "stability".  Stability is defined by [this list of items in our roadmap](https://github.com/microsoft/PowerToys/wiki/Roadmap#road-to-stabilization).
 
 - 0.16 (March)
   - SVG/Markdown panes, image resizer, 
@@ -132,21 +134,28 @@ Expected Impact: Business, Customer, and Technology Outcomes, Experiments ...
 - 0.19 (June)
   - Stability / bug fixes / quality push
 - 0.20 (July)
-  - FZ Editor v2 init release
-  - OOBE ships
+  - Stability / bug fixes / quality push
+  - ~~FZ Editor v2 init release~~
+  - ~~OOBE ships~~
 - 0.21 (August)
-  - Shortcut guide init release
-- 1.0 (September)
-  - Stability / quality / fit and finish
+  - ~~Shortcut guide init release~~
+  - Stability / bug fixes / quality push
+  - Video conference mute pre-release (0.22 pre-release)
+- 0.23 (September)
+  - Video conference mute initial release
+  - Localization initial release
+  - Keystroke elevation issue
+- 0.24 (October)
+  - Stability / bug fixes / quality push
+  - OS Detection fix
+- 0.25 (November)
+  - Stability / bug fixes / quality push
+  - OOBE
+  - See prioritized list
+- 0.26 (December)
+  - Stability / bug fixes / quality push
+  - See prioritized list
 
-# 5. Utilities suggested for beyond v1
+# 5. Utilities suggested for beyond stable
 
-- Virtual Desktop++ v1.0
-- Maximize to new virtual desktop
-- Animated Gif recorder (#143)
-- PowerMenu (#641)
-  - End Task in taskbar context menu (#322)
-  - Always on top in taskbar context menu (#13)
-  - File hash (#57)
-- End Task with mouse
-- Find my cursor (#131)
+Please reference the [roadmap document](https://github.com/microsoft/PowerToys/wiki/Roadmap) for a prioritized list of scenarios as a team we're directly targeting.  This list can change as it is a living document.

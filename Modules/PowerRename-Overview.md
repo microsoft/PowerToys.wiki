@@ -63,17 +63,30 @@ Ex: txt.txt -> txt.NewExtension
 
 ## File Creation Date Replace Notation
 
-File's creation date and time attributes can be used while renaming. Simply use variable pattern in `Replace with` text area according to the table to retrieve related info from files attributes.
-Assume a file is created at 20.07.2020 19:30:32:125
-|Attribute|Usage|Retrieved value
-|---|:---:|:---:|
-|Year|$YYYY|2020
-|Month|$MM|07
-|Day|$DD|20
-|Hours|$hh|19
-|Minutes|$mm|30
-|Seconds|$ss|32
-|Milliseconds|$fff|125
+File's creation date and time attributes can be used while renaming. Simply use variable pattern in `Replace with` text area according to the table below to retrieve related info from files attributes.
+
+Usage|Explanation
+|:---|:---|
+|$YYYY|Year represented by a full four or five digits, depending on the calendar used.
+|$YY|Year represented only by the last two digits. A leading zero is added for single-digit years.
+|$Y|Year represented only by the last digit.
+|$MMMM|Name of the month
+|$MMM|Abbreviated name of the month
+|$MM|Month as digits with leading zeros for single-digit months.
+|$M|Month as digits without leading zeros for single-digit months.
+|$DDDD|Name of the day of the week
+|$DDD|Abbreviated name of the day of the week
+|$DD|Day of the month as digits with leading zeros for single-digit days.
+|$D|Day of the month as digits without leading zeros for single-digit days.
+|$hh|Hours with leading zeros for single-digit hours
+|$h|Hours without leading zeros for single-digit hours
+|$mm|Minutes with leading zeros for single-digit minutes.
+|$m|Minutes without leading zeros for single-digit minutes.
+|$ss|Seconds with leading zeros for single-digit seconds.
+|$s|Seconds without leading zeros for single-digit seconds.
+|$fff|Milliseconds represented by full three digits.
+|$ff|Milliseconds represented only by the first two digits.
+|$f|Milliseconds represented only by the first digit.
 
 ## Regular Expressions
 
@@ -105,6 +118,18 @@ Matching and variable examples:
 | (.\*).png  | $1\_foo.png   | Appends "\_foo" to the existing file name  |
 | (.\*)      | $1.txt        | Appends ".txt" extension to existing file name |
 | (^\w+\.$)\|(^\w+$) | $2.txt | Appends ".txt" extension to existing file name only if it does not have an extension |
+
+## File List Filters
+
+Filters can be used in PowerRename to narrow the view to the files that are going to be renamed and check their expected results.
+Click on the column headers to switch between filters.
+
+Current filters
+* First column cycles between **Selected** and **Flags Applicable** filter
+    - **Selected**: An item is visible if it is checked in the interface.
+    - **Flags Applicable**: An Item is visible if current flags are applicable to the file.
+* Second column toggles **Should Rename** filter on/off
+    - **Should Rename**: An item is visible if rename operation will be performed on it.
 
 ### External Help
 
