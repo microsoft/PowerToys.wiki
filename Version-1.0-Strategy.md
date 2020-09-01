@@ -2,7 +2,7 @@
 
 - **What is it:** Defining what work items need to happen for v1.0.  From here we can determine our workback schedule.
 - **Authors:** Clint Rutkas
-- **Spec Status:** Draft
+- **Spec Status:** Living document 
 
 # 1. Overview
 
