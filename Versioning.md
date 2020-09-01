@@ -18,7 +18,7 @@ We will stick to terminology used by both GitHub and what the APIs provide.
 
 ### Release definition
 
-GitHub uses the term `Release` and `Pre-release`.  A release build is deemed what we are calling a `stable` build and a `pre-release` will be where we have something we feel is of good quality and hits a major milestone but not where we can integrate it into a stable release or we feel it needs additional testing/feedback.
+GitHub uses the term `Release` and `Pre-release`.  A `release` build is deemed what we are calling a production quality build while `pre-release` will be where we have something we feel is of good quality and hits a major milestone but not what we'd view as production quality.
 
 ### Version number definition
 
