@@ -32,7 +32,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
 1. PT Run Plugin management screen (enable / disable, could add in extra weighting option)
 
-## Post-stabilization
+### Post-stabilization
 
 1. Migrate UX's to standardize on WinUI 3
 1. GIF / Video Screen Record - [#143](https://github.com/microsoft/PowerToys/issues/143)
