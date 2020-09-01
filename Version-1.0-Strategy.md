@@ -158,4 +158,4 @@ We are driving to what we are calling "stability".  Stability is defined by [thi
 
 # 5. Utilities suggested for beyond stable
 
-Please reference the [roadmap document]((https://github.com/microsoft/PowerToys/wiki/Roadmap) for a prioritized list of scenarios as a team we're directly targeting.  This list can change as it is a living document.
+Please reference the [roadmap document](https://github.com/microsoft/PowerToys/wiki/Roadmap) for a prioritized list of scenarios as a team we're directly targeting.  This list can change as it is a living document.
