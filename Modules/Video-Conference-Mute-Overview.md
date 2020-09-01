@@ -1,4 +1,4 @@
-# Video Conference Mute Overview (Experiential)
+# Video Conference Mute Overview (Experimental)
 
 Back in the June timeframe, we started prototyping an idea. With COVID-19, we're all multi-tasking and trying to make the best of everything and being able to quickly mute while on a conference call is critical regardless of where you are on your computer and what application has focus.
 
