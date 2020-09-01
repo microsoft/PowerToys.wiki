@@ -33,7 +33,7 @@ Our software includes .NET based softare, we need to adhere to the versioning co
 |Build|undefined (-1)|  
 |Revision|undefined (-1)|  
 
-PowerToys will follow the *major*.*minor*[.*build*] format where Major will be 0.
+PowerToys will follow the 0.*minor*[.*build*] format currently.
 
 ## Setting Versions.prop
 
@@ -51,8 +51,8 @@ We will increase the *build* number for any hot fix that goes into Stable, inclu
 
 ### Signed branches
 
-- Stable – This is the branch we release our main release from. We will use tags to inform version number to the public which is what we already do currently.
-- Pre-release - This will be the branch where we release pre-release variants of PowerToys. Once we hit stability, this will be how we do share prerelease builds to the public so we have a known stable build for everyone.
+- `Stable` – This is the branch we release our main release from. We will use tags to inform version number to the public which is what we already do currently.
+- `Pre-release` - This will be the branch where we release pre-release variants of PowerToys. Once we hit stability, this will be how we do share prerelease builds to the public so we have a known stable build for everyone.
    - We will do a full minor increase.  This means if the current major release is `v0.10.0`, this would be `v0.11.0` and the next major release would be `v0.12.0`
    - In GitHub, we'll label these are pre-release software in the release as well so they will not prompt for new versions.  Pre-release builds will only prompt for new pre-release builds.
 
