@@ -8,7 +8,7 @@ The utility will mute not just your audio but your video as well with a single k
 
 ### Known issues
 
-We have a [tracking issue - #6246 with all known issues](https://github.com/microsoft/PowerToys/issues/6246).  We know we have issues and proactively working toward resolving them.
+We have a [tracking issue - #6246 with all known issues](https://github.com/microsoft/PowerToys/issues/6246).  We know we have issues and proactively working toward resolving them. Tested external cameras pretty heavily. We know a certain laptops currently the video forwarding does not work and are proactively working on fixing this.
 
 ### Installing
 
