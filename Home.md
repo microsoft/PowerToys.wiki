@@ -1,6 +1,6 @@
 Welcome to PowerToys!
 
-## Helpful overviews
+## Helpful utility overviews
 
 - [Color Picker](https://aka.ms/PowerToysOverview_ColorPicker)
 - [FancyZones](https://aka.ms/PowerToysOverview_FancyZones)
@@ -11,6 +11,9 @@ Welcome to PowerToys!
 - [PowerToys Run](https://aka.ms/PowerToysOverview_PowerToysRun)
 - [Shortcut Guide](https://aka.ms/PowerToysOverview_ShortcutGuide)
 - [Video Conference Mute (Experimental) ](https://aka.ms/PowerToysOverview_VideoConference)
+
+## Windows + PowerToys help
+
 - [Running PowerToys elevated](https://aka.ms/powertoysDetectedElevatedHelp)
 
 ## PowerToys core team items
