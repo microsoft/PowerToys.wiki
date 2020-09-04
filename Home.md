@@ -1,4 +1,6 @@
-Welcome to PowerToys!
+<p align="center">
+   <img src="https://aka.ms/powerToysPTImageSmall" />
+</p>
 
 ## Current PowerToy Utilities
 
