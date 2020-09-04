@@ -15,6 +15,7 @@
 
 - [Roadmap (draft)](./Roadmap)
 - [Stable strategy](./Version-1.0-Strategy)
+- [Versioning](./Versioning)
 
 ## Planning
 
