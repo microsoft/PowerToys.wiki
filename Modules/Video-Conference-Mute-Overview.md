@@ -1,12 +1,14 @@
 # Video Conference Mute Overview (Experimental)
 
+**Note:** This is only included in the pre-release version of PowerToys installer. This PowerToy requires Windows 10 1903 (build 18362) or later.
+
 Back in the June timeframe, we started prototyping an idea. With COVID-19, we're all multi-tasking and trying to make the best of everything and being able to quickly mute while on a conference call is critical regardless of where you are on your computer and what application has focus.
 
 The utility will mute not just your audio but your video as well with a single keystroke.  You can do audio, video both.  We knew this would impact our roadmap and goals but felt extremely strong that this is the right decision. We're all multi-tasking and trying to make the best of everything and being able to quickly mute while on a conference call is critical regardless of where you are on your computer.
 
 ### Known issues
 
-We have a [tracking issue - #6246 with all known issues](https://github.com/microsoft/PowerToys/issues/6246).  We know we have issues and proactively working toward resolving them.
+We have a [tracking issue - #6246 with all known issues](https://github.com/microsoft/PowerToys/issues/6246).  We know we have issues and proactively working toward resolving them. Tested external cameras pretty heavily. We know a certain laptops currently the video forwarding does not work and are proactively working on fixing this.
 
 ### Installing
 
