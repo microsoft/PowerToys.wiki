@@ -102,10 +102,12 @@ Simple matching examples:
 
 | Search for     | Description                                           |
 | -------------- | ------------- |
+| ^              | Match the beginning of the filename                   |
+| $              | Match the end of the filename                         |
 | .*             | Match all the text in the name                        |
 | ^foo           | Match text that begins with "foo"                     |
 | bar$           | Match text that ends with "bar"                       |
-| ^foo.\*bar$     | Match text that begins with "foo" and ends with "bar" |
+| ^foo.\*bar$    | Match text that begins with "foo" and ends with "bar" |
 | .+?(?=bar)     | Match everything up to "bar"                          |
 | foo[\s\S]\*bar | Match everything between "foo" and "bar"              |
 
