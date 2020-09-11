@@ -48,3 +48,6 @@ So, how does PowerToys handle this so you can keep streaming?
 
 - **Audio:** PowerToys uses global microphone mute API in Windows.  Apps should recover when this is toggled on and off.
 - **Video:** PowerToys has a virtual driver for the webcam. We route the video through the driver and back to the application.  When a user tells us to stop broadcasting the video, we stop streaming.  The application itself still thinks it is getting video except all it is getting is a stream of black. When you toggle the stream back on, the driver just stops injecting black 😊
+
+## Hacking on it
+To debug the webcam driver itself, you can look at your `C:\Windows\ServiceProfiles\LocalService\AppData\Local\Temp\PowerToysVideoConference.log` file. You could also create an empty `PowerToysVideoConferenceVerbose.flag` in the same dir to enable verbose logging mode in the driver.
