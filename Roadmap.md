@@ -14,11 +14,11 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 ### Road to stabilization
 
-1. Video conference mute utility
-1. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker)
-1. Stability for all existing PT
-1. OS Detection fix
-1. Localization pipeline
+1. Video conference mute utility - [#6246 for remaining work / stability](https://github.com/microsoft/PowerToys/issues/6246)
+1. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) - [#6060](https://github.com/microsoft/PowerToys/issues/6060)
+1. Stability for all existing PT - multiple issues
+1. OS Detection fix - [#3354](https://github.com/microsoft/PowerToys/issues/3354)
+1. Localization pipeline - [#199](https://github.com/microsoft/PowerToys/issues/199)
 1. FancyZone improvements
    1. FZ Editor get multi-mon support
    1. FZ Editor get hotkey layout swap
@@ -27,7 +27,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
    1. New user prompt with TLDR for hot keys - [#1285 /w design mock link](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
    1. Upgrade prompt with what is new - [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
 1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
-1. Accessibility work for all PT
+1. Accessibility work for all PT - Multiple issues
 1. Settings to WinUI3. (including KBM)
 1. Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
 1. PT Run Plugin management screen (enable / disable, could add in extra weighting option)
