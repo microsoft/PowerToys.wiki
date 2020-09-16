@@ -69,6 +69,10 @@ Preview Pane is an existing feature in the File Explorer.  To enable it, you jus
 <br/>
 <br/>
 
+## Installer help
+
+- [EXE args](https://github.com/microsoft/PowerToys/wiki/Installer-arguments-for-exe)
+
 ## Windows + PowerToys help
 
 - [Running PowerToys elevated](https://aka.ms/powertoysDetectedElevatedHelp)
