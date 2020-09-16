@@ -27,7 +27,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
    1. New user prompt with TLDR for hot keys - [#1285 /w design mock link](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
    1. Upgrade prompt with what is new - [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
 1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
-1. Accessibility work for all PT - Multiple issues
+1. Accessibility work for all PT - [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility)
 1. Settings to WinUI3. (including KBM)
 1. Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
 1. PT Run Plugin management screen (enable / disable, could add in extra weighting option)
