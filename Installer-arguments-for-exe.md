@@ -1,0 +1,9 @@
+Our EXE installer has a list of arguements you can chain on to accomplish different tasks such as a silent install.
+
+- --help - shows the list of supported command-line arguments
+- --no_full_ui - do not use MSI wizard dialog, use reduced progress bar instead
+- --no_start_pt - do not start PowerToys after the installation is complete
+- --silent - use completely silent installation
+- --skip_dotnet_install - do not install dotnet, even if it's detected that it's not installed
+
+An example command that would not install dotnet core and be silent would be the following: `PowerToysSetup-0.21.0-x64.exe --silent --skip_dotnet_install`
