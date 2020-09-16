@@ -8,12 +8,15 @@
 - [PowerRename](https://aka.ms/PowerToysOverview_PowerRename)
 - [PowerToys Run](https://aka.ms/PowerToysOverview_PowerToysRun)
 - [Shortcut Guide](https://aka.ms/PowerToysOverview_ShortcutGuide)
-- [Video Conference Mute (Experimental) ](https://aka.ms/PowerToysOverview_VideoConference)
+- [Video Conference Mute (Experimental)](https://aka.ms/PowerToysOverview_VideoConference)
 
+## Installer
+
+- [EXE args](https://github.com/microsoft/PowerToys/wiki/Installer-arguments-for-exe)
 
 ## Roadmap
 
-- [Roadmap (draft)](./Roadmap)
+- [Roadmap](./Roadmap)
 - [Stable strategy](./Version-1.0-Strategy)
 - [Versioning (draft)](./Versioning)
 
@@ -27,4 +30,3 @@
 - [Release check list](./Release-check-list)
 - [Organization](./How-organization-happens-for-PowerToys)
 - [Dev Docs](https://github.com/microsoft/PowerToys/tree/master/doc/devdocs)
-
