@@ -8,7 +8,10 @@
 - [PowerRename](https://aka.ms/PowerToysOverview_PowerRename)
 - [PowerToys Run](https://aka.ms/PowerToysOverview_PowerToysRun)
 - [Shortcut Guide](https://aka.ms/PowerToysOverview_ShortcutGuide)
-- [Video Conference Mute (Experimental)](https://aka.ms/PowerToysOverview_VideoConference)
+
+## Experimental utilities 
+
+- [Video Conference Mute](https://aka.ms/PowerToysOverview_VideoConference)
 
 ## Installer
 
