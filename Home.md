@@ -60,6 +60,8 @@ Preview Pane is an existing feature in the File Explorer.  To enable it, you jus
 <br/>
 <br/>
 
+## Experimental PowerToy Utilities
+
 ### Video Conference Mute (Experimental)
 
 [<img align="left" src="https://aka.ms/powerToysVideoConferenceImageSmall" />](https://aka.ms/PowerToysOverview_VideoConference)  [Video Conference Mute](https://aka.ms/PowerToysOverview_VideoConference) is a quick and easy way to do an global "mute" of both your microphone and webcam via <kbd>Win</kbd>+<kbd>N</kbd>. Just set your webcam in the target application to the PowerToys VideoConference camera.
