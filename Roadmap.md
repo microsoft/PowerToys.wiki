@@ -28,9 +28,14 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
    1. Upgrade prompt with what is new - [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
 1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
 1. Accessibility work for all PT - [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility)
-1. Settings to WinUI3. (including KBM)
 1. Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
 1. PT Run Plugin management screen (enable / disable, could add in extra weighting option)
+
+### Best effort for stabilization
+
+These items are dependencies we may not be able to control.
+
+1. Settings to WinUI3. (including KBM) [#6715](https://github.com/microsoft/PowerToys/issues/6715)
 
 ### Post-stabilization
 
