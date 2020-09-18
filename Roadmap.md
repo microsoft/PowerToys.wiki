@@ -20,8 +20,8 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. OS Detection fix - [#3354](https://github.com/microsoft/PowerToys/issues/3354)
 1. Localization pipeline - [#199](https://github.com/microsoft/PowerToys/issues/199)
 1. FancyZone improvements
-   1. FZ Editor get multi-mon support
-   1. FZ Editor get hotkey layout swap
+   1. FZ Editor get multi-mon support - [#1032](https://github.com/microsoft/PowerToys/issues/6435)
+   1. FZ Editor get hotkey layout swap [#1035](https://github.com/microsoft/PowerToys/issues/1035)
 1. Initial Onboarding / OOBE - [#1285](https://github.com/microsoft/PowerToys/issues/1285)
    1. FZ Default layout to 3 zone priority grid so it is on by default - [#4292](https://github.com/microsoft/PowerToys/issues/4292)
    1. New user prompt with TLDR for hot keys - [#1285 /w design mock link](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
