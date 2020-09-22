@@ -29,7 +29,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
 1. Accessibility work for all PT - [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility)
 1. Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
-1. PT Run Plugin management screen (enable / disable, could add in extra weighting option)
+1. PT Run Plugin management screen (enable / disable, could add in extra weighting option) [#6770](https://github.com/microsoft/PowerToys/issues/6770)
 
 ### Best effort for stabilization
 
