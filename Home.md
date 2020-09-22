@@ -77,6 +77,7 @@ Preview Pane is an existing feature in the File Explorer.  To enable it, you jus
 
 ## Windows + PowerToys help
 
+- [App Compat](https://aka.ms/PowerToysAppCompat)
 - [Running PowerToys elevated](https://aka.ms/powertoysDetectedElevatedHelp)
 
 ## PowerToys core team items
