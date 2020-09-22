@@ -13,6 +13,11 @@
 
 - [Video Conference Mute](https://aka.ms/PowerToysOverview_VideoConference)
 
+## Help
+
+- [App Compat](https://aka.ms/PowerToysAppCompat)
+- [Running PowerToys elevated](https://aka.ms/powertoysDetectedElevatedHelp)
+
 ## Installer
 
 - [EXE args](https://github.com/microsoft/PowerToys/wiki/Installer-arguments-for-exe)
