@@ -1,0 +1,5 @@
+Some applications may cause issues and sadly, at times, we can't work around it.
+
+## FancyZones
+
+- Civilization 4 (#1004)
