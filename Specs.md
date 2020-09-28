@@ -8,4 +8,4 @@
 - [PowerRename](./PowerRename)
 - [FancyZones Deep Dive](./Fancy-Zones-deep-dive)
 - [Keyboard Manager](./Keyboard-Manager)
-- [Launcher](./Launcher)
+- [PowerToys Run (aka Launcher)](./Launcher)
