@@ -2,7 +2,7 @@
 
 PowerToys Run is a quick launcher for power users that has additional
 capabilities without sacrificing performance. It is open source and
-modular for additional plugins. Press Alt+Space and start typing!
+modular for additional plugins. Press <kbd>Alt</kbd>+<kbd>Space</kbd> and start typing!  If that shortcut isn't what you like, don't worry, it is fully configurable in the settings.
 
 ![Overview](./images/Launcher/QuickStart.gif)
 
