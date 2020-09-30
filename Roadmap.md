@@ -1,7 +1,3 @@
-# TODO's for Crutkas :)
-
- - add issue links for everything
-
 # Overview
 
 For PowerToys, we are a rapid incubation, open source team aimed to provide power users with ways to squeeze more efficiency out of the Windows 10 shell and customize it for individual workflows. As we see opportunities to help improve everyone's productivity, we will reassess our priority list of work and adjust as needed. We [shared a document](https://github.com/microsoft/PowerToys/wiki/Version-1.0-Strategy) back in February 2020 that outlined what we thought was a good roadmap and list of goals when we started on developing PowerToys into what it is now.
@@ -47,7 +43,7 @@ These items are dependencies we may not be able to control.
    1. On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
    1. highlight mouse when clicked - no issue
 1. Always on top - [#13](https://github.com/microsoft/PowerToys/issues/13)
-1. Font Rendering - no issue
+1. Adjust how fonts Render - [#6918](https://github.com/microsoft/PowerToys/issues/6918)
 1. Quick Terminate App - [#322](https://github.com/microsoft/PowerToys/issues/322)
 1. Virtual Desktop++ [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3A%22Product-Virtual+Desktop%22)
 1. FancyZone editor v2 [#1032](https://github.com/microsoft/PowerToys/issues/1032)
