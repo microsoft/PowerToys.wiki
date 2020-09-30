@@ -1,6 +1,8 @@
+# NOTICE
+
 This is a base idea spec for what may be possible.  We currently have a [PR in process for community feedback which is the functional requirements implementation](https://github.com/microsoft/PowerToys/pull/6900).
 
-# GIF Maker Spec
+# GIF Maker Concept Spec
 
 <img align="right" width="200" src="./images/Logo.jpg" />
 
