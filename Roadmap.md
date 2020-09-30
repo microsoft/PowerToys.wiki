@@ -11,7 +11,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 ### Road to stabilization
 
 1. Video conference mute utility - [#6246 for remaining work / stability](https://github.com/microsoft/PowerToys/issues/6246)
-1. Stability for all existing PT - multiple issues
+1. Stability for all existing PT - user issues / [Watson](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AWatson)
 1. Localization pipeline - [#199](https://github.com/microsoft/PowerToys/issues/199)
 1. FancyZone improvements
    1. FZ Editor get multi-mon support - [#1032](https://github.com/microsoft/PowerToys/issues/6435)
