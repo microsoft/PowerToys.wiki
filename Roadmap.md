@@ -42,15 +42,15 @@ These items are dependencies we may not be able to control.
 
 ### Post-stabilization
 
-1. Migrate UX's to standardize on WinUI 3
+1. Migrate UX's to standardize on WinUI 3 [#891](https://github.com/microsoft/PowerToys/issues/891)
 1. GIF / Video Screen Record - [#143](https://github.com/microsoft/PowerToys/issues/143)
    1. On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
    1. highlight mouse when clicked - no issue
 1. Always on top - [#13](https://github.com/microsoft/PowerToys/issues/13)
 1. Font Rendering - no issue
 1. Quick Terminate App - [#322](https://github.com/microsoft/PowerToys/issues/322)
-1. Virtual Desktop++
-1. FancyZone editor v2
+1. Virtual Desktop++ [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3A%22Product-Virtual+Desktop%22)
+1. FancyZone editor v2 [#1032](https://github.com/microsoft/PowerToys/issues/1032)
 1. Mac Style "Find cursor" ease of access (shake to find) - [#131](https://github.com/microsoft/PowerToys/issues/131)
 1. Paste as plain text - [#1684](https://github.com/microsoft/PowerToys/issues/1684)
 1. Who has my file in use - [#114](https://github.com/microsoft/PowerToys/issues/114)
