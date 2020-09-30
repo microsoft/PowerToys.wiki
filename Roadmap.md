@@ -15,9 +15,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 ### Road to stabilization
 
 1. Video conference mute utility - [#6246 for remaining work / stability](https://github.com/microsoft/PowerToys/issues/6246)
-1. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) - [#6060](https://github.com/microsoft/PowerToys/issues/6060)
 1. Stability for all existing PT - multiple issues
-1. OS Detection fix - [#3354](https://github.com/microsoft/PowerToys/issues/3354)
 1. Localization pipeline - [#199](https://github.com/microsoft/PowerToys/issues/199)
 1. FancyZone improvements
    1. FZ Editor get multi-mon support - [#1032](https://github.com/microsoft/PowerToys/issues/6435)
@@ -31,7 +29,12 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
 1. PT Run Plugin management screen (enable / disable, could add in extra weighting option) [#5273](https://github.com/microsoft/PowerToys/issues/5273)
 
-### Best effort for stabilization
+#### Finished work for Road to stabilization
+
+1. OS Detection fix - [#3354](https://github.com/microsoft/PowerToys/issues/3354)
+1. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) - [#6060](https://github.com/microsoft/PowerToys/issues/6060)
+
+### Best effort for Road to stabilization
 
 These items are dependencies we may not be able to control.
 
