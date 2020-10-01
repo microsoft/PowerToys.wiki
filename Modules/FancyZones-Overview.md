@@ -44,6 +44,8 @@ If two zones are adjacent, a window can be snapped to the sum of their area (rou
 
 It's also possible to snap to any number of zones: first drag we window until one zone is activated, then press and hold the `Control` key while dragging the window to select multiple zones.
 
+To snap a window to multiple zone using only the keyboard, first turn on the two options `Override Windows Snap hotkeys (Win+Arrow) to move between zones` and `Move windows based on their position`, then, after snapping a window to one zone, use `Win + Control + Alt + arrows to expand the window to multiple zones.
+
 ![Two Zones Activation](./images/fancyzones/TwoZonesActivation.png)
 
 ## Shortcut Keys
