@@ -4,6 +4,8 @@ The Keyboard Manager (KBM) is a keyboard remapper that allows a user to redefine
 
 ![alt text][example]
 
+**Note:** there are some [OS reserved shortcuts we cannot override](https://github.com/microsoft/PowerToys/wiki/Keyboard-Manager-Overview#14-keys-that-cannot-be-remapped).
+
 # 1. Get Started  
 
 ## 1.1 General Settings
