@@ -102,6 +102,7 @@ Orphaning a key means that you mapped it to another key and no longer have anyth
 ## 4. Known Issues
 - [Caps light indicator not toggling correctly](https://github.com/microsoft/PowerToys/issues/1692)
 - [Remaps not working for FancyZones and Shortcut Guide](https://github.com/microsoft/PowerToys/issues/3079)
+- [Remapping keys like Win, Ctrl, Alt or Shift may break gestures and some special buttons](https://github.com/microsoft/PowerToys/issues/3703)
 
 For a list of all known issues/suggestions, check it out
 [here](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3A%22Product-Keyboard+Shortcut+Manager%22).
