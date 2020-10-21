@@ -64,8 +64,8 @@ FancyZones doesn't override the Windows 10 `Win+Shift+Arrow` to quickly move a w
 | Configure the zone editor hotkey | To change the default hotkey, click on the textbox (it's not necessary to select or delete the text) and then press on the keyboard the desired key combination |
 | Hold Shift key to activate zones while dragging | Toggles between auto-snap mode with the shift key disabling snapping during a drag and manual snap mode where pressing the shift key during a drag enables snapping |
 | Use a non-primary mouse button to toggle zone activation | When this option is on, clicking a non-primary mouse button toggles the zones activation |
-| Override Windows Snap hotkeys (Win+Arrow) to move between zones | When this option is on and FancyZones is running, it overrides two Windows Snap keys: `Win+Left Arrow` and `Win+Right Arrow` |
-| Move windows based on their position | Allows to use Win + Up/Down/Right/Left arrows to snap a window based on its position relatively to the zone layout |
+| Override Windows Snap hotkeys (Win+Arrow) to move between zones | When this option is on and FancyZones is running, it overrides two Windows Snap keys: `Win + Left Arrow` and `Win + Right Arrow` |
+| Move windows based on their position | Allows to use `Win + Up/Down/Right/Left arrows` to snap a window based on its position relatively to the zone layout |
 | Move windows between zones across all monitors | When this option is off, snapping with Win + Arrow cycles the window through the zones on the current monitor, when is on, it cycles the window through all the zones on all monitors |
 | Keep windows in their zones when the screen resolution changes | After a screen resolution change, if this setting is enabled, FancyZones will resize and reposition windows into the zones they were previously in |
 | During zone layout changes, windows assigned to a zone will match new size/positions | When this option is on, FancyZones will resize and position windows into the new zone layout by maintaining the previous zone number location of each window |
