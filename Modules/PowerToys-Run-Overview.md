@@ -35,10 +35,13 @@ Do a simple calculation using calculator
 
 ### 1\.3 Settings
 
-  | **Settings**   |               **Action** |
-  | --------------- | ------------------------------------------------------------------------------- |
-  | Maximum number of results  |   Maximum number of results shown without scrolling on PowerToys Run |
-  | Open PowerToys Run shortcut |  The keyboard shortcut to open/hide PowerToys Run |
+  | **Settings**                        |  **Action**                                                          |
+  | ----------------------------------- | -------------------------------------------------------------------- |
+  | Open PowerToys Run shortcut         |  The keyboard shortcut to open/hide PowerToys Run |
+  | Ignore shortcuts in Fullscreen mode |  When you are in full-screen Run won't be engaged with the shortcut |
+  | Maximum number of results           |  Maximum number of results shown without scrolling on PowerToys Run |
+  | Clear the previous query on launch  |  When launched, it will be blank rather than highlighting previous search |
+  | Disable drive detection warning     |  The warning, if all your drives aren't indexed, will no longer be visible |
 
 ### 1\.4 Keyboard Shortcuts
 
@@ -52,22 +55,6 @@ Do a simple calculation using calculator
   | Tab |               Navigate through the search result and context menu buttons |
 
 ## 2\. Known Issues
-
-- [Shudder on monitor change in a multi-monitor setup](https://github.com/microsoft/PowerToys/issues/3018)
-
-- [On first start, clicking away doesn't hide launcher](https://github.com/microsoft/PowerToys/issues/2973)
-
-- [Navigating through Tab doesn't have a clear UI indication if context buttons or search result is selected](https://github.com/microsoft/PowerToys/issues/2559)
-
-- ['\>' entered at the beginning disappears when you choose an option through keyboard navigation](https://github.com/microsoft/PowerToys/issues/2576)
-
-- [There is a misalignment in the shadow text](https://github.com/microsoft/PowerToys/issues/2494)
-
-- [Reducing number of shown results doesn't resize search result properly](https://github.com/microsoft/PowerToys/issues/2456)
-
-- [Context menu buttons sometimes are not showing when hovered with mouse](https://github.com/microsoft/PowerToys/issues/2420)
-
-- [Scroll on the first result, not the whole search result box](https://github.com/microsoft/PowerToys/issues/2306)
 
 For a list of all known issues/suggestions, check it out
 [here](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AProduct-Launcher).
