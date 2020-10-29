@@ -1,7 +1,7 @@
 # Specs for possible PowerToys
 
 - [Terminate](./Terminate-Spec)
-- [GIF Maker](./Gif-Maker)
+- [Video GIF Capture](./Video-GIF-Capture)
 
 ## Shipped specs
 
