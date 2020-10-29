@@ -1,6 +1,6 @@
 # NOTICE
 
-This is a base idea spec for what may be possible.  We currently have a [PR in process for community feedback which is the functional requirements implementation](https://github.com/microsoft/PowerToys/pull/6900).
+This is a base idea spec for what may be possible.  We have an updated [video gif capture spec with requirements we'll be basing future work on](https://github.com/microsoft/PowerToys/wiki/Video-GIF-Capture).
 
 # GIF Maker Concept Spec
 
