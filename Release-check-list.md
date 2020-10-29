@@ -51,3 +51,25 @@ Elevated app notification:
  - restart PT as admin
  - shift-drag the elevated app window
  - verify the notification doesn't appear
+
+**PowerToys Run**
+
+
+ - Enable PT Run in settings and ensure that the hotkey brings up PT Run 
+   - when PowerToys is running unelevated on start-up
+   - when PowerToys is running as admin on start-up
+   - When PowerToys is restarted as admin, by clicking the restart as admin button in settings.
+ - Check that each of the plugins is working:
+   - Program - launch a Win32 application and a packaged application
+   - Calculator - ensure a mathematical input returns a correct response and is copied on enter.
+   - Indexer - open a file on the disk.
+   - Shell - execute a command. Enter the action keyword `>`, followed by the query, both with and without space.
+   - Folder - Search and open a sub-folder on entering the path.
+   - Uri - launch a web page on entering the uri.
+   - Window walker - Switch focus to a running window.
+ - Validate that the context menu items work as expected for each of the plugins
+   - Run as admin
+   - Copy file path
+   - Open in console
+   - Open containing folder
+ - Disable PT Run and ensure that the hotkey doesn't bring up PT Run.
