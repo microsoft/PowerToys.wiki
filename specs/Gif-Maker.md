@@ -4,7 +4,7 @@ We have an updated [video gif capture spec with requirements we'll be basing fut
 
 This is a base idea spec for what may be possible. 
 
-# ARCHIVED
+# ⚠ ARCHIVED ⚠
 
 # GIF Maker Concept Spec
 
