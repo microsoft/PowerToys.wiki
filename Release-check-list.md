@@ -76,13 +76,14 @@ Elevated app notification:
 
 **Keyboard Manager**
 
-UI Validation
+UI Validation:
+
   - In Remap keys, add and remove rows to validate those buttons. While the blank rows are present, pressing the OK button should result in a warning dialog that some mappings are invalid.
   - Using only the Type buttons, for both the remap windows, try adding keys/shortcuts in all the columns. The right-side column in both windows should accept both keys and shortcuts, while the left-side column will accept only keys or only shortcuts for Remap keys and Remap shortcuts respectively.
   - Using the drop downs try to add key to key, key to shortcut, shortcut to key and shortcut to shortcut remappings and ensure that you are able to select remappings both by using mouse and by keyboard navigation.
   - Validate that remappings can be saved by pressing the OK button and re-opening the windows loads existing remappings.
 
-Remapping Validation
+Remapping Validation:
 
 For all the remappings below, try pressing and releasing the remapped key/shortcut and pressing and holding it. Try different behaviors like releasing the modifier key before the action key and vice versa.
   - Test key to key remappings
