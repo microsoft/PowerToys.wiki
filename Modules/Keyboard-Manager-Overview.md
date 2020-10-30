@@ -83,8 +83,11 @@ Orphaning a key means that you mapped it to another key and no longer have anyth
 - **Question**: *Do I have to turn off my computer for the remapping to take effect?*
   - No, as of now, all you need to do is press apply.
 
+- **Question**: *What are all the VK keys in the key drop-down?*
+  - We show VK for any **V**irtual **K**ey code which doesn't point to a unicode character using the ToUnicodeEx API, or if it doesn't have a special key name (as per the Virtual key codes docs). The reason for keeping all the key codes is for flexibility for users and because the list of "valid" key codes can vary between input languages.
+
 - **Question**: *Where are the Mac/Linux profiles?*
-  - This is the beta release; we will have these features in our V1
+  - This is the beta release; we hope to support them in V1
 
 - **Question**: *Will this work on video games?*
   - It depends on how the game accesses your keys. Certain keyboard APIs do not work with Keyboard Manager.
