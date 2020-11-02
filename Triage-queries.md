@@ -6,4 +6,4 @@
 
 ## Localization issues that need loc team involvement
 
-- https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Loc-Sent+To+Team%22+label%3AArea-Localization+
+- [Loc issues that need followup](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Loc-Sent+To+Team%22+label%3AArea-Localization+0
