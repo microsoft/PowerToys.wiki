@@ -55,8 +55,7 @@ Here are a few handy process names for popular apps! If you want to find a proce
   | Powerpoint        |  powerpnt.exe |
 
 
-### 1.4 Keys that cannot be remapped:
-
+## 1.4 Keys that cannot be remapped:
 
 - <kbd>![alt text][winlogo]</kbd>+<kbd>L</kbd> (Locking your computer) and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+ <kbd>Del</kbd> cannot be remapped as they are reserved by the Windows OS.
 - The <kbd>Fn</kbd> key itself cannot be remapped (in most cases) but the F1-24 can be mapped.
@@ -72,7 +71,7 @@ Orphaning a key means that you mapped it to another key and no longer have anyth
 
 ![alt text][orphaned]
 
-## 2. Frequently Asked Questions
+# 2. Frequently Asked Questions
 
 - **Question**: *I remapped the wrong keys, and I want to stop it quickly. How can I do that?*
   - You can simply disable KBM from the settings or you can close PowerToys. For the remappings to work PowerToys must be running in the background and KBM must be enabled.
@@ -102,7 +101,7 @@ Orphaning a key means that you mapped it to another key and no longer have anyth
      - **Run As Admin:** Remappings will not work on an app / window if that window is running as an admin (elevated) and PowerToys itself is not running as admin. Try running PowerToys as an administrator.
      - **Not Intercepting Keys:** KBM intercepts keyboard hooks to remap your keys. Some apps that also do this can interfere with Keyboard Manager, to fix this go to the Settings and Disable then Re-Enable Keyboard manager.
 
-## 4. Known Issues
+# 4. Known Issues
 - [Caps light indicator not toggling correctly](https://github.com/microsoft/PowerToys/issues/1692)
 - [Remaps not working for FancyZones and Shortcut Guide](https://github.com/microsoft/PowerToys/issues/3079)
 - [Remapping keys like Win, Ctrl, Alt or Shift may break gestures and some special buttons](https://github.com/microsoft/PowerToys/issues/3703)
