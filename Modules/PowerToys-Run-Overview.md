@@ -54,6 +54,19 @@ Do a simple calculation using calculator
   | Ctrl+C |            (Only applicable to folders and files) Copy path location |
   | Tab |               Navigate through the search result and context menu buttons |
 
+### 1\.5 Action key
+
+These will force PowerToys run into only targeted plug-ins.
+
+  | **Action key**   |   **Action** |
+  | ------------------ | ---------------------------------------------------------------------------------|
+  | `=` | Calculator only. Example `=2+2` |
+  | `?` | File searching only. Example `?road` to find roadmap.md |
+  | `.` | Installed app searching only. Example `.code` to get Visual Studio Code |
+  | `//` | URLs only. Example `//microsoft.com` to have your default browser go to https://microsoft.com |
+  | `<` | Running processes only. Example `<outlook` to find all processes that contain outlook |
+  | `>` | Shell command only. Example `>ping localhost` to do a ping query |
+
 ## 2\. Known Issues
 
 For a list of all known issues/suggestions, check it out
