@@ -9,7 +9,7 @@
 | [#5074](https://github.com/microsoft/PowerToys/issues/5074) | Using KBM to replace text | Proposed | Keyboard Manager |
 | [#5722](https://github.com/microsoft/PowerToys/issues/5722) | Allow a remap to engage multiple shortcuts | Proposed | Keyboard Manager |
 | [#3481](https://github.com/microsoft/PowerToys/issues/3481) | Allow users to have a shortcut not end with a modifier key | Proposed | Keyboard Manager 
-| [#4508](https://github.com/microsoft/PowerToys/issues/4508) | Dead key support | Proposed | Keyboard Manager |
+| [#4508](https://github.com/microsoft/PowerToys/issues/4508) | Chord / Dead key support | Proposed | Keyboard Manager |
 | [#1556](https://github.com/microsoft/PowerToys/issues/1556) | Use KBM to launch keys w/ arguments | Proposed | Keyboard Manager |
 | [#6756](https://github.com/microsoft/PowerToys/issues/6756) | App-specific remapping for single Keys | Proposed | Keyboard Manager |
 | [#3364](https://github.com/microsoft/PowerToys/issues/3364) | Remap Key to Mouse Click | Proposed | Keyboard Manager |
