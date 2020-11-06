@@ -58,6 +58,7 @@ Here are a few handy process names for popular apps! If you want to find a proce
 
 - <kbd>![alt text][winlogo]</kbd>+<kbd>L</kbd> (Locking your computer) and <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+ <kbd>Del</kbd> cannot be remapped as they are reserved by the Windows OS.
 - The <kbd>Fn</kbd> key itself cannot be remapped (in most cases) but the F1-24 can be mapped.
+- <kbd>Pause</kbd> will only send a single keydown event.  So mapping it against backspace for instance and pressing and holding will only delete a single character.
 
 
 ## 1.5 Selecting the keys: Drop down + Type Key / Type Shortcut feature  
