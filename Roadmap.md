@@ -10,25 +10,25 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 ### Road to stabilization
 
-1. Video conference mute utility - [#6246 for remaining work / stability](https://github.com/microsoft/PowerToys/issues/6246)
-1. Stability for all existing PT - user issues / [Watson](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AWatson)
-1. Localization pipeline - [#199](https://github.com/microsoft/PowerToys/issues/199)
+1. **In-Progress** - Video conference mute utility - [#6246 for remaining work / stability](https://github.com/microsoft/PowerToys/issues/6246)
+1. **In-Progress** - Stability for all existing PT - user issues / [Watson](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AWatson)
 1. FancyZone improvements
-   1. FZ Editor get multi-mon support - [#1032](https://github.com/microsoft/PowerToys/issues/6435)
+   1. **In-Progress** - FZ Editor get multi-mon support - [#1032](https://github.com/microsoft/PowerToys/issues/6435)
    1. FZ Editor get hotkey layout swap [#1411](https://github.com/microsoft/PowerToys/issues/1411)
 1. Initial Onboarding / OOBE - [#1285](https://github.com/microsoft/PowerToys/issues/1285)
-   1. FZ Default layout to 3 zone priority grid so it is on by default - [#4292](https://github.com/microsoft/PowerToys/issues/4292)
-   1. New user prompt with TLDR for hot keys - [#1285 /w design mock link](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
-   1. Upgrade prompt with what is new - [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
+   1. **Spec'ing** - New user prompt with TLDR for hot keys - [#1285 /w design mock link](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
+   1. **Spec'ing** - Upgrade prompt with what is new - [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558)
 1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
-1. Accessibility work for all PT - [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility)
-1. Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
+1. **In-Progress** - Accessibility work for all PT - [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility)
+1. **Investigating** - Support ARM processor support [#490](https://github.com/microsoft/PowerToys/issues/490)
 1. PT Run Plugin management screen (enable / disable, could add in extra weighting option) [#5273](https://github.com/microsoft/PowerToys/issues/5273)
 
 #### Finished work for Road to stabilization
 
 1. OS Detection fix - [#3354](https://github.com/microsoft/PowerToys/issues/3354)
 1. Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) - [#6060](https://github.com/microsoft/PowerToys/issues/6060)
+1. Localization pipeline - [#199](https://github.com/microsoft/PowerToys/issues/199)
+1. FZ Default layout to 3 zone priority grid so it is on by default - [#4292](https://github.com/microsoft/PowerToys/issues/4292)
 
 ### Best effort for Road to stabilization
 
