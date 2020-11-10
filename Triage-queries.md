@@ -39,8 +39,3 @@
 - [SVG Thumbnail](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=SvgThumbnailProvider.dll)
 - [SVG Preview Pane](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=SvgPreviewHandler.dll)
 - [Markdown Preview Pane](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=MarkdownPreviewHandler.dll)
-
-
-MIA items
-2. Installer and MSI variants
-   1. in theory catchall will see this
