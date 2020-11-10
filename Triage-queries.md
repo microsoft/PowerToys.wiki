@@ -4,43 +4,43 @@
 - [Triage needed](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+label%3ATriage-Needed)
 - [Backlog issues, not backlogged](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+-label%3AIdea-Enhancement+-label%3A%22Idea-New+PowerToy%22+-label%3AResolution-Fix-Committed+-milestone%3ABacklog+)
 
+## Common issues
+
+- [Usual suspect issues](https://github.com/microsoft/PowerToys/wiki/Common-Triage-Issue) - These are items that are asked for a lot and are the main tracking issue
+
 ## Localization issues
 
 - [Loc issues that need followup](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Loc-Sent+To+Team%22+-label%3AResolution-Fix-Committed+label%3AArea-Localization+)
    - [File bug against loc team [msft only]](https://ceapex.visualstudio.com/CEINTL/_workitems/create/Feedback?templateId=2e71a1f9-1165-4f4d-8243-cd28668f2f86&ownerId=c2e38d3d-0e9e-429f-955d-6e39fc6f0457)
 
-## Common issues
+## Watson queries [msft only]
 
-- [Usual suspect issues](https://github.com/microsoft/PowerToys/wiki/Common-Triage-Issue) - These are items that are asked for a lot and are the main tracking issue
+### Catch all
 
-## Watson queries
+- [Catch all](https://watsonportal.microsoft.com/CabSearch?=&DateTimeFormat=UTC&MaxRows=1000&AppScope_AppVersion=0.25.0.0&Process=*power*)
 
-Catch all
-QUERY TEMPLATE
-- https://watsonportal.microsoft.com/CabSearch?=&DateTimeFormat=UTC&MaxRows=1000&AppScope_AppVersion=0.25.0.0&Process=*power*’
+### EXE name
 
-EXE name
-- action_runner.exe
-- PowerToys.exe
-- PowerToysSettings.exe
-   - This is old settings I believe
-- FancyZonesEditor.exe
-- Microsoft.PowerToys.Settings.UI.Runner.exe
-- ColorPicker.exe
-- ImageResizer.exe
-- PowerRenameUWPUI.exe
-- powerlauncher.exe
+- [EXE installer](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppName=PowerToysSetup-0.25.0-x64.exe)
+- [Action Runner](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=action_runner.exe)
+- [Main exe](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=PowerToys.exe)
+- [Old Settings](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=PowerToysSettings.exe)
+- [New Settings](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=Microsoft.PowerToys.Settings.UI.Runner.exe)
+- [Fancy Zone Editor](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=FancyZonesEditor.exe)
+- [Color Picker](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=ColorPicker.exe)
+- [Image Resizer](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=ImageResizer.exe)
+- [PowerRename](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=PowerRenameUWPUI.exe)
+- [PT Run](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=powerlauncher.exe)
 
-QUERY TEMPLATE
-https://watsonportal.microsoft.com/Application?AppScope_AppName=EXE_NAME&DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0
+### DLL based
 
-DLL based
-- keyboardmanager.dll
+- [KBM](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=keyboardmanager.dll)
+- [Power Preview](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=powerpreview.dll)
+- [SVG Thumbnail](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=SvgThumbnailProvider.dll)
+- [SVG Preview Pane](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=SvgPreviewHandler.dll)
+- [Markdown Preview Pane](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=MarkdownPreviewHandler.dll)
 
-QUERY TEMPLATE
-https://watsonportal.microsoft.com/Failure/ModuleSearch?FailureSearchText=DLL_NAME&AppScope_AppVersion=0.25.0.0
 
 MIA items
-1. how do we catch preview pane / thumbnail?  DLL based query?
 2. Installer and MSI variants
    1. in theory catchall will see this
