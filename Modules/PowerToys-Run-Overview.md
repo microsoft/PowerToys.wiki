@@ -67,12 +67,26 @@ These will force PowerToys run into only targeted plug-ins.
   | `<` | Running processes only. Example `<outlook` to find all processes that contain outlook |
   | `>` | Shell command only. Example `>ping localhost` to do a ping query |
 
-## 2\. Known Issues
+## 2\. Indexer Settings
+
+If you're indexer settings are not set to cover all drives, you will receive the following warning: 
+
+![Warning](./images/Launcher/indexer_warning.jpg)
+
+You can turn off the warning in settings or click the warning to expand drives that are being indexed! Once you click the warning you will be met with the following screen
+
+![SettingsPage](./images/Launcher/indexer_settings1.jpg)
+
+Click the "Enhanced" mode to enable indexing across your whole PC. Additionally, feel free to add any excluded folders! Finally, if you scroll to the bottom, there's an option to open "Advanced Settings" where you can truly specify what to index
+
+![AdvancedSettings](./images/Launcher/indexer_advancedsettings.gif)
+
+## 3\. Known Issues
 
 For a list of all known issues/suggestions, check it out
 [here](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AProduct-Launcher).
 
-## 3\. Attribution
+## 4\. Attribution
 
 [Wox](https://github.com/Wox-launcher/Wox/)
 
