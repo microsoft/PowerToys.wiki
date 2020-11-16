@@ -6,7 +6,8 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 | --- | --- | --- |
 | Civilization 4 | [#1004](https://github.com/microsoft/PowerToys/issues/1004) | None |
 | TWS InteractiveBrokers | [#6771](https://github.com/microsoft/PowerToys/issues/6771) | None |
-| Citrix Workspace | [#7135](https://github.com/microsoft/PowerToys/issues/7135) | A comment in issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/7135#issuecomment-704553358) |
+| Citrix Workspace | [#7135](https://github.com/microsoft/PowerToys/issues/7135) | A comment in the issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/7135#issuecomment-704553358) |
+| iLO Integrated Remote Console | [#8067 ](https://github.com/microsoft/PowerToys/issues/8067) | A comment in the issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/8067#issuecomment-728150030) |
 
 ### Screen capture software: 
 
