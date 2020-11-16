@@ -79,7 +79,7 @@ You can turn off the warning in settings or click the warning to expand drives t
 
 Click the "Enhanced" mode to enable indexing across your whole PC. Additionally, feel free to add any excluded folders! Finally, if you scroll to the bottom, there's an option to open "Advanced Settings" where you can truly specify what to index
 
-![AdvancedSettings](./images/Launcher/indexer_advancedsettings.gif)
+![AdvancedSettings](./images/Launcher/indexer_advancedsettings.jpg)
 
 ## 3\. Known Issues
 
