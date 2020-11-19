@@ -25,3 +25,4 @@ Workaround is to add the incompatible application to the FancyZones excluded app
 | Application | Issue # | Why / Possible Workaround |
 | --- | --- | --- |
 | Avid Pro Tools (2020) | [#7396](https://github.com/microsoft/PowerToys/issues/7396) | They use a lower level hook, possibly driver based |
+| Microsoft Mouse and Keyboard Center | [#7328](https://github.com/microsoft/PowerToys/issues/7328) | See [comment](https://github.com/microsoft/PowerToys/issues/7328#issuecomment-730046147) |
