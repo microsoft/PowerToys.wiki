@@ -11,9 +11,9 @@ Once you have enabled it, you can choose one of these 3 behaviors, that will be 
 
 [Image of settings page with activation behavior options]
 
-- Opens Color Picker, after selecting a color, editor is opened and selected color is copied into the clipboard (in the default format - configurable in the settings dialog)
-- Opens Editor directly, from here you can choose a color from a history, fine tune selected color or start picking a new color
-- Opens Color Picker only and selected color will be copied into the clipboard
+* Opens Color Picker, after selecting a color, editor is opened and selected color is copied into the clipboard (in the default format - configurable in the settings dialog)
+* Opens Editor directly, from here you can choose a color from a history, fine tune selected color or start picking a new color
+* Opens Color Picker only and selected color will be copied into the clipboard
 
 ## Color Picker usage
 
@@ -42,3 +42,7 @@ Color picker will let you change following settings:
 * Order and appearance of color formats in the editor
 
 [Image of settings]
+
+## Limitations
+* Color picker can't be displayed on top of start menu or action center (you can still pick a color)
+* If currently focused application was started with an administrator elevation (_Run as administator_), the activation shortcut will not work, unless PowerToys were also started with an administator elevation.
