@@ -1,6 +1,5 @@
 **Install tests**
- - install on a clean machine (a clean machine doesn't the `%localappdata%\Microsoft\PowerToys` folder)
- - run all functional tests on the clean machine
+ - install a **previous version** on a clean machine (a clean machine doesn't the `%localappdata%\Microsoft\PowerToys` folder)
  - create a few FZ custom layouts:
     - one from scratch with no zones
     - one from scratch with several zones
@@ -10,6 +9,9 @@
     - use unicode chars in some of the layout names
     - apply layouts to all monitors
  - use PowerRename with history ON
+ - install the new version (it will uninstall the old version and install the new version)
+ - verify the settings are preserved and FZ configuration is still the same
+ - verify the PowerRename history has been preserved
 
 **Functional tests**
 
