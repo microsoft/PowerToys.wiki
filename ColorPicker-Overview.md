@@ -1,8 +1,7 @@
 # Overview
 
 Color Picker will let you easily and quickly pick any color from your screen and copy it into the clipboard. 
-
-[](/images/colorpicker/ColorPicker_main.png)
+![](images/colorpicker/ColorPicker_main.png)
 
 ## Getting started
 
