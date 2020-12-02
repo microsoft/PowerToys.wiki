@@ -18,11 +18,14 @@ If you have multiple monitors, to edit the zone settings on each monitor, move t
 
 If you have applications that are elevated, please read [PowerToys and running as Administrator](https://github.com/microsoft/PowerToys/wiki/PowerToys-and-running-as-Administrator) for more information.
 
-## Picking a layout
+## Picking a layout (single and multi monitor)
 
 When first launched, the UI presents a list of zone layouts that can be quickly adjusted by how many windows are on the monitor.  Choosing a layout shows a preview of that layout on the monitor.  Pressing the save and close button sets that layout to the monitor.  
 
 ![FancyZones Picker](./images/fancyzones/Picker.png)
+
+![FancyZones Picker](./images/fancyzones/Picker-Multi-Monitor.png)
+
 
 ### Creating a custom layout
 
