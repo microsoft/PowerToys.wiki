@@ -10,6 +10,11 @@ In the below demonstration, I am replacing all of the instances of "Pampalona" w
 
 ![PowerRename Demo](./images/powerrename/PowerRenameDemo.gif)
 
+
+## Settings
+
+![PowerRename Demo](./images/powerrename/PowerRename-Settings.gif)
+
 ## Input
 
 ### Search for
