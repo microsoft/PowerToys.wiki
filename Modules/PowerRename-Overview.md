@@ -13,7 +13,7 @@ In the below demonstration, I am replacing all of the instances of "Pampalona" w
 
 ## Settings
 
-![PowerRename Demo](./images/powerrename/PowerRename-Settings.gif)
+![PowerRename Demo](./images/powerrename/PowerRename-Settings.png)
 
 ## Input
 
