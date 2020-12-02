@@ -45,3 +45,6 @@ Color picker will let you change following settings:
 ## Limitations
 * Color picker can't be displayed on top of start menu or action center (you can still pick a color)
 * If currently focused application was started with an administrator elevation (_Run as administator_), the activation shortcut will not work, unless PowerToys were also started with an administator elevation.
+
+### Logs location
+%appdata%\ColorPicker
