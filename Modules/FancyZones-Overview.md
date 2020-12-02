@@ -82,6 +82,6 @@ FancyZones doesn't override the Windows 10 `Win+Shift+Arrow` to quickly move a w
 | Zone opacity (%) (Default 50%) | The percentage of opacity of active and inactive zones |
 | Exclude applications from snapping to zones | Add the applications name, or part of the name, one per line (e.g., adding `Notepad` will match both `Notepad.exe` and `Notepad++.exe`, to match only `Notepad.exe` add the `.exe` extension) | 
 
-![FancyZones Settings UI](./images/fancyzones/FancyZonesSettings1.png)
+![FancyZones Settings UI](./images/fancyzones/Settings-1.png)
 
-![FancyZones Settings UI](./images/fancyzones/FancyZonesSettings2.png)
+![FancyZones Settings UI](./images/fancyzones/Settings-2.png)
