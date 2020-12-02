@@ -43,6 +43,10 @@ To merge two zone, press and hold the left mouse button and drag the mouse until
 
 ![FancyZones Table Editor Mode](./images/fancyzones/TableEditor.png)
 
+### Resetting a layout
+
+In some cases, you may want to not have any layout defined on a desktop (primary or virtual), the `Reset layout` button allows to unselect the current selected layout for that desktop.
+
 ## Snapping a window to two or more zones
 
 If two zones are adjacent, a window can be snapped to the sum of their area (rounded to the minimum rectangle that contains both). When the mouse cursor in near the common edge of two zones, both zones are activated simultaneously, allowing to drop the window on both.  
