@@ -21,7 +21,6 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | Not started | FZ Editor get hotkey layout swap | [#1411](https://github.com/microsoft/PowerToys/issues/1411) |
 | Not started| Initial Onboarding / OOBE | [#1285](https://github.com/microsoft/PowerToys/issues/1285) |
 | Not started | PT Run Plugin management screen (enable / disable, could add in extra weighting option) | [#5273](https://github.com/microsoft/PowerToys/issues/5273) |
-| Not started | Shortcut Guide v2 | [#890](https://github.com/microsoft/PowerToys/issues/890) |
 | Complete | Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) | [#6060](https://github.com/microsoft/PowerToys/issues/6060) |
 | Complete | Localization pipeline | [#199](https://github.com/microsoft/PowerToys/issues/199) |
 | Complete | FZ Default layout to 3 zone priority grid so it is on by default | [#4292](https://github.com/microsoft/PowerToys/issues/4292) |
@@ -31,7 +30,10 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 These items are dependencies we may not be able to control.
 
-1. Settings to WinUI3. (including KBM) [#6715](https://github.com/microsoft/PowerToys/issues/6715)
+| status | Title | GitHub # | 
+|---|---|---|
+| Not started | Shortcut Guide v2 | [#890](https://github.com/microsoft/PowerToys/issues/890) |
+| Not started | Settings to WinUI3. (including KBM) | [#6715](https://github.com/microsoft/PowerToys/issues/6715) |
 
 ### Post-stabilization
 
