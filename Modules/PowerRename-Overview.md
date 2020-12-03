@@ -99,8 +99,6 @@ For most use cases, a simple search and replace is sufficient.  Other users will
 
 To enable regular expressions, check the "Use Regular Expressions" checkbox. 
 
-**Note:** You will likely want to check "Match All Occurrences" while using regular expressions.
-
 ### Examples
 
 Simple matching examples:
@@ -117,7 +115,6 @@ Simple matching examples:
 | foo[\s\S]\*bar | Match everything between "foo" and "bar"              |
 
 Matching and variable examples:
-**Note:** For using the variables, you do need "Match All Occurrences" enabled
 
 | Search for | Replace With  | Description                                |
 | ---------- | ------------- |--------------------------------------------|
