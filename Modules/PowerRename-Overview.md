@@ -10,10 +10,11 @@ In the below demonstration, I am replacing all of the instances of "Pampalona" w
 
 ![PowerRename Demo](./images/powerrename/PowerRenameDemo.gif)
 
-
 ## Settings
 
 ![PowerRename Demo](./images/powerrename/PowerRename-Settings.png)
+
+For more information regarding the `Use Boost library` option see the [note below](https://github.com/microsoft/PowerToys/wiki/PowerRename-Overview#regular-expressions).
 
 ## Input
 
@@ -98,6 +99,8 @@ Usage|Explanation
 For most use cases, a simple search and replace is sufficient.  Other users will need more control over.  That is where Regular Expressions come in.  Regular Expressions define a search pattern for text.  Regular expressions can be used to search, edit and manipulate text. The pattern defined by the regular expression may match one or several times or not at all for a given string.  PowerRename uses the ECMAScript grammar, which is common amongst modern programming languages.
 
 To enable regular expressions, check the "Use Regular Expressions" checkbox. 
+
+To use Boost library instead of standard library check the `Use Boost library` option in the PowerToys settings. It enables extended features, like `lookbehind`, which are not supported by the standard library. Check the usage [here](https://www.boost.org/doc/libs/1_74_0/libs/regex/doc/html/boost_regex/syntax/perl_syntax.html).
 
 ### Examples
 
