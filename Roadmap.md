@@ -13,7 +13,8 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | status | Title | GitHub # | 
 |---|---|---|
 | In-Progress | Video conference mute utility | [#6246 for remaining work / stability](https://github.com/microsoft/PowerToys/issues/6246) |
-| In-Progress | Stability for all existing PT - user issues / [Watson](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AWatson) | evergreen |
+| In-Progress | Stability for all existing PT | [Watson](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AWatson) |
+| In-progress | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | In-Progress | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
 | Spec'ing | New user prompt with TLDR for hot keys | [#1285 /w design mock link](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) |
 | Spec'ing | Upgrade prompt with what is new | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) |
