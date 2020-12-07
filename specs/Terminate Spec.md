@@ -1,6 +1,6 @@
 # **Terminate Program Spec**
 
-<img align="right" width="200" src="./images/Logo.jpg" />
+<img align="right" src="./images/Logo.png" />
 
 - **What is it:** Shortcut for users to quickly terminate a running program
 - **Authors:** Benjamin Leverette and Prudence Phillips

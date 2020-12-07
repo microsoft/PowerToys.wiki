@@ -1,6 +1,6 @@
 # Video GIF Capture Spec
 
-<img align="right" width="200" src="./images/Logo.jpg" />
+<img align="right" src="./images/Logo.png" />
 
   - **What is it:** A light weight Gif / Video capture tool
   - **Author:** Deondre Davis

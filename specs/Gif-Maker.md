@@ -8,7 +8,7 @@ This is a base idea spec for what may be possible.
 
 # GIF Maker Concept Spec
 
-<img align="right" width="200" src="./images/Logo.jpg" />
+<img align="right" src="./images/Logo.png" />
 
 - **What is it:** Users can record their screen and turn the recording into a GIF.
 - **Authors:** Benjamin Leverette and Prudence Phillips

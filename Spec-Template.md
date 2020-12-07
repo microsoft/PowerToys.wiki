@@ -2,7 +2,7 @@
 
 # Name of feature
 
-<img align="right" width="200" src="./images/Logo.jpg" />
+<img align="right" src="./images/Logo.png" />
 
 - **What is it:** quick TLDR 
 - **Authors:** who wrote it

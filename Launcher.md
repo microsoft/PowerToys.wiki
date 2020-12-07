@@ -1,6 +1,6 @@
 # Launcher Spec
 
-<img align="right" width="200" src="./images/Logo.jpg" />
+<img align="right" src="./images/Logo.png" />
 
   - **What is it:** Quick launcher for power users which has additional capabilities
     without sacrificing performance

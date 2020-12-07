@@ -1,6 +1,6 @@
 # Versioning in PowerToys 
 
-<img align="right" width="200" src="./images/Logo.jpg" />
+<img align="right" src="./images/Logo.png" />
 
 - **What is it:** How, where, and who revises versions on PowerToys 
 - **Authors:** Clint Rutkas

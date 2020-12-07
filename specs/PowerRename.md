@@ -1,6 +1,6 @@
 # PowerRename File Classification Spec
 
-<img align="right" width="200" src="./images/Logo.jpg" />
+<img align="right" src="./images/Logo.png" />
 
 - **What is it:** Users can quickly rename and group files.
 - **Authors:** Benjamin Leverette and Prudence Phillips

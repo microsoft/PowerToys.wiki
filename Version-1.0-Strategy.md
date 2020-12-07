@@ -1,4 +1,4 @@
-<img align="right" width="200" src="./images/Logo.jpg" />
+<img align="right" src="./images/Logo.png" />
 
 - **What is it:** Defining what work items need to happen for v1.0.  From here we can determine our workback schedule.
 - **Authors:** Clint Rutkas
