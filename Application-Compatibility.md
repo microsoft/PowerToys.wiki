@@ -12,6 +12,13 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 | [WindowsFX](https://www.stardock.com/products/windowfx/) | [#8321](https://github.com/microsoft/PowerToys/issues/8321) | [Detailed explanation](https://github.com/microsoft/PowerToys/issues/8321#issuecomment-742453379) |
 | LDPlayer | [#8082](https://github.com/microsoft/PowerToys/issues/8082) | Use secondary mouse button to activate zones instead of `Shift` |
 
+
+### Applications that need FancyZones to run elevated:
+Since at present FancyZones runs in the same process of PowerToys, these applications require PowerToys to run as administrator in order to be zonable:
+ - HWiNFO64 
+ - TeamSpeak 3 
+
+ 
 ### Screen capture software: 
 
 Workaround is to add the incompatible application to the FancyZones excluded apps list:
