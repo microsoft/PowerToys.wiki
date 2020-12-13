@@ -4,6 +4,7 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 
 | Application | Issue # | Why / Possible Workaround |
 | --- | --- | --- |
+| Application Guard | [#616](https://github.com/microsoft/PowerToys/issues/616) | None (`EVENT_SYSTEM_MOVESIZESTART` is not raised) |
 | VMware Workstation Player | [#666](https://github.com/microsoft/PowerToys/issues/666) | None (`EVENT_SYSTEM_MOVESIZESTART` is not raised) |
 | Civilization 4 | [#1004](https://github.com/microsoft/PowerToys/issues/1004) | None |
 | TWS InteractiveBrokers | [#6771](https://github.com/microsoft/PowerToys/issues/6771) | None |
