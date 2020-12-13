@@ -9,6 +9,7 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 | Citrix Workspace | [#7135](https://github.com/microsoft/PowerToys/issues/7135) | A comment in the issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/7135#issuecomment-704553358) |
 | iLO Integrated Remote Console | [#8067 ](https://github.com/microsoft/PowerToys/issues/8067) | A comment in the issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/8067#issuecomment-728150030) |
 | TeamViewer | [#6945](https://github.com/microsoft/PowerToys/issues/6945) | TeamViewer may install display drivers that prevent FZ to be able to set the layout on each monitor independently |
+| [WindowsFX](https://www.stardock.com/products/windowfx/) | [#8321](https://github.com/microsoft/PowerToys/issues/8321) | [Detailed explanation](https://github.com/microsoft/PowerToys/issues/8321#issuecomment-742453379) |
 
 ### Screen capture software: 
 
