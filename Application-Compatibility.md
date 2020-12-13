@@ -11,7 +11,7 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 | TeamViewer | [#6945](https://github.com/microsoft/PowerToys/issues/6945) | TeamViewer may install display drivers that prevent FZ to be able to set the layout on each monitor independently |
 | [WindowsFX](https://www.stardock.com/products/windowfx/) | [#8321](https://github.com/microsoft/PowerToys/issues/8321) | [Detailed explanation](https://github.com/microsoft/PowerToys/issues/8321#issuecomment-742453379) |
 | LDPlayer | [#8082](https://github.com/microsoft/PowerToys/issues/8082) | Use secondary mouse button to activate zones instead of `Shift` |
-
+| Runelite | [commnet in #1466](https://github.com/microsoft/PowerToys/issues/1466#issuecomment-635951523) | Partial workaround: Disable its 'custom chrome window' in the runelite settings |
 
 ### Applications that need FancyZones to run elevated:
 Since at present FancyZones runs in the same process of PowerToys, these applications require PowerToys to run as administrator in order to be zonable:
