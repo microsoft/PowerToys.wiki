@@ -54,18 +54,22 @@ PowerToys will follow the 0.*minor*[.*build*] format currently.
 Once the update train code is able to parse the tags, we will be able to do more complex releases styles.
 
 - Experimental branches will be versioned based on the release they were based off of. 
-- At no time can two releases ever have the same release number.  Example v0.29.5 and v0.29.5-AwesomeNewFeature.
+- At no time can two releases ever have the same release number.  Example v0.37.5 and v0.37.5-Beta.
 
-## Matrix
+## Channels, versioning, and tag structure
 
-This would be a breakdown of the 0.29 release and defining code around it.
+This would be a breakdown of the 0.37 to 0.39 release and defining code around it.
 
 | Channel | GitHub release type | Tag | Example tag | Defining attribute | Releases on GitHub | Branch |
 |---|---|---|---|---|---|---|
-| Stable | Release | none | v0.29.5 | What is currently in production. Note how it is a higher build number than Beta. | Yes | Stable |
-| Beta | Pre-release | Beta | v0.29.2-Beta | This is a release candidate for stable. This branch will be the base for Stable. | Planned | Beta |
+| Stable | Release | none | v0.37.5 | What is currently in production. Note how it is a higher build number than Beta. Any fix would be either cherry picked from the main branch or pushed back into main. | Yes | Stable |
+| Beta | Pre-release | Beta | v0.37.2-Beta | This is a release candidate for stable. This branch will be the base for Stable.  Any fix would be either cherry picked from the main branch or pushed back into main. | Planned | Beta |
 | Dev | none | none | v0.0.1| Active main development branch. This branch will be the base for Beta. | No | Master |
-| Experimental Feature | Pre-release | Experimental | v0.28.3-Experiemental or v0.28.3-AwesomeNewFeature | Testing out a concept we don't fully know if it will make it into PowerToys | Yes | Feature/AwesomeNewFeature |
+| Experimental Feature | Pre-release | Experimental | v0.0.373-Experimental or v0.0.373-AwesomeNewFeature | Testing out a concept we don't fully know if it will make it into PowerToys | Yes | Feature/AwesomeNewFeature |
+
+![Sample diagram](./images/exampleReleaseFlow.png "Diagram showing a possible release schedule and how the versioning would flow")
+
+You can see from the Experimental branches would be easily be identified what release they are based off of but cannot be mistaken for a main release.
 
 ## Setting Versions.prop
 
