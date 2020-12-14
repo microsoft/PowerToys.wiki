@@ -109,6 +109,10 @@ Orphaning a key means that you mapped it to another key and no longer have anyth
 For a list of all known issues/suggestions, check it out
 [here](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3A%22Product-Keyboard+Shortcut+Manager%22).
 
+# 5. Multi-keyboard support
+
+While we know people would love this feature, due to how the core APIs, a keystroke is a keystroke, regardless of what keyboard sent it.  There are possible routes we could take but they require a lot of additional research for best routes leveraging public APIs and methods.  [#1460](https://github.com/microsoft/PowerToys/issues/1460) was the tracking issue.
+
 [example]: ./images/keyboardmanager/example.gif "Example"
 [remapkey]: ./images/keyboardmanager/remapkeyboard_both.gif "Remap a Key"
 [remapshort]: ./images/keyboardmanager/remapshort_both.gif "Remap a Shortcut"
