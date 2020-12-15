@@ -67,6 +67,20 @@ These will force PowerToys run into only targeted plug-ins.
   | `<` | Running processes only. Example `<outlook` to find all processes that contain outlook |
   | `>` | Shell command only. Example `>ping localhost` to do a ping query |
 
+### 1\.6 System commands
+
+With PowerToys 0.29 and on, there are system level actions you can take now
+
+  | **Action key**   |   **Action** |
+  | ------------------ | ---------------------------------------------------------------------------------|
+  | `Shutdown` | Shuts down the computer |
+  | `Restart` | Restarts the computer |
+  | `Sign Out` | Signs current user out |
+  | `Lock` | Locks the computer |
+  | `Sleep` | Sleeps the computer |
+  | `Hibernate` | Hibernates the computer |
+  | `Empty Recycle Bin` | Empties the recycle bin |
+
 ## 2\. Indexer Settings
 
 If you're indexer settings are not set to cover all drives, you will receive the following warning: 
