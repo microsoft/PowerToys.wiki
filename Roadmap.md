@@ -50,5 +50,6 @@ These items are dependencies we may not be able to control.
 1. FancyZone editor v2 [#1032](https://github.com/microsoft/PowerToys/issues/1032)
 1. Mac Style "Find cursor" ease of access (shake to find) - [#131](https://github.com/microsoft/PowerToys/issues/131)
 1. Paste as plain text - [#1684](https://github.com/microsoft/PowerToys/issues/1684)
+1. Screen measuring tool - [#863](https://github.com/microsoft/PowerToys/issues/863)
 1. Who has my file in use - [#114](https://github.com/microsoft/PowerToys/issues/114)
 1. Support x86 processor - [#602](https://github.com/microsoft/PowerToys/issues/602)
