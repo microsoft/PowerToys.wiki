@@ -9,6 +9,7 @@ Our EXE installer has a list of arguments you can chain on to accomplish differe
 | `--help` | Shows the list of supported command-line arguments |
 | `--log_level` | Possible values: `off` `debug` `error` |
 | `--log_dir` | Directory location where to save the logs |
+| `--install_dir` | Directory location where PowerToys is installed |
 | `--extract_msi` | Extract MSI to the working directory and exit. Use only if you must access MSI |
 
 ## Example 
