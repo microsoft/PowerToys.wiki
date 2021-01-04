@@ -70,7 +70,7 @@ Our long term goal is to make all utilities independent of the runner executable
 This would be a breakdown of the 0.37 release and defining structure around it.
 
 | Release Channel | GitHub release type | Tag post-fix | Example tag | Signed Installer available | Installer includes experimental | Branch |
-|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | Stable | Release | none | v0.37.5 | Yes | No | Stable |
 | Beta | Pre-release | Beta | v0.37.2-Beta |  Planned | No |  Beta |
 | Dev | none | none | v0.0.1| Active main development branch. This branch will be the base for Beta.  | No | No | Master |
