@@ -28,7 +28,6 @@ GitHub uses the term `Release` and `Pre-release`.
 - `Release`: Stable, quality build, minimal bugs, ready for the end-user community to install. 
 - `Pre-release`: Stable enough to be available for use, but may contain bugs in new release-candidate features, as well as new experimental utilities that may not yet work properly in end-use environments.
 
-
 ### Release channels
 
 A release channel is typically a feature or stability staged release.  [Microsoft Edge](https://docs.microsoft.com/en-us/DeployEdge/microsoft-edge-channels) for example does canary, dev, beta, stable. For PowerToys, we'll break it down in to stable, beta, dev, and experimental features.  Updates will be locked to that channel.
@@ -37,7 +36,6 @@ A release channel is typically a feature or stability staged release.  [Microsof
 - Beta: This channel is for features that are complete, but have not yet passed bug testing and end-use verification.
 - Dev: This channel is for the active development of new features that have been committed to by the PowerToys dev team and included in the [roadmap](https://github.com/microsoft/PowerToys/wiki/Roadmap).
 - Experimental: This channel is for use by the open contribution community to suggest and experiment with new features and utilities with the possibility of being included in future PowerToy releases.
-
 
 ### Tagging
 
@@ -62,6 +60,10 @@ How PowerToys will handle version numbers:
 - Stable: 0.*minor*[.*build*]. Example: 0.37.3
 - Beta: 0.*minor*[.*build*]. Example: 0.37.3
 - Experimental: 0.0.*minor*[*build*]. Example: 0.0.373
+
+## Full transition for utilities to be independent of runner.exe
+
+Our long term goal is to make all utilities independent of the runner executable as the hosting executable. While most are, FancyZones and Shortcut guide v1 are tightly coupled.  We will still have scenarios where the runner may take a lead for handling activation, such as elevated application shortcuts, but holistically, the utilities should not take a direct dependency.
 
 ## Channels, versioning, and tag structure
 
