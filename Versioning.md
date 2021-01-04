@@ -79,15 +79,19 @@ This would be a breakdown of the 0.37 release and defining structure around it.
 
 The shift for release number to be build only for experimental release would prevent them from being mistaken for a primary release.
 
-## Setting Versions.prop
+### Setting Versions.prop
 
-`Version.props` will only be set by the build farm. **This work is done.**
+`Version.props` will only be set by the build farm. 
 
-## Local / Development build versions
+**This work is done.**
 
-The application version will be **v0.0.1** for local development.  PowerToys will not actively check for a new version if it is `v0.0.1` on start to not cause unneeded notifications.
+### Local / Development build versions
 
-## Building Signed versions
+The application version will be **v0.0.1** for local development.  PowerToys will not actively check for a new version if it is `v0.0.1` on start to not cause unneeded notifications.  
+
+**This work is done.**
+
+## Building signed versions
 
 We build the main development branch every day at noon and midnight.  This will allow us to know if we have a build breaking issue.  These since these will continue to be built against `v0.0.1`, even when we test a build, it won't impact our ability to see crashes for a public release.  We can test against these internally without an issue and won't cause any issue for what build is what.  When have a confirmed commit we want a signed build from, we will bring have the `Stable` branch based against this and set the variable in the pipeline to have a pre-build event actually set the version number in `Versions.prop`.  This will make the only item able to set the file be on the farm.
 
