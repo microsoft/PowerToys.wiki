@@ -20,7 +20,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | Spec'ing | Upgrade prompt with what is new | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) |
 | Investigating | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
 | Not started | FZ Editor get hotkey layout swap | [#1411](https://github.com/microsoft/PowerToys/issues/1411) |
-| Not started | PT Run Plugin management screen (enable / disable, could add in extra weighting option) | [#5273](https://github.com/microsoft/PowerToys/issues/5273) |
+| Spec'ing | PT Run Plugin management screen (enable / disable, could add in extra weighting option) | [#5273](https://github.com/microsoft/PowerToys/issues/5273) |
 | Not started | Fix Image Resizer grid in settings when resizing. Stuff can be hidden | [#2813](https://github.com/microsoft/PowerToys/issues/2813) | 
 | Complete | Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) | [#6060](https://github.com/microsoft/PowerToys/issues/6060) |
 | Complete | Localization pipeline | [#199](https://github.com/microsoft/PowerToys/issues/199) |
