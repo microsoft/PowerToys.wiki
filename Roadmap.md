@@ -43,6 +43,7 @@ These items are dependencies we may not be able to control.
    1. On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
    1. highlight mouse when clicked - no issue
 1. Always on top - [#13](https://github.com/microsoft/PowerToys/issues/13)
+1. Map to custom keys / diacritic character, not just keycode - [#6976](https://github.com/microsoft/PowerToys/issues/6976)
 1. Adjust how fonts Render - [#6918](https://github.com/microsoft/PowerToys/issues/6918)
 1. Quick Terminate App - [#322](https://github.com/microsoft/PowerToys/issues/322)
 1. Virtual Desktop++ [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3A%22Product-Virtual+Desktop%22)
