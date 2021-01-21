@@ -54,7 +54,7 @@ The base of this OOBE dialog was attributed by [Niel’s mock-up](https://github
 | - | - | - |
 |1 | The OOBE Dialog window should launch immediately after installation. | P0 |
 |2 | The OOBE Dialog should consist of a collection of pages that describe the available PowerToys. | P0 |
-|3 | On launch, present the Welcome/Landing page in the OOBE Dialog window based on the template described in Figure 5.1.1. | P1 |
+|3 | On launch, present the Welcome/Landing page in the OOBE Dialog window based on the template described in [Figure 5.1.1.](#511-oobe-dialog-layout) | P1 |
 |4 | Traverse the various OOBE Dialog pages via an list view options on the left-hand pane. | P0 |
 |5 | Alternatively traverse the various OOBE Dialog pages via an on-screen next/previous buttons on each page. | P1 |
 |6 | At any time, the user should be able to exit the OOBE dialog by closing the window. | P0 |
