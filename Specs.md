@@ -2,6 +2,7 @@
 
 - [Terminate](./Terminate-Spec)
 - [Video GIF Capture](./Video-GIF-Capture)
+- [OOBE Dialog](./OOBE-Dialog.md)
 
 ## Shipped specs
 
