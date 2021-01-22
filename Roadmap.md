@@ -54,3 +54,4 @@ These items are dependencies we may not be able to control.
 1. Who has my file in use - [#114](https://github.com/microsoft/PowerToys/issues/114)
 1. Support x86 processor - [#602](https://github.com/microsoft/PowerToys/issues/602)
 1. Improved Systray flyout/context menu - [#6751](https://github.com/microsoft/PowerToys/issues/6751)
+1. Auto-Update feature disabling for enterprise environment - [#2701](https://github.com/microsoft/PowerToys/issues/2701)
