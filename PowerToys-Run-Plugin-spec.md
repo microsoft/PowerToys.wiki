@@ -1,5 +1,3 @@
-# DRAFT
-
 # PowerToy Run Settings for Plugin configuration
 
 <img align="right" src="./images/Logo.png" />
