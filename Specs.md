@@ -2,6 +2,7 @@
 
 - [Terminate](./Terminate-Spec)
 - [Video GIF Capture](./Video-GIF-Capture)
+- [PowerToys Run plugin settings](./PowerToys-Run-Plugin-spec)
 
 ## Shipped specs
 
