@@ -28,7 +28,7 @@ Workaround is to add the incompatible application to the FancyZones excluded app
 
 | Application | Issue # | Why / Possible Workaround |
 | --- | --- | --- |
-| ShareX | [#7291](https://github.com/microsoft/PowerToys/issues/7291) | None |
+| ShareX | [#7291](https://github.com/microsoft/PowerToys/issues/7291) | Add ShareX to the FancyZones excluded apps |
 | Screenpresso | [#4478](https://github.com/microsoft/PowerToys/issues/4478) | None |
 | Greenshot | [#4373](https://github.com/microsoft/PowerToys/issues/4373) | Recent version seems to not have the compatibility issue |
 
