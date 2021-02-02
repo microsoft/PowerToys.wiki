@@ -58,12 +58,23 @@ Elevated app notification:
    - Folder - Search and open a sub-folder on entering the path.
    - Uri - launch a web page on entering the uri.
    - Window walker - Switch focus to a running window.
- - Validate that the context menu items work as expected for each of the plugins
+   - Service - start, stop, restart windows service. Enter the action keyword `!` to get the list of services.
+   - Registry - navigate through the registry tree, copy key path, open registry editor. Enter the action keyword `:` to get the root keys.
+   - System - test shutdown, sleep, lock, sign out, restart, hibernate, empty recycle bin.
+ 
+ - Validate that the context menu items and corresponding shortcuts work as expected for each of the plugins
    - Run as admin
    - Copy file path
    - Open in console
    - Open containing folder
+   - Start, Stop, Restart service
+   - Open Services
+   - Copy key name
+   - Open key in registry editor
+
  - Disable PT Run and ensure that the hotkey doesn't bring up PT Run.
+ 
+ - Test tab navigation. 
 
 **Keyboard Manager**
 
