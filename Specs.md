@@ -3,7 +3,7 @@
 - [Terminate](./Terminate-Spec)
 - [Video GIF Capture](./Video-GIF-Capture)
 - [PowerToys Run plugin settings](./PowerToys-Run-Plugin-spec)
-- [PowerToys OOBE Dialog](./OOBE-Dialog.md)
+- [PowerToys OOBE Dialog](./OOBE-Dialog)
 
 ## Shipped specs
 
