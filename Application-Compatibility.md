@@ -6,8 +6,9 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 | --- | --- | --- |
 | Application Guard | [#616](https://github.com/microsoft/PowerToys/issues/616) | None (`EVENT_SYSTEM_MOVESIZESTART` is not raised) |
 | Citrix | [#690](https://github.com/microsoft/PowerToys/issues/690) | None |
-| Citrix Workspace | [#690](https://github.com/microsoft/PowerToys/issues/690) [#7135](https://github.com/microsoft/PowerToys/issues/7135) | A comment in the issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/7135#issuecomment-704553358) |
+| Citrix Workspace | [#7135](https://github.com/microsoft/PowerToys/issues/7135) | A comment in the issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/7135#issuecomment-704553358) |
 | Civilization 4 | [#1004](https://github.com/microsoft/PowerToys/issues/1004) | None |
+| GoToWebinar | [#3734](https://github.com/microsoft/PowerToys/issues/3734) | None |
 | Hyper-V Connection | [#4336](https://github.com/microsoft/PowerToys/issues/4336) | None |
 | iLO Remote Console | [#8067 ](https://github.com/microsoft/PowerToys/issues/8067) | A comment in the issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/8067#issuecomment-728150030) |
 | LDPlayer | [#8082](https://github.com/microsoft/PowerToys/issues/8082) | Use secondary mouse button to activate zones instead of `Shift` |
