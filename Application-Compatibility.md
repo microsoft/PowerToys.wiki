@@ -5,6 +5,7 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 | Application | Issue # | Why / Possible Workaround |
 | --- | --- | --- |
 | Application Guard | [#616](https://github.com/microsoft/PowerToys/issues/616) | None (`EVENT_SYSTEM_MOVESIZESTART` is not raised) |
+| Citrix | [#690](https://github.com/microsoft/PowerToys/issues/690) | None |
 | Citrix Workspace | [#690](https://github.com/microsoft/PowerToys/issues/690) [#7135](https://github.com/microsoft/PowerToys/issues/7135) | A comment in the issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/7135#issuecomment-704553358) |
 | Civilization 4 | [#1004](https://github.com/microsoft/PowerToys/issues/1004) | None |
 | Hyper-V Connection | [#4336](https://github.com/microsoft/PowerToys/issues/4336) | None |
