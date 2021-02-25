@@ -12,16 +12,16 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 | status | Title | GitHub # | 
 |---|---|---|
+| Not started | FZ Editor get hotkey layout swap | [#1411](https://github.com/microsoft/PowerToys/issues/1411) |
+| Not started | Fix Image Resizer grid in settings when resizing. Stuff can be hidden | [#2813](https://github.com/microsoft/PowerToys/issues/2813) | 
+| Investigating | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
+| Spec'ing | Upgrade prompt with what is new | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) |
 | In-Progress | Video conference mute utility | [#6246 for remaining work / stability](https://github.com/microsoft/PowerToys/issues/6246) |
 | In-Progress | Stability for all existing PT | [Watson](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AWatson) |
 | In-progress | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | In-Progress | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
 | In-progress | Initial Onboarding / OOBE | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-758278155) |
-| Spec'ing | Upgrade prompt with what is new | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) |
-| Investigating | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
-| Not started | FZ Editor get hotkey layout swap | [#1411](https://github.com/microsoft/PowerToys/issues/1411) |
 | In-progress | PT Run Plugin management screen (enable / disable, could add in extra weighting option) | [#5273](https://github.com/microsoft/PowerToys/issues/5273) |
-| Not started | Fix Image Resizer grid in settings when resizing. Stuff can be hidden | [#2813](https://github.com/microsoft/PowerToys/issues/2813) | 
 | Complete | Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) | [#6060](https://github.com/microsoft/PowerToys/issues/6060) |
 | Complete | Localization pipeline | [#199](https://github.com/microsoft/PowerToys/issues/199) |
 | Complete | FZ Default layout to 3 zone priority grid so it is on by default | [#4292](https://github.com/microsoft/PowerToys/issues/4292) |
