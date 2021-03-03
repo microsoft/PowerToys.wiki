@@ -1,15 +1,13 @@
 **Install tests**
- - install a **previous version** on a clean machine (a clean machine doesn't the `%localappdata%\Microsoft\PowerToys` folder)
+ - install a **previous version** on a clean machine (a clean machine doesn't have the `%localappdata%\Microsoft\PowerToys` folder)
  - create a few FZ custom layouts:
     - one from scratch with several zones
     - one from columns template adding a splitter to a column
     - one from grid template using 4 zones and splitting one zone
     - use unicode chars in some of the layout names
     - apply the custom layouts to all monitors and at least one virtual desktop
- - use PowerRename with history ON
  - install the new version (it will uninstall the old version and install the new version)
  - verify the settings are preserved and FZ configuration is still the same
- - verify the PowerRename history has been preserved
 
 **Functional tests**
 
