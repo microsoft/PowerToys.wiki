@@ -19,6 +19,7 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 | TeamViewer | [#6945](https://github.com/microsoft/PowerToys/issues/6945) | TeamViewer may install display drivers that prevent FZ to be able to set the layout on each monitor independently |
 | TWS InteractiveBrokers | [#6771](https://github.com/microsoft/PowerToys/issues/6771) | None |
 | UPlay game launcher | [#1466](https://github.com/microsoft/PowerToys/issues/1466#issuecomment-605591336) | None |
+| Windows Virtual Desktop | [#10018](https://github.com/microsoft/PowerToys/issues/10018) | None |
 | VMware Workstation Player | [#666](https://github.com/microsoft/PowerToys/issues/666) | None (`EVENT_SYSTEM_MOVESIZESTART` is not raised) |
 | [WindowsFX](https://www.stardock.com/products/windowfx/) | [#8321](https://github.com/microsoft/PowerToys/issues/8321) | [Detailed explanation](https://github.com/microsoft/PowerToys/issues/8321#issuecomment-742453379) |
 
