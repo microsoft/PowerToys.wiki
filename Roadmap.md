@@ -12,7 +12,6 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 | status | Title | GitHub # | 
 |---|---|---|
-| Not started | FZ Editor get hotkey layout swap | [#1411](https://github.com/microsoft/PowerToys/issues/1411) |
 | Not started | Fix Image Resizer grid in settings when resizing. Stuff can be hidden | [#2813](https://github.com/microsoft/PowerToys/issues/2813) | 
 | Investigating | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
 | Spec'ing | Upgrade prompt with what is new | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) |
@@ -20,6 +19,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | In-progress | Stability for all existing PT | [Watson](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AWatson) |
 | In-progress | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | In-progress | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
+| In-progress | FZ Editor get hotkey layout swap | [#1411](https://github.com/microsoft/PowerToys/issues/1411) |
 | Complete | Initial Onboarding / OOBE | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-758278155) |
 | Complete | PT Run Plugin management screen (enable / disable, additional options) | [#5273](https://github.com/microsoft/PowerToys/issues/5273) |
 | Complete | Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) | [#6060](https://github.com/microsoft/PowerToys/issues/6060) |
