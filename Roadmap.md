@@ -20,7 +20,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | In-progress | Stability for all existing PT | [Watson](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AWatson) |
 | In-progress | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | In-progress | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
-| In-progress | Initial Onboarding / OOBE | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-758278155) |
+| Complete | Initial Onboarding / OOBE | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-758278155) |
 | Complete | PT Run Plugin management screen (enable / disable, additional options) | [#5273](https://github.com/microsoft/PowerToys/issues/5273) |
 | Complete | Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) | [#6060](https://github.com/microsoft/PowerToys/issues/6060) |
 | Complete | Localization pipeline | [#199](https://github.com/microsoft/PowerToys/issues/199) |
