@@ -15,7 +15,7 @@
 
 ## Help
 
-- [App Compat](https://aka.ms/PowerToysAppCompat)
+- [App Compatibility](https://aka.ms/PowerToysAppCompat)
 - [Running PowerToys elevated](https://aka.ms/powertoysDetectedElevatedHelp)
 
 ## Installer
