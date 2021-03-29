@@ -1,13 +1,14 @@
 **Install tests**
  - install a **previous version** on a clean machine (a clean machine doesn't have the `%localappdata%\Microsoft\PowerToys` folder)
- - create a few FZ custom layouts:
-    - one from scratch with several zones
-    - one from columns template adding a splitter to a column
+ - open the Settings and for each module change at least one option
+ - open the FancyZones editor and create two custom layouts:
+    - a canvas layout with 2 zones, use unicode chars in the layout's name
     - one from grid template using 4 zones and splitting one zone
-    - use unicode chars in some of the layout names
-    - apply the custom layouts to all monitors and at least one virtual desktop
+    - apply the custom canvas layout to the primary desktop
+    - create a virtual desktop and apply the custom grid layout
+    - if you have a second monitor apply different templates layouts for the primary desktop and for the second virtual desktop
  - install the new version (it will uninstall the old version and install the new version)
- - verify the settings are preserved and FZ configuration is still the same
+ - verify the settings are preserved and FancyZones configuration is still the same
 
 **Functional tests**
 
