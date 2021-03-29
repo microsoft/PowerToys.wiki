@@ -185,5 +185,12 @@ For all the remappings below, try pressing and releasing the remapped key/shortc
  
  - Test tab navigation. 
 
+ - Test Plugin Manager
+   - Enable/disable plugins and verify changes are populated to PT Run
+   - Change `Direct activation phrase` and verify changes are populated to PT Run
+   - Change `Include in global result` and verify changes are populated to PT Run
+   - Clear `Direct activation phrase` and uncheck `Include in global result`. Verify a warning message
+   - Disable all plugins and verify the warning message
+  
 ## Shortcut Guide
  - TODO
