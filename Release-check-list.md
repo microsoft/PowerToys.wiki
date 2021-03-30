@@ -241,4 +241,13 @@ For all the remapping below, try pressing and releasing the remapped key/shortcu
  - Verify the first four shortcuts work
 
 ### OOBE
- - TODO
+ - Quit PowerToys
+ - Delete %localappdata%\Microsoft\PowerToys
+ - Start PowerToys and verify OOBE opens
+ - Visit each OOBE section and for each section:
+   - open the Settings for that module
+   - verify the Settings work as expected (toggle some controls on/off etc.)
+   - close the Settings
+   - if it's available, test the `Launch module name` button
+ - Close OOBE
+ - Open the Settings and from the General page open OOBE using the `Welcome to PowerToys` link
