@@ -96,7 +96,20 @@
 * Reenable FZ, verify that everything is in the same state as it was before disabling.
 
 ## File Explorer Add-ons
- - TODO
+ - Running as user:
+   - go to PowerToys repo root
+   - verify the README.md Preview Pane shows the correct content
+   - go to PowerToys repo and visit src\runner\svgs
+   - verify Preview Pane works for the SVG files
+   - verify the Icon Preview works for the SVG file (loop through different icon preview sizes)
+ - Running as admin:
+   - open the Settings and turn off the Preview Pane and Icon Previous toggles
+   - go to PowerToys repo root
+   - verify the README.md Preview Pane doesn't show any content
+   - go to PowerToys repo and visit src\runner\svgs
+   - verify Preview Pane dosn't show the preview for the SVG files
+   - the Icon Preview for the existing SVG will still show since it's cached
+   - copy and paste one of the SVG file and verify the new file show the generic SVG icon
 
 ## Image Resizer
 * Disable the Image Resizer and check that `Resize images` is absent in the context menu
@@ -227,3 +240,5 @@ For all the remappings below, try pressing and releasing the remapped key/shortc
  - Verify the taskbar shortcut `Win + digit` works
  - Verify the first four shortcuts work
 
+### OOBE
+ - TODO
