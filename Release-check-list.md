@@ -213,4 +213,17 @@ For all the remappings below, try pressing and releasing the remapped key/shortc
    - Disable all plugins and verify the warning message
   
 ## Shortcut Guide
- - TODO
+ - Run PowerToys as user:
+   - Verify holding the `Win` key opens the guide
+   - Verify `Win + ?` opens the guide
+   - In the Settings change the duration from 900ms to 200ms
+   - Verify the guide open after quicker when holding the `Win` key
+   - Restore the 900ms duration
+ - Run PowerToys as admin:
+   - Open an elevated app and keep it on foreground
+   - Verify holding the `Win` key opens the guide
+   - Verify `Win + ?` opens the guide
+ - Run PowerToys as user
+ - Verify the taskbar shortcut `Win + digit` works
+ - Verify the first four shortcuts work
+
