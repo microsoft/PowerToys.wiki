@@ -72,7 +72,7 @@
 * Edit grid layout: split, merge, resize zones.
 * Check `Save and apply` and `Cancel` buttons behavior after editing.
 * Assign a layout to each monitor.
-* Assign keys to quickly switch layouts (custom layouts only).
+* Assign keys to quickly switch layouts (custom layouts only), `Win + Ctrl + Alt + number`.
 
 
 ## FancyZones
