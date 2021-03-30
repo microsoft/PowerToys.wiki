@@ -108,7 +108,7 @@
    - verify the README.md Preview Pane doesn't show any content
    - go to PowerToys repo and visit src\runner\svgs
    - verify Preview Pane dosn't show the preview for the SVG files
-   - the Icon Preview for the existing SVG will still show since it's cached
+   - the Icon Preview for the existing SVG will still show since the icons are cached
    - copy and paste one of the SVG file and verify the new file show the generic SVG icon
 
 ## Image Resizer
