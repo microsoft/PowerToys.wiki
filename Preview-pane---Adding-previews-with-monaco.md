@@ -4,7 +4,7 @@
 
 - **What is it:** Implementing [#1527](https://github.com/microsoft/PowerToys/issues/1527)
 - **Authors:** Aaron Junker ([@aaron-junker](https://github.com/aaron-junker)), Clint Rutkas ([@crutkas](https://github.com/crutkas))
-- **Spec Status:** Waiting for review
+- **Spec Status:** spec, waiting for dev
 
 ## 1 Overview
 
