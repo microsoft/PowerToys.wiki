@@ -1,9 +1,8 @@
 # Specs for planned work
 
-- [Preview Pane powered by Monaco](./Preview-pane---Adding-previews-with-monaco)
-
 # Specs for possible PowerToys
 
+- [Preview Pane powered by Monaco](./Preview-pane---Adding-previews-with-monaco)
 - [Terminate](./Terminate-Spec)
 - [Video GIF Capture](./Video-GIF-Capture)
 
