@@ -1,7 +1,6 @@
 # Specs for planned work
 
-- [PowerToys Run plugin settings](./PowerToys-Run-Plugin-spec)
-- [PowerToys OOBE Dialog](./OOBE-Dialog)
+- [Preview Pane powered by Monaco](./Preview-pane---Adding-previews-with-monaco)
 
 # Specs for possible PowerToys
 
@@ -10,6 +9,8 @@
 
 ## Shipped specs
 
+- [PowerToys Run plugin settings](./PowerToys-Run-Plugin-spec)
+- [PowerToys OOBE Dialog](./OOBE-Dialog)
 - [PowerRename](./PowerRename)
 - [FancyZones Deep Dive](./Fancy-Zones-deep-dive)
 - [Keyboard Manager](./Keyboard-Manager)
