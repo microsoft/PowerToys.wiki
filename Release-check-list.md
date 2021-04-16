@@ -111,19 +111,27 @@
    - [ ] copy and paste one of the SVG file and verify the new file show the generic SVG icon
 
 ## Image Resizer
-* Disable the Image Resizer and check that `Resize images` is absent in the context menu
-* Enable the Image Resizer and check that `Resize images` is present in the context menu
-* Remove one image size and add a custom image size. Open the Image Resize window from the context menu and verify that changes are populated
-* Resize one image
-* Resize multiple images
-* Resize images with `Fill`, `Fit`, `Stretch` options
-* Resize images trying different dimensions: Centimeters, Inches, Percents, and Pixels
-* Try to resize wmf image. Resized image has to be of fallback encoder type
-* Change `Filename format` to `%1 - %2 - %3 - %4 - %5 - %6` and check if the new format is applied to resized images
-* Check `Use original date modified` and verify that modified date is not changed for resized images
-* Check `Make pictures smaller but not larger` and verify that smaller pictures are not resized
-* Check `Resize the original pictures (don't create copies)` and verify that the original picture is resized and a copy is not created
-* Uncheck `Ignore the orientation of pictures` and verify that swapped width and height will actually resize a picture if the width is not equal to the height
+- [ ] Disable the Image Resizer and check that `Resize images` is absent in the context menu
+- [ ] Enable the Image Resizer and check that `Resize images` is present in the context menu
+- [ ] Remove one image size and add a custom image size. Open the Image Resize window from the context menu and verify that changes are populated
+- [ ] Resize one image
+- [ ] Resize multiple images
+
+- [ ] Resize images with `Fill` option
+- [ ] Resize images with `Fit` option
+- [ ] Resize images with `Stretch` option
+
+- [ ] Resize images using dimension: Centimeters
+- [ ] Resize images using dimension: Inches
+- [ ] Resize images using dimension: Percents
+- [ ] Resize images using dimension: Pixels
+
+- [ ] Try to resize wmf image. Resized image has to be of fallback encoder type
+- [ ] Change `Filename format` to `%1 - %2 - %3 - %4 - %5 - %6` and check if the new format is applied to resized images
+- [ ] Check `Use original date modified` and verify that modified date is not changed for resized images
+- [ ] Check `Make pictures smaller but not larger` and verify that smaller pictures are not resized
+- [ ] Check `Resize the original pictures (don't create copies)` and verify that the original picture is resized and a copy is not created
+- [ ] Uncheck `Ignore the orientation of pictures` and verify that swapped width and height will actually resize a picture if the width is not equal to the height
 
 ## Keyboard Manager
 
