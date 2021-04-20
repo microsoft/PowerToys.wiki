@@ -2,7 +2,8 @@ Our EXE installer has a list of arguments you can chain on to accomplish differe
 
 | Flag  | Description |
 |---|---|
-| `--silent` | Use completely silent installation |
+| `--silent` | Use completely silent installation and do not launch PowerToys afterwards |
+| `--start_pt` | Always launch PowerToys after the installation is complete |
 | `--no_full_ui` | Do not use MSI wizard dialog, use reduced progress bar instead |
 | `--no_start_pt` | Do not start PowerToys after the installation is complete |
 | `--skip_dotnet_install` | Do not install dotnet, even if it's detected that it's not installed |
