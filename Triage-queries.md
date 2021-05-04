@@ -39,3 +39,11 @@
 - [SVG Thumbnail](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=SvgThumbnailProvider.dll)
 - [SVG Preview Pane](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=SvgPreviewHandler.dll)
 - [Markdown Preview Pane](https://watsonportal.microsoft.com/Failure/ModuleSearch?AppScope_AppVersion=0.25.0.0&FailureSearchText=MarkdownPreviewHandler.dll)
+
+## Stock responses
+
+### Issue is a duplicate
+
+Thank you for your issue! We've linked your report against another issue #
+
+Thanks for helping us to make PowerToys a better piece of software. 
