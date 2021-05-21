@@ -2,6 +2,13 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 
 ## FancyZones
 
+### Application that cannot be zoned exactly
+
+In multi-monitor configuration, when the monitor have different DPI scaling factors, and a zone touches a screen edge, the snapped window may be resized so that there its border is a few pixels away from the edge of the screen.
+That happens when the snapped application is not DPI aware.
+
+### Application that cannot be zoned
+
 | Application | Issue # | Why / Possible Workaround |
 | --- | --- | --- |
 | Application Guard | [#616](https://github.com/microsoft/PowerToys/issues/616) | None (`EVENT_SYSTEM_MOVESIZESTART` is not raised) |
