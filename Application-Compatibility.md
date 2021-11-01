@@ -32,7 +32,11 @@ That happens when the snapped application is not DPI aware.
 
 ### Applications that cause FancyZones Editor to fail to open:
 
- - RivaTunerStatisticsServer (MSI Afterburner) [#707](https://github.com/microsoft/PowerToys/issues/707)
+ - RivaTunerStatisticsServer (MSI Afterburner). [#707](https://github.com/microsoft/PowerToys/issues/707)
+
+### Applications that cause FancyZones snapping to crash apps:
+
+ - [active-win](https://github.com/sindresorhus/active-win), [#12341](https://github.com/microsoft/PowerToys/issues/12341)
 
 ### Applications that need FancyZones to run elevated:
 Since at present FancyZones runs in the same process of PowerToys, these applications require PowerToys to run as administrator in order to be zonable:
