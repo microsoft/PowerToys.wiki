@@ -1,5 +1,11 @@
 Some applications may cause issues and sadly, at times, we can't work around it.
 
+## General
+
+### Applications that impact PowerToys on System Startup/Restart
+- TaskbarX, [#9959](https://github.com/microsoft/PowerToys/issues/9959): Causes PowerToys not to work until manually closed and restarted. Also causes sys-tray icon to not appear.
+
+
 ## FancyZones
 
 ### Applications that cannot be zoned exactly
