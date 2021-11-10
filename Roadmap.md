@@ -8,51 +8,31 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 ## Backlog priority list (in order)
 
-### Road to stabilization
+### Current planned large work.
 
 | status | Title | GitHub # | 
 |---|---|---|
-| Investigating | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
-| Spec'ing | Upgrade prompt with what is new | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) |
-| In-progress | Video conference mute utility | [#6246 for remaining work / stability](https://github.com/microsoft/PowerToys/issues/6246) |
-| In-progress | Stability for all existing PT | [Watson](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AWatson) |
-| In-progress | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
-| In-progress | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
-| Complete  | Fix Image Resizer grid in settings when resizing. Stuff can be hidden | [#2813](https://github.com/microsoft/PowerToys/issues/2813) | 
-| Complete  | FZ Editor get hotkey layout swap | [#1411](https://github.com/microsoft/PowerToys/issues/1411) |
-| Complete | Initial Onboarding / OOBE | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-758278155) |
-| Complete | PT Run Plugin management screen (enable / disable, additional options) | [#5273](https://github.com/microsoft/PowerToys/issues/5273) |
-| Complete | Keystroke elevation issue (PT Run, Shortcut guide, Color Picker) | [#6060](https://github.com/microsoft/PowerToys/issues/6060) |
-| Complete | Localization pipeline | [#199](https://github.com/microsoft/PowerToys/issues/199) |
-| Complete | FZ Default layout to 3 zone priority grid so it is on by default | [#4292](https://github.com/microsoft/PowerToys/issues/4292) |
-| Complete | FZ Editor get multi-mon support | [#1032](https://github.com/microsoft/PowerToys/issues/6435) |
+| Blocked | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490)<br/>[dependent on #6715](https://github.com/microsoft/PowerToys/issues/6715) |
+| Investigating  | Settings to WinUI3. (including KBM) | [#6715](https://github.com/microsoft/PowerToys/issues/6715) |
+| Planned | Upgrade prompt with what is new | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) || In-progress | Simplifying / Reducing UAC for installer | [#10126](https://github.com/microsoft/PowerToys/issues/10126)
+| In-progress | Presentation mode - Highlight mouse when clicked | [#13808](https://github.com/microsoft/PowerToys/issues/13808) |
+| In-progress | Always on top | [#13](https://github.com/microsoft/PowerToys/issues/13) |
+| Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
+| Evergreen | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
+| Complete | Mac Style "Find cursor" ease of access (shake to find) | [#131](https://github.com/microsoft/PowerToys/issues/131) |
 
-### Best effort for Road to stabilization
+### Backlog
 
-These items are dependencies we may not be able to control.
-
-| status | Title | GitHub # | 
-|---|---|---|
-| Not started | Shortcut Guide v2 | [#890](https://github.com/microsoft/PowerToys/issues/890) |
-| Not started | Settings to WinUI3. (including KBM) | [#6715](https://github.com/microsoft/PowerToys/issues/6715) |
-
-### Post-stabilization
-
-1. Migrate UX's to standardize on WinUI 3 [#891](https://github.com/microsoft/PowerToys/issues/891)
+1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
+1. Migrate UX's to standardize on WinUI 3 - [#891](https://github.com/microsoft/PowerToys/issues/891)
 1. GIF / Video Screen Record - [#143](https://github.com/microsoft/PowerToys/issues/143)
-   1. On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
-   1. highlight mouse when clicked - no issue
-1. Always on top - [#13](https://github.com/microsoft/PowerToys/issues/13)
-1. Map to custom keys / diacritic character, not just keycode - [#6976](https://github.com/microsoft/PowerToys/issues/6976)
+1. Presentation mode - On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
+1. KBM Map to custom keys / diacritic character, not just keycode - [#6976](https://github.com/microsoft/PowerToys/issues/6976)
 1. Adjust how fonts Render - [#6918](https://github.com/microsoft/PowerToys/issues/6918)
 1. Quick Terminate App - [#322](https://github.com/microsoft/PowerToys/issues/322)
-1. Virtual Desktop++ [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3A%22Product-Virtual+Desktop%22)
-1. FancyZone editor v2 [#1032](https://github.com/microsoft/PowerToys/issues/1032)
-1. Mac Style "Find cursor" ease of access (shake to find) - [#131](https://github.com/microsoft/PowerToys/issues/131)
 1. Paste as plain text - [#1684](https://github.com/microsoft/PowerToys/issues/1684)
 1. Screen measuring tool - [#863](https://github.com/microsoft/PowerToys/issues/863)
 1. Who has my file in use - [#114](https://github.com/microsoft/PowerToys/issues/114)
-1. Support x86 processor - [#602](https://github.com/microsoft/PowerToys/issues/602)
 1. Improved Systray flyout/context menu - [#6751](https://github.com/microsoft/PowerToys/issues/6751)
 1. Auto-Update feature disabling for enterprise environment - [#2701](https://github.com/microsoft/PowerToys/issues/2701)
 1. Add in Monaco based preview pane to boost dev language support - [#1527](https://github.com/microsoft/PowerToys/issues/1527)
