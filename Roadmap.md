@@ -6,9 +6,7 @@ With us sharing the roadmap, we hope to give transparency on what we are going t
 
 We'll also start shifting into a 'preview' and 'stable' mode for our utilities which then will make sure stability is an evergreen item.
 
-## Backlog priority list (in order)
-
-### Current planned large work.
+## Current planned large work items
 
 | status | Title | GitHub # | 
 |---|---|---|
