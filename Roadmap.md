@@ -12,7 +12,8 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 |---|---|---|
 | Blocked | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490)<br/>[dependent on #6715](https://github.com/microsoft/PowerToys/issues/6715) |
 | Investigating  | Settings to WinUI3. (including KBM) | [#6715](https://github.com/microsoft/PowerToys/issues/6715) |
-| Planned | Upgrade prompt with what is new | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) || In-progress | Simplifying / Reducing UAC for installer | [#10126](https://github.com/microsoft/PowerToys/issues/10126)
+| Planned | Upgrade prompt with what is new | [#1285](https://github.com/microsoft/PowerToys/issues/1285#issuecomment-679268558) |
+| In-progress | Simplifying / Reducing UAC for installer | [#10126](https://github.com/microsoft/PowerToys/issues/10126)
 | In-progress | Presentation mode - Highlight mouse when clicked | [#13808](https://github.com/microsoft/PowerToys/issues/13808) |
 | In-progress | Always on top | [#13](https://github.com/microsoft/PowerToys/issues/13) |
 | Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
