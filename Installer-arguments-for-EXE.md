@@ -1,3 +1,10 @@
+<!-- 
+# This file has been moved
+
+[Installer args](https://docs.microsoft.com/windows/powertoys/install#Installer-arguments)
+
+
+-->
 Our EXE installer has a list of arguments you can chain on to accomplish different tasks such as a silent install.
 
 | Flag  | Description |
