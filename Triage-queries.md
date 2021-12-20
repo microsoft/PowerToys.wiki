@@ -11,7 +11,7 @@
 ## Localization issues
 
 - [Loc issues that need followup](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Loc-Sent+To+Team%22+-label%3AResolution-Fix-Committed+label%3AArea-Localization+label%3AIssue-Translation)
-   - [File bug against loc team [msft only]](https://ceapex.visualstudio.com/CEINTL/_workitems/create/Feedback?templateId=2e71a1f9-1165-4f4d-8243-cd28668f2f86&ownerId=c2e38d3d-0e9e-429f-955d-6e39fc6f0457)
+   - [File bug against loc team [msft only]](https://microsoft.visualstudio.com/OS/_workitems/create/Bug?templateId=81a51e79-5c6b-47e9-a746-a8c66787dbc0&ownerId=748c9c8f-0194-45d2-8ade-96d910f77819)
 
 ## Watson queries [msft only]
 
