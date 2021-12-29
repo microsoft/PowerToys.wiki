@@ -1,5 +1,6 @@
 ## Shipped utilities 
 
+- [Awake](https://aka.ms/PowerToysOverview_Awake)
 - [Color Picker](https://aka.ms/PowerToysOverview_ColorPicker)
 - [FancyZones](https://aka.ms/PowerToysOverview_FancyZones)
 - [File Explorer Add-ons](https://aka.ms/PowerToysOverview_FileExplorerAddOns)
