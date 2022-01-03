@@ -5,6 +5,7 @@
 [<img align="left" src="https://aka.ms/powerToysAwakeImageSmall" />](https://aka.ms/PowerToysOverview_Awake) [PowerToys Awake](https://aka.ms/PowerToysOverview_Awake) is a utility tool for Windows designed to keep a computer awake without having to manage its [power & sleep settings](https://support.microsoft.com/windows/how-to-adjust-power-and-sleep-settings-26f623b5-4fcc-4194-863d-b824e5ea7679). This behavior can be helpful when running time-consuming tasks, ensuring that the computer does not go to sleep or turn off its screens.
 <br/>
 <br/>
+<br/>
 
 ### Color Picker
 
