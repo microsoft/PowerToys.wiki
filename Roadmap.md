@@ -11,7 +11,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | status | Title | GitHub # | 
 |---|---|---|
 | Blocked | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490)<br/>[dependent on #6715](https://github.com/microsoft/PowerToys/issues/6715)<br/>[dependent on #8557](https://github.com/microsoft/PowerToys/issues/8557)<br/>[dependent on #12285](https://github.com/microsoft/PowerToys/issues/12285) |
-| Blocked| Settings to WinUI3. (including KBM) | [#6715](https://github.com/microsoft/PowerToys/issues/6715) - Settings needs elevation in WinUI 3.1 |
+| Blocked| Settings to WinUI3. (including KBM) | [#6715](https://github.com/microsoft/PowerToys/issues/6715)<br/>Settings needs elevation in WinUI 3.1 |
 | Planned | Upgrade prompt with what is new (Scoobe) | [#14536](https://github.com/microsoft/PowerToys/issues/14536) |
 | In-progress| Remove all .NET Fx dependencies | [#8557](https://github.com/microsoft/PowerToys/issues/8557) |
 | In-progress| Update to .NET 6 (Requires Pipeline shift for installer) | [#12285](https://github.com/microsoft/PowerToys/issues/12285) |
