@@ -11,15 +11,15 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | status | Title | GitHub # | 
 |---|---|---|
 | Blocked | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490)<br/>[dependent on #6715](https://github.com/microsoft/PowerToys/issues/6715)<br/>[dependent on #8557](https://github.com/microsoft/PowerToys/issues/8557)<br/>[dependent on #12285](https://github.com/microsoft/PowerToys/issues/12285) |
-| Investigating  | Settings to WinUI3. (including KBM) | [#6715](https://github.com/microsoft/PowerToys/issues/6715) |
+| Blocked| Settings to WinUI3. (including KBM) | [#6715](https://github.com/microsoft/PowerToys/issues/6715) - Settings needs elevation in WinUI 3.1 |
 | Planned | Upgrade prompt with what is new (Scoobe) | [#14536](https://github.com/microsoft/PowerToys/issues/14536) |
-| Planned | Remove all .NET Fx dependencies | [#8557](https://github.com/microsoft/PowerToys/issues/8557) |
-| Planned | Update to .NET 6 (Requires Pipeline shift for installer) | [#12285](https://github.com/microsoft/PowerToys/issues/12285) |
+| In-progress| Remove all .NET Fx dependencies | [#8557](https://github.com/microsoft/PowerToys/issues/8557) |
+| In-progress| Update to .NET 6 (Requires Pipeline shift for installer) | [#12285](https://github.com/microsoft/PowerToys/issues/12285) |
 | In-progress | Simplifying / Reducing UAC for installer | [#10126](https://github.com/microsoft/PowerToys/issues/10126)
-| In-progress | Presentation mode - Highlight mouse when clicked | [#13808](https://github.com/microsoft/PowerToys/issues/13808) |
-| In-progress | Always on top | [#13](https://github.com/microsoft/PowerToys/issues/13) |
 | Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | Evergreen | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
+| Complete | Presentation mode - Highlight mouse when clicked | [#13808](https://github.com/microsoft/PowerToys/issues/13808) |
+| Complete | Always on top | [#13](https://github.com/microsoft/PowerToys/issues/13) |
 | Complete | Mac Style "Find cursor" ease of access (shake to find) | [#131](https://github.com/microsoft/PowerToys/issues/131) |
 
 ### Backlog
