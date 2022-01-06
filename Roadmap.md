@@ -16,6 +16,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | In-progress| Remove all .NET Fx dependencies | [#8557](https://github.com/microsoft/PowerToys/issues/8557) |
 | In-progress| Update to .NET 6 (Requires Pipeline shift for installer) | [#12285](https://github.com/microsoft/PowerToys/issues/12285) |
 | In-progress | Simplifying / Reducing UAC for installer | [#10126](https://github.com/microsoft/PowerToys/issues/10126)
+| In-progress | Add in Monaco based preview pane to boost dev language support | [#1527](https://github.com/microsoft/PowerToys/issues/1527) |
 | Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | Evergreen | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
 | Complete | Presentation mode - Highlight mouse when clicked | [#13808](https://github.com/microsoft/PowerToys/issues/13808) |
@@ -36,4 +37,3 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. Who has my file in use - [#114](https://github.com/microsoft/PowerToys/issues/114)
 1. Improved Systray flyout/context menu - [#6751](https://github.com/microsoft/PowerToys/issues/6751)
 1. Auto-Update feature disabling for enterprise environment - [#2701](https://github.com/microsoft/PowerToys/issues/2701)
-1. Add in Monaco based preview pane to boost dev language support - [#1527](https://github.com/microsoft/PowerToys/issues/1527)
