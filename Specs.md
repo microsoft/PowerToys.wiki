@@ -2,12 +2,12 @@
 
 # Specs for possible PowerToys
 
-- [Preview Pane powered by Monaco](./Preview-pane---Adding-previews-with-monaco)
 - [Terminate](./Terminate-Spec)
 - [Video GIF Capture](./Video-GIF-Capture)
 
 ## Shipped specs
 
+- [Preview Pane powered by Monaco](./Preview-pane---Adding-previews-with-monaco)
 - [PowerToys Run plugin settings](./PowerToys-Run-Plugin-spec)
 - [PowerToys OOBE Dialog](./OOBE-Dialog)
 - [PowerRename](./PowerRename)
