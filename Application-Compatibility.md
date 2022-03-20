@@ -26,6 +26,7 @@ That happens when the snapped application is not DPI aware.
 | iLO Remote Console | [#8067 ](https://github.com/microsoft/PowerToys/issues/8067) | A comment in the issue has [possible workaround](https://github.com/microsoft/PowerToys/issues/8067#issuecomment-728150030) |
 | LDPlayer | [#8082](https://github.com/microsoft/PowerToys/issues/8082) | Use secondary mouse button to activate zones instead of `Shift` |
 | [Parsec](https://parsec.app/) | [#9138](https://github.com/microsoft/PowerToys/issues/9138) | None |
+| Mir4 App | [#16864](https://github.com/microsoft/PowerToys/issues/16864) | None |
 | Origin game launcher | [#1466](https://github.com/microsoft/PowerToys/issues/1466#issuecomment-605591336) | None |
 | RemoteApp | [#441](https://github.com/microsoft/PowerToys/issues/441) | None, the app steals all the keyboard/mouse events |
 | Runelite | [commnet in #1466](https://github.com/microsoft/PowerToys/issues/1466#issuecomment-635951523) | Partial workaround: Disable its 'custom chrome window' in the runelite settings |
