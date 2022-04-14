@@ -15,3 +15,7 @@
 - [Keyboard Manager](./Keyboard-Manager)
 - [PowerToys Run (aka Launcher)](./Launcher)
 - [What's new / SCOOBE](./PowerToys-SCOOBE-Dialog)
+
+## Template
+
+- [Template](https://github.com/microsoft/PowerToys/wiki/Spec-Template)
