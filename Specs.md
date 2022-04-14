@@ -14,3 +14,4 @@
 - [FancyZones Deep Dive](./Fancy-Zones-deep-dive)
 - [Keyboard Manager](./Keyboard-Manager)
 - [PowerToys Run (aka Launcher)](./Launcher)
+- [What's new / SCOOBE](./PowerToys-SCOOBE-Dialog)
