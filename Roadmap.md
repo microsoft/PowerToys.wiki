@@ -11,7 +11,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | status | Title | GitHub # | 
 |---|---|---|
 | In-progress | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
-| Paused | Simplifying / Reducing UAC for installer | [#10126](https://github.com/microsoft/PowerToys/issues/10126) <br/>Work has been done to drastically improve this | 
+| Planned| Simplifying / Reducing UAC for installer | [#15516](https://github.com/microsoft/PowerToys/issues/15516)<br/>[#15517](https://github.com/microsoft/PowerToys/issues/15517)<br/>Work has been done to drastically improve this but two more items needed | 
 | Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | Evergreen | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
 | Complete | Remove all .NET Fx dependencies | [#8557](https://github.com/microsoft/PowerToys/issues/8557) |
