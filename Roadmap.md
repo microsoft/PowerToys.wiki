@@ -36,4 +36,5 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. Screen measuring tool - [#863](https://github.com/microsoft/PowerToys/issues/863)
 1. Who has my file in use - [#114](https://github.com/microsoft/PowerToys/issues/114)
 1. Improved Systray flyout/context menu - [#6751](https://github.com/microsoft/PowerToys/issues/6751)
+1. Customize context menu [#33](https://github.com/microsoft/PowerToys/issues/33)
 1. Auto-Update feature disabling for enterprise environment - [#2701](https://github.com/microsoft/PowerToys/issues/2701)
