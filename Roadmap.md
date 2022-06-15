@@ -10,10 +10,11 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 | status | Title | GitHub # | 
 |---|---|---|
-| In-progress | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
 | Planned | Simplifying / Reducing UAC for installer | [#15516](https://github.com/microsoft/PowerToys/issues/15516)<br/>[#15517](https://github.com/microsoft/PowerToys/issues/15517)<br/>Work has been done to drastically improve this but two more items needed | 
+| In-progress | Screen measuring tool | [#863](https://github.com/microsoft/PowerToys/issues/863) |
 | Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | Evergreen | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
+| Complete | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
 | Complete | Remove all .NET Fx dependencies | [#8557](https://github.com/microsoft/PowerToys/issues/8557) |
 | Complete | Update to .NET 6 (Requires Pipeline shift for installer) | [#12285](https://github.com/microsoft/PowerToys/issues/12285) |
 | Complete | Add in Monaco based preview pane to boost dev language support | [#1527](https://github.com/microsoft/PowerToys/issues/1527) |
@@ -33,7 +34,6 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 1. Adjust how fonts Render - [#6918](https://github.com/microsoft/PowerToys/issues/6918)
 1. Quick Terminate App - [#322](https://github.com/microsoft/PowerToys/issues/322)
 1. Paste as plain text - [#1684](https://github.com/microsoft/PowerToys/issues/1684)
-1. Screen measuring tool - [#863](https://github.com/microsoft/PowerToys/issues/863)
 1. Who has my file in use - [#114](https://github.com/microsoft/PowerToys/issues/114)
 1. Improved Systray flyout/context menu - [#6751](https://github.com/microsoft/PowerToys/issues/6751)
 1. Customize context menu [#33](https://github.com/microsoft/PowerToys/issues/33)
