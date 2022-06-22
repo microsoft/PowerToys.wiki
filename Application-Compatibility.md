@@ -5,6 +5,17 @@ Some applications may cause issues and sadly, at times, we can't work around it.
 ### Applications that impact PowerToys on System Startup/Restart
 - TaskbarX, [#9959](https://github.com/microsoft/PowerToys/issues/9959): Causes PowerToys not to work until manually closed and restarted. Also causes sys-tray icon to not appear.
 
+## AlwaysOnTop
+
+### Applications compatibility
+
+The topmost window should be placed above all non-topmost windows and should stay above them, even when the window is deactivated. However AlwaysOnTop can't guarantee that the window will be above other topmost windows. 
+
+| Application | Issue # | Why / Possible Workaround |
+| --- | --- | --- |
+| Citrix | [#15680](https://github.com/microsoft/PowerToys/issues/15680) | Topmost |
+| RDP | [#16631](https://github.com/microsoft/PowerToys/issues/16631) | Topmost |
+| VMWare | [#18834](https://github.com/microsoft/PowerToys/issues/18834) | Topmost |
 
 ## FancyZones
 
