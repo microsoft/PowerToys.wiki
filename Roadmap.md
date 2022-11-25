@@ -11,7 +11,6 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | status | Title | GitHub # | 
 |---|---|---|
 | Planned | Simplifying / Reducing UAC for installer | [#15516](https://github.com/microsoft/PowerToys/issues/15516)<br/>[#15517](https://github.com/microsoft/PowerToys/issues/15517)<br/>Work has been done to drastically improve this but two more items needed | 
-| In-progress | Screen measuring tool | [#863](https://github.com/microsoft/PowerToys/issues/863) |
 | Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | Evergreen | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
 | Complete | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
@@ -23,18 +22,19 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | Complete | Presentation mode - Highlight mouse when clicked | [#13808](https://github.com/microsoft/PowerToys/issues/13808) |
 | Complete | Always on top | [#13](https://github.com/microsoft/PowerToys/issues/13) |
 | Complete | Mac Style "Find cursor" ease of access (shake to find) | [#131](https://github.com/microsoft/PowerToys/issues/131) |
+| Complete  | Who has my file in use | [#114](https://github.com/microsoft/PowerToys/issues/114) |
+| Complete  | Screen measuring tool | [#863](https://github.com/microsoft/PowerToys/issues/863) |
 
 ### Backlog
 
 1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
 1. Migrate UX's to standardize on WinUI 3 - [#891](https://github.com/microsoft/PowerToys/issues/891)
-1. GIF / Video Screen Record - [#143](https://github.com/microsoft/PowerToys/issues/143)
 1. Presentation mode - On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
 1. KBM Map to custom keys / diacritic character, not just keycode - [#6976](https://github.com/microsoft/PowerToys/issues/6976)
-1. Adjust how fonts Render - [#6918](https://github.com/microsoft/PowerToys/issues/6918)
 1. Quick Terminate App - [#322](https://github.com/microsoft/PowerToys/issues/322)
-1. Paste as plain text - [#1684](https://github.com/microsoft/PowerToys/issues/1684)
-1. Who has my file in use - [#114](https://github.com/microsoft/PowerToys/issues/114)
+1. Adjust how fonts Render - [#6918](https://github.com/microsoft/PowerToys/issues/6918)
 1. Improved Systray flyout/context menu - [#6751](https://github.com/microsoft/PowerToys/issues/6751)
+1. GIF / Video Screen Record - [#143](https://github.com/microsoft/PowerToys/issues/143)
+1. Paste as plain text - [#1684](https://github.com/microsoft/PowerToys/issues/1684)
 1. Customize context menu [#33](https://github.com/microsoft/PowerToys/issues/33)
 1. Auto-Update feature disabling for enterprise environment - [#2701](https://github.com/microsoft/PowerToys/issues/2701)
