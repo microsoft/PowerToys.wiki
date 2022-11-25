@@ -13,7 +13,7 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | Planned | Simplifying / Reducing UAC for installer | [#15516](https://github.com/microsoft/PowerToys/issues/15516)<br/>[#15517](https://github.com/microsoft/PowerToys/issues/15517)<br/>Work has been done to drastically improve this but two more items needed | 
 | Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | Evergreen | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
-| Complete | Support ARM processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
+| Complete | Support ARM64 processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
 | Complete | Remove all .NET Fx dependencies | [#8557](https://github.com/microsoft/PowerToys/issues/8557) |
 | Complete | Update to .NET 6 (Requires Pipeline shift for installer) | [#12285](https://github.com/microsoft/PowerToys/issues/12285) |
 | Complete | Add in Monaco based preview pane to boost dev language support | [#1527](https://github.com/microsoft/PowerToys/issues/1527) |
