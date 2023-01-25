@@ -8,11 +8,32 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 ## Current planned large work items
 
-| status | Title | GitHub # | 
+| Status | Title | GitHub # | 
 |---|---|---|
-| Planned | Simplifying / Reducing UAC for installer | [#15516](https://github.com/microsoft/PowerToys/issues/15516)<br/>[#15517](https://github.com/microsoft/PowerToys/issues/15517)<br/>Work has been done to drastically improve this but two more items needed | 
+| Active | Simplifying / Reducing UAC for installer | [#15516](https://github.com/microsoft/PowerToys/issues/15516)<br/>[#15517](https://github.com/microsoft/PowerToys/issues/15517)<br/>Work has been done to drastically improve this but two more items needed | 
+| Active | Improved SysTray flyout/context menu | [#6751](https://github.com/microsoft/PowerToys/issues/6751) |
+| Active | Paste as plain text | [#1684](https://github.com/microsoft/PowerToys/issues/1684) |
+| Active | PowerToys Peek | [#80](https://github.com/microsoft/PowerToys/issues/80) |
 | Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | Evergreen | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
+
+### Backlog
+
+1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
+1. Migrate UX's to standardize on WinUI 3 - [#891](https://github.com/microsoft/PowerToys/issues/891)
+1. Presentation mode - On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
+1. KBM Map to custom keys / diacritic character, not just keycode - [#6976](https://github.com/microsoft/PowerToys/issues/6976)
+1. Quick Terminate App - [#322](https://github.com/microsoft/PowerToys/issues/322)
+1. Adjust how fonts Render - [#6918](https://github.com/microsoft/PowerToys/issues/6918)
+1. Customize context menu [#33](https://github.com/microsoft/PowerToys/issues/33)
+1. Auto-Update feature disabling for enterprise environment - [#2701](https://github.com/microsoft/PowerToys/issues/2701)
+
+
+### Completed
+
+| Status | Title | GitHub # | 
+|---|---|---|
+| Completed | GIF / Video Screen Record | [#143](https://github.com/microsoft/PowerToys/issues/143) |
 | Complete | Support ARM64 processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
 | Complete | Remove all .NET Fx dependencies | [#8557](https://github.com/microsoft/PowerToys/issues/8557) |
 | Complete | Update to .NET 6 (Requires Pipeline shift for installer) | [#12285](https://github.com/microsoft/PowerToys/issues/12285) |
@@ -24,17 +45,3 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 | Complete | Mac Style "Find cursor" ease of access (shake to find) | [#131](https://github.com/microsoft/PowerToys/issues/131) |
 | Complete  | Who has my file in use | [#114](https://github.com/microsoft/PowerToys/issues/114) |
 | Complete  | Screen measuring tool | [#863](https://github.com/microsoft/PowerToys/issues/863) |
-
-### Backlog
-
-1. Shortcut Guide v2 - [#890](https://github.com/microsoft/PowerToys/issues/890)
-1. Migrate UX's to standardize on WinUI 3 - [#891](https://github.com/microsoft/PowerToys/issues/891)
-1. Presentation mode - On-screen overlay of commands / shortcuts - [#981](https://github.com/microsoft/PowerToys/issues/981)
-1. KBM Map to custom keys / diacritic character, not just keycode - [#6976](https://github.com/microsoft/PowerToys/issues/6976)
-1. Quick Terminate App - [#322](https://github.com/microsoft/PowerToys/issues/322)
-1. Adjust how fonts Render - [#6918](https://github.com/microsoft/PowerToys/issues/6918)
-1. Improved Systray flyout/context menu - [#6751](https://github.com/microsoft/PowerToys/issues/6751)
-1. GIF / Video Screen Record - [#143](https://github.com/microsoft/PowerToys/issues/143)
-1. Paste as plain text - [#1684](https://github.com/microsoft/PowerToys/issues/1684)
-1. Customize context menu [#33](https://github.com/microsoft/PowerToys/issues/33)
-1. Auto-Update feature disabling for enterprise environment - [#2701](https://github.com/microsoft/PowerToys/issues/2701)
