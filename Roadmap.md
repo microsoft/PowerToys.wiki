@@ -12,7 +12,6 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 |---|---|---|
 | Active | Simplifying / Reducing UAC for installer | [#15516](https://github.com/microsoft/PowerToys/issues/15516)<br/>[#15517](https://github.com/microsoft/PowerToys/issues/15517)<br/>Work has been done to drastically improve this but two more items needed | 
 | Active | Improved SysTray flyout/context menu | [#6751](https://github.com/microsoft/PowerToys/issues/6751) |
-| Active | Paste as plain text | [#1684](https://github.com/microsoft/PowerToys/issues/1684) |
 | Active | PowerToys Peek | [#80](https://github.com/microsoft/PowerToys/issues/80) |
 | Evergreen | Stability for all existing bugs | [Bugs](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+milestone%3A%222020+Stability+Release%22) |
 | Evergreen | Accessibility work for all PT | [Multiple issues](https://github.com/microsoft/PowerToys/issues?q=is%3Aopen+is%3Aissue+label%3AArea-Accessibility) |
@@ -33,7 +32,8 @@ We'll also start shifting into a 'preview' and 'stable' mode for our utilities w
 
 | Status | Title | GitHub # | 
 |---|---|---|
-| Completed | GIF / Video Screen Record | [#143](https://github.com/microsoft/PowerToys/issues/143) |
+| Complete | Paste as plain text | [#1684](https://github.com/microsoft/PowerToys/issues/1684) |
+| Complete | GIF / Video Screen Record | [#143](https://github.com/microsoft/PowerToys/issues/143) |
 | Complete | Support ARM64 processor support | [#490](https://github.com/microsoft/PowerToys/issues/490) |
 | Complete | Remove all .NET Fx dependencies | [#8557](https://github.com/microsoft/PowerToys/issues/8557) |
 | Complete | Update to .NET 6 (Requires Pipeline shift for installer) | [#12285](https://github.com/microsoft/PowerToys/issues/12285) |
