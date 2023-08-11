@@ -17,20 +17,13 @@
 
 ### Catch all
 
-- [Catch all](https://watsonportal.microsoft.com/CabSearch?=&DateTimeFormat=UTC&MaxRows=1000&AppScope_AppVersion=0.25.0.0&Process=*power*)
+- [Catch all](https://watsonportal.microsoft.com/CabSearch?=&DateTimeFormat=UTC&MaxRows=1000&AppScope_AppVersion=0.72.0.0&Process=*powertoys*)
 
 ### EXE name
 
-- [EXE installer](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppName=PowerToysSetup-0.25.0-x64.exe)
-- [Action Runner](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=action_runner.exe)
-- [Main exe](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=PowerToys.exe)
-- [Old Settings](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=PowerToysSettings.exe)
-- [New Settings](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=Microsoft.PowerToys.Settings.UI.Runner.exe)
-- [Fancy Zone Editor](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=FancyZonesEditor.exe)
-- [Color Picker](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=ColorPicker.exe)
-- [Image Resizer](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=ImageResizer.exe)
-- [PowerRename](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=PowerRenameUWPUI.exe)
-- [PT Run](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.25.0.0&AppScope_AppName=powerlauncher.exe)
+- [EXE installer](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppName=PowerToysSetup-0.72.0-x64.exe)
+- [Main exe](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.72.0&AppScope_AppName=PowerToys.exe)
+- [PT Run / example](https://watsonportal.microsoft.com/Application?DateRange=Last%2014%20Days&MaxRows=100&AppScope_AppVersion=0.72.0&AppScope_AppName=PowerToys.PowerLauncher.exe)
 
 ### DLL based
 
