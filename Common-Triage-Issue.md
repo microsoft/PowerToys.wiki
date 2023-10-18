@@ -118,18 +118,18 @@
 ## Powertoys Run:
 | Issue | Description | Status |
 |---|---|---|
-| [#1605](https://github.com/microsoft/PowerToys/issues/1605) | Option to Run as different user | Proposed |
-| [#1912](https://github.com/microsoft/PowerToys/issues/1912) | List browser tabs for running processes | Proposed |
-| [#2408](https://github.com/microsoft/PowerToys/issues/2408) | Ability to execute system/OS commands like shutdown | Proposed |
-| [#2451](https://github.com/microsoft/PowerToys/issues/2451) | Implement exact phrase | Proposed |
-| [#3082](https://github.com/microsoft/PowerToys/issues/3082) | Search programs based on context | Proposed |
+| [#1605](https://github.com/microsoft/PowerToys/issues/1605) | Option to Run as different user | Implemented |
+| [#1912](https://github.com/microsoft/PowerToys/issues/1912) | List browser tabs for running processes | 3rd party plugin |
+| [#2408](https://github.com/microsoft/PowerToys/issues/2408) | Ability to execute system/OS commands like shutdown | Implemented |
+| [#2451](https://github.com/microsoft/PowerToys/issues/2451) | Implement exact phrase | Implemented |
+| [#3082](https://github.com/microsoft/PowerToys/issues/3082) | Search programs based on context | Implemented |
 | [#3046](https://github.com/microsoft/PowerToys/issues/3046) | Close windows through WindowWalker | Won't Fix |
-| [#3229](https://github.com/microsoft/PowerToys/issues/3229) | Power Toys Run should remember frequently used apps | Proposed |
+| [#3229](https://github.com/microsoft/PowerToys/issues/3229) | Power Toys Run should remember frequently used apps | Implemented |
 | [#3233](https://github.com/microsoft/PowerToys/issues/3233) | Add settings to only enable currently running apps | Proposed |
 | [#3311](https://github.com/microsoft/PowerToys/issues/3311) | Add ability to include/exclude certain drives/folders from PowerToys Run | Proposed |
 | [#3309](https://github.com/microsoft/PowerToys/issues/3309) | Add dictionary | Proposed |
-| [#3245](https://github.com/microsoft/PowerToys/issues/3245) | Be able to launch a web search | Proposed |
-| [#3347](https://github.com/microsoft/PowerToys/issues/3347) | Have special characters to filter/change PowerToys Run behavior | Proposed |
+| [#3245](https://github.com/microsoft/PowerToys/issues/3245) | Be able to launch a web search | Implemented |
+| [#3347](https://github.com/microsoft/PowerToys/issues/3347) | Have special characters to filter/change PowerToys Run behavior | Implemented |
 | [#3311](https://github.com/microsoft/PowerToys/issues/3311) | Add ability to include/exclude certain drives/folders from PowerToys Run | Proposed |
 | [#3357](https://github.com/microsoft/PowerToys/issues/3357) | Rethink integration of window walker into launcher | Proposed |
 | [#3386](https://github.com/microsoft/PowerToys/issues/3386) | Add control panel applets to Powertoys run | Implemented |
@@ -140,9 +140,9 @@
 | [#4599](https://github.com/microsoft/PowerToys/issues/4599) | Add support for time/time zone conversions | Proposed |
 | [#4544](https://github.com/microsoft/PowerToys/issues/4544) | Allow for indexing of network drives | Proposed |
 | [#4931](https://github.com/microsoft/PowerToys/issues/4931) | Support audio input | Proposed |
-| [#4950](https://github.com/microsoft/PowerToys/issues/4950) | Support for Run commands | Proposed |
+| [#4950](https://github.com/microsoft/PowerToys/issues/4950) | Support for Run commands | Implemented |
 | [#5104](https://github.com/microsoft/PowerToys/issues/5104) | Exclude unwanted file extensions | Proposed |
-| [#5273](https://github.com/microsoft/PowerToys/issues/5273) | Plugin management section (enable / disable, ...) | Proposed |
+| [#5273](https://github.com/microsoft/PowerToys/issues/5273) | Plugin management section (enable / disable, ...) | Implemented |
 | [#5531](https://github.com/microsoft/PowerToys/issues/5531) | Add possibility to filter running processes | Proposed |
 | [#5712](https://github.com/microsoft/PowerToys/issues/5712) | Search for folders only | Proposed |
 
