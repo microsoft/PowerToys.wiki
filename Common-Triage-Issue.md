@@ -1,7 +1,7 @@
 ## Keyboard Manager Issues:
 
 | Issue | Description | Status |
-|---|---|---|---|
+|---|---|---|
 | [#3326](https://github.com/microsoft/PowerToys/issues/3326) | Caps Lock as a modifier | Proposed |
 | [#1881](https://github.com/microsoft/PowerToys/issues/1881) | Swappable Profiles | Proposed |
 | [#4452](https://github.com/microsoft/PowerToys/issues/4452) | Exporting and loading Key remap file / presets | Proposed |
@@ -23,7 +23,7 @@
 
 ## Powertoys Run Issues:
 | Issue | Description | Status |
-|---|---|---|---|
+|---|---|---|
 | [#3347](https://github.com/microsoft/PowerToys/issues/3347) | Have special characters to filter/change PowerToys Run behavior | Proposed |
 | [#3357](https://github.com/microsoft/PowerToys/issues/3357) | Rethink integration of window walker into launcher | Proposed |
 | [#3540](https://github.com/microsoft/PowerToys/issues/3540) | Power Toys Run: option to change position of the search box | Proposed |
