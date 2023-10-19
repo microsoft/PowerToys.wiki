@@ -123,7 +123,7 @@
 | [#2408](https://github.com/microsoft/PowerToys/issues/2408) | Ability to execute system/OS commands like shutdown | ✅Implemented |
 | [#2451](https://github.com/microsoft/PowerToys/issues/2451) | Implement exact phrase | ✅Implemented |
 | [#3082](https://github.com/microsoft/PowerToys/issues/3082) | Search programs based on context | ✅Implemented |
-| [#3046](https://github.com/microsoft/PowerToys/issues/3046) | Close windows through WindowWalker | Won't Fix |
+| [#3046](https://github.com/microsoft/PowerToys/issues/3046) | Close windows through WindowWalker | ❌Won't Fix |
 | [#3229](https://github.com/microsoft/PowerToys/issues/3229) | Power Toys Run should remember frequently used apps | ✅Implemented |
 | [#3233](https://github.com/microsoft/PowerToys/issues/3233) | Add settings to only enable currently running apps | 🗒️Proposed |
 | [#3311](https://github.com/microsoft/PowerToys/issues/3311) | Add ability to include/exclude certain drives/folders from PowerToys Run | 🗒️Proposed |
