@@ -84,7 +84,7 @@
 | [#3364](https://github.com/microsoft/PowerToys/issues/3364) | Remap Key to Mouse Click | 🗒️Proposed |
 | [#3350](https://github.com/microsoft/PowerToys/issues/3350) | Launch apps with keyboard shortcuts | 🗒️Proposed |
 | [#3481](https://github.com/microsoft/PowerToys/issues/3481) | Allow users to have a shortcut not end with a modifier key | 🗒️Proposed |
-| [#3826](https://github.com/microsoft/PowerToys/issues/3826) | Support mapping to use certain symbols (Unicode)  | Proposed
+| [#3826](https://github.com/microsoft/PowerToys/issues/3826) | Support mapping to use certain symbols (Unicode)  | 🗒️Proposed
 | [#3936](https://github.com/microsoft/PowerToys/issues/3936) | Adding ability to input Triple modifier shortcuts | 🗒️Proposed |
 | [#4452](https://github.com/microsoft/PowerToys/issues/4452) | Exporting and loading Key remap file / presets | 🗒️Proposed |
 | [#4467](https://github.com/microsoft/PowerToys/issues/4467) | Keyboard Rebind to ASCII Characters (i.e. Alt + XYZ) | 🗒️Proposed |
@@ -119,7 +119,7 @@
 | Issue | Description | Status |
 |---|---|---|
 | [#1605](https://github.com/microsoft/PowerToys/issues/1605) | Option to Run as different user | ✅Implemented |
-| [#1912](https://github.com/microsoft/PowerToys/issues/1912) | List browser tabs for running processes | 3rd party plugin |
+| [#1912](https://github.com/microsoft/PowerToys/issues/1912) | List browser tabs for running processes | ☑3rd party plugin |
 | [#2408](https://github.com/microsoft/PowerToys/issues/2408) | Ability to execute system/OS commands like shutdown | ✅Implemented |
 | [#2451](https://github.com/microsoft/PowerToys/issues/2451) | Implement exact phrase | ✅Implemented |
 | [#3082](https://github.com/microsoft/PowerToys/issues/3082) | Search programs based on context | ✅Implemented |
