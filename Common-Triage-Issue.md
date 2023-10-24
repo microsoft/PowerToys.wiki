@@ -25,6 +25,7 @@
 | Windows Virtual Desktops | [#32](https://github.com/microsoft/PowerToys/issues/32) | Remember last virtual desktop | 🗒️Proposed |
 | Windows Virtual Desktops | [#3737](https://github.com/microsoft/PowerToys/issues/3737) | Taskbar widget to view currently selected virtual desktop | 🗒️Proposed |
 | Keyboard | [#981](https://github.com/microsoft/PowerToys/issues/981) | Show what keys are pressed | 🗒️Proposed |
+| System | [#119](https://github.com/microsoft/PowerToys/issues/119) | Power Plan Switching (automatic too) | 🗒️Proposed |
 
 
 
