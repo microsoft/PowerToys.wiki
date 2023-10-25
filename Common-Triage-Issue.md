@@ -88,6 +88,7 @@
 | [#3364](https://github.com/microsoft/PowerToys/issues/3364) | Remap Key to Mouse Click | 🗒️Proposed |
 | [#3350](https://github.com/microsoft/PowerToys/issues/3350) | Launch apps with keyboard shortcuts | 🗒️Proposed |
 | [#3481](https://github.com/microsoft/PowerToys/issues/3481) | Allow users to have a shortcut not end with a modifier key | 🗒️Proposed |
+| [#3619](https://github.com/microsoft/PowerToys/issues/3619) | Use Tab or Space as modifier key | 🗒️Proposed |
 | [#3826](https://github.com/microsoft/PowerToys/issues/3826) | Support mapping to use certain symbols (Unicode)  | 🗒️Proposed
 | [#3936](https://github.com/microsoft/PowerToys/issues/3936) | Adding ability to input Triple modifier shortcuts | 🗒️Proposed |
 | [#4452](https://github.com/microsoft/PowerToys/issues/4452) | Exporting and loading Key remap file / presets | 🗒️Proposed |
