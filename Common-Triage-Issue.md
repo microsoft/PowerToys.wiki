@@ -139,6 +139,7 @@
 | [#3357](https://github.com/microsoft/PowerToys/issues/3357) | Rethink integration of window walker into launcher | 🗒️Proposed |
 | [#3386](https://github.com/microsoft/PowerToys/issues/3386) | Add control panel applets to Powertoys run | ✅Implemented |
 | [#3540](https://github.com/microsoft/PowerToys/issues/3540) | Power Toys Run: option to change position of the search box | 🗒️Proposed |
+| [#3838](https://github.com/microsoft/PowerToys/issues/3838) | default hotkey conflicts with window menu hotkey | ❌Won't Fix |
 | [#3884](https://github.com/microsoft/PowerToys/issues/3884) | Explicitly start new program instance with modifier key | 🗒️Proposed |
 | [#4203](https://github.com/microsoft/PowerToys/issues/4203) | Allow using a single key as a trigger | 🗒️Proposed |
 | [#4285](https://github.com/microsoft/PowerToys/issues/4285) | Add keyboard shortcuts to execute search result | 🗒️Proposed |
