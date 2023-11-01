@@ -16,6 +16,7 @@
 | Files | [#23018](https://github.com/microsoft/PowerToys/issues/23018) | Image Compression | 🗒️Proposed |
 | Network | [#828](https://github.com/microsoft/PowerToys/issues/828) | Network speed is task bar | 🗒️Proposed |
 | Windows | [#269](https://github.com/microsoft/PowerToys/issues/269) | Alt+Drag or Windows+Drag to move windows | 🗒️Proposed |
+| Windows | [#278](https://github.com/microsoft/PowerToys/issues/278) | Keyboard shortcut for switching between windows of the same program | 🗒️Proposed |
 | Windows | [#1084](https://github.com/microsoft/PowerToys/issues/1084) | Make windows Acrylic / Transparent | 🗒️Proposed |
 | Windows | [#13035](https://github.com/microsoft/PowerToys/issues/13035) | Fade other windows | 🗒️Proposed |
 | Taskbar | [#264](https://github.com/microsoft/PowerToys/issues/264) | Grouping Taskbar Icons | 🗒️Proposed |
