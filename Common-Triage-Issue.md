@@ -109,7 +109,7 @@
 |---|---|---|
 | [#26143](https://github.com/microsoft/PowerToys/issues/26143) | Use just space | 🗒️Proposed |
 | [#26146](https://github.com/microsoft/PowerToys/issues/26146) | Preview within Zip | 🗒️Proposed |
-| [#26210](https://github.com/microsoft/PowerToys/issues/26210) | Preview Office Files | 🗒️Proposed |
+| [#26210](https://github.com/microsoft/PowerToys/issues/26210) | Preview Office Files | ✅Implemented |
 
 
 
