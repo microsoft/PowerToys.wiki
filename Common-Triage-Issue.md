@@ -73,6 +73,7 @@
 | [#4235](https://github.com/microsoft/PowerToys/issues/4235) | Add default launch zones per application | 🗒️Proposed |
 | [#2830](https://github.com/microsoft/PowerToys/issues/2830) | Custom Dragging Key, use ctrl, use right click | 🗒️Proposed |
 | [#18814](https://github.com/microsoft/PowerToys/issues/18814) | Move newly created windows to the last known zone issue/broken | 🗒️Proposed |
+| [#24995](https://github.com/microsoft/PowerToys/issues/24995) | Changing Custom Keyboard shortcuts for FancyZones | 🗒️Proposed |
 | [#25220](https://github.com/microsoft/PowerToys/issues/25220) | Not filling the zones | 🗒️Proposed |
 | [#25719](https://github.com/microsoft/PowerToys/issues/25719) | Show a thumbnail of the fancy zones during drag and drop | 🗒️Proposed |
 
