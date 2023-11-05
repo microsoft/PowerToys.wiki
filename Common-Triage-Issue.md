@@ -80,6 +80,7 @@
 ## Image Resizer:
 | Issue | Description | Status |
 |---|---|---|
+| [#1934](https://github.com/microsoft/PowerToys/issues/1934) | Better support for HEiC image formats | 🗒️Proposed |
 | [#26931](https://github.com/microsoft/PowerToys/issues/26931) | Simple crop to width/height option in image resizer | 🗒️Proposed |
 
 
