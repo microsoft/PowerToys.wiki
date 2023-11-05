@@ -167,6 +167,13 @@
 | [#15405](https://github.com/microsoft/PowerToys/issues/15405) | PowerToys Shortcuts in Shortcut Guide | 🗒️Proposed |
 
 
+
+## Text Extractor:
+
+| Issue | Description | Status |
+|---|---|---|
+| [#29643](https://github.com/microsoft/PowerToys/issues/29643) | Equation support / LATEX support | ❌Won't Fix |
+
 ## Quick Accent:
 
 | Issue | Description | Status |
