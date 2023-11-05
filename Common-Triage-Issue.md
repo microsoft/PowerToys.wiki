@@ -77,6 +77,10 @@
 | [#25220](https://github.com/microsoft/PowerToys/issues/25220) | Not filling the zones | 🗒️Proposed |
 | [#25719](https://github.com/microsoft/PowerToys/issues/25719) | Show a thumbnail of the fancy zones during drag and drop | 🗒️Proposed |
 
+## Image Resizer:
+| Issue | Description | Status |
+|---|---|---|
+| [#26931](https://github.com/microsoft/PowerToys/issues/26931) | Simple crop to width/height option in image resizer | 🗒️Proposed |
 
 
 ## Keyboard Manager:
