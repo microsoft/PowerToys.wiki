@@ -28,7 +28,7 @@
 | Keyboard | [#981](https://github.com/microsoft/PowerToys/issues/981) | Show what keys are pressed | 🗒️Proposed |
 | Keyboard | [#20445](https://github.com/microsoft/PowerToys/issues/20445) | Keyboard lock (Also in Keyboard Manager Section)) | 🗒️Proposed |
 | System | [#119](https://github.com/microsoft/PowerToys/issues/119) | Power Plan Switching (automatic too) | 🗒️Proposed |
-
+| File Explorer | [#33](https://github.com/microsoft/PowerToys/issues/33) | Manage right-click - Customize context menu | 🗒️Proposed |
 
 
 
