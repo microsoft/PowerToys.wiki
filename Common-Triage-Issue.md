@@ -173,7 +173,9 @@
 
 | Issue | Description | Status |
 |---|---|---|
+| [#28109](https://github.com/microsoft/PowerToys/issues/28109) | text extractor translate | 🗒️Proposed |
 | [#29643](https://github.com/microsoft/PowerToys/issues/29643) | Equation support / LATEX support | ❌Won't Fix |
+
 
 ## Quick Accent:
 
