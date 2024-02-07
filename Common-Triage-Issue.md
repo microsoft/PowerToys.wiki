@@ -32,8 +32,6 @@
 | File Explorer | [#33](https://github.com/microsoft/PowerToys/issues/33) | Manage right-click - Customize context menu | 🗒️Proposed |
 
 
-
-
 ## Always On Top:
 
 | Issue | Description | Status |
@@ -117,6 +115,7 @@
 | [#26143](https://github.com/microsoft/PowerToys/issues/26143) | Use just space | 🗒️Proposed |
 | [#26146](https://github.com/microsoft/PowerToys/issues/26146) | Preview within Zip | 🗒️Proposed |
 | [#26210](https://github.com/microsoft/PowerToys/issues/26210) | Preview Office Files | ✅Implemented |
+| [#26760](https://github.com/microsoft/PowerToys/issues/26760) | Open unknown files as Text | 🗒️Proposed |
 
 
 
@@ -167,7 +166,6 @@
 |---|---|---|
 | [#129](https://github.com/microsoft/PowerToys/issues/129) | Show All Application Shortcuts | 🗒️Proposed |
 | [#15405](https://github.com/microsoft/PowerToys/issues/15405) | PowerToys Shortcuts in Shortcut Guide | 🗒️Proposed |
-
 
 
 ## Text Extractor:
