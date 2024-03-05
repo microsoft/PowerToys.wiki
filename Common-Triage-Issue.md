@@ -26,11 +26,11 @@
 | Windows Virtual Desktops | [#32](https://github.com/microsoft/PowerToys/issues/32) | Remember last virtual desktop | 🗒️Proposed |
 | Windows Virtual Desktops | [#3737](https://github.com/microsoft/PowerToys/issues/3737) | Taskbar widget to view currently selected virtual desktop | 🗒️Proposed |
 | Keyboard | [#981](https://github.com/microsoft/PowerToys/issues/981) | Show what keys are pressed | 🗒️Proposed |
-| Keyboard | [#20445](https://github.com/microsoft/PowerToys/issues/20445) | Keyboard lock (Also in Keyboard Manager Section)) | 🗒️Proposed |
+| Keyboard | [#20445](https://github.com/microsoft/PowerToys/issues/20445) | Keyboard lock (Also in Keyboard Manager Section)) | ❌Won't Fix |
 | System | [#119](https://github.com/microsoft/PowerToys/issues/119) | Power Plan Switching (automatic too) | 🗒️Proposed |
 | System | [#1331](https://github.com/microsoft/PowerToys/issues/1331) | light/dark mode switch based key, on time or sunset/sunrise | 🗒️Proposed |
 | File Explorer | [#33](https://github.com/microsoft/PowerToys/issues/33) | Manage right-click - Customize context menu | 🗒️Proposed |
-
+| File Explorer | [#356](https://github.com/microsoft/PowerToys/issues/356) | Show folder size in explorer | 🗒️Proposed |
 
 ## Always On Top:
 
@@ -47,7 +47,6 @@
 |---|---|---|
 | [#11996](https://github.com/microsoft/PowerToys/issues/11996) | Icon tells the state | 🗒️Proposed |
 | [#27790](https://github.com/microsoft/PowerToys/issues/27790) | Working Hours only | 🗒️Proposed |
-
 
 
 ## Color Picker:
@@ -80,7 +79,7 @@
 | Issue | Description | Status |
 |---|---|---|
 | [#1934](https://github.com/microsoft/PowerToys/issues/1934) | Better support for HEiC image formats | 🗒️Proposed |
-| [#26931](https://github.com/microsoft/PowerToys/issues/26931) | Simple crop to width/height option in image resizer | 🗒️Proposed |
+| [#26931](https://github.com/microsoft/PowerToys/issues/26931) | Simple crop to width/height option in image resizer | ❌Won't Fix |
 
 
 ## Keyboard Manager:
@@ -88,25 +87,25 @@
 | Issue | Description | Status |
 |---|---|---|
 | [#1460](https://github.com/microsoft/PowerToys/issues/1460) | "Multi-Keyboard Support" in the Keyboard Manager | ❌Won't Fix |
-| [#1556](https://github.com/microsoft/PowerToys/issues/1556) | Use KBM to launch keys w/ arguments | 🗒️Proposed |
+| [#1556](https://github.com/microsoft/PowerToys/issues/1556) | Use KBM to launch keys w/ arguments | ✅Implemented |
 | [#1881](https://github.com/microsoft/PowerToys/issues/1881) | Swappable Profiles | 🗒️Proposed |
 | [#3326](https://github.com/microsoft/PowerToys/issues/3326) | Caps Lock as a modifier | 🗒️Proposed |
 | [#3364](https://github.com/microsoft/PowerToys/issues/3364) | Remap Key to Mouse Click | 🗒️Proposed |
-| [#3350](https://github.com/microsoft/PowerToys/issues/3350) | Launch apps with keyboard shortcuts | 🗒️Proposed |
+| [#3350](https://github.com/microsoft/PowerToys/issues/3350) | Launch apps with keyboard shortcuts | ✅Implemented |
 | [#3481](https://github.com/microsoft/PowerToys/issues/3481) | Allow users to have a shortcut not end with a modifier key | 🗒️Proposed |
 | [#3619](https://github.com/microsoft/PowerToys/issues/3619) | Use Tab or Space as modifier key | 🗒️Proposed |
 | [#3826](https://github.com/microsoft/PowerToys/issues/3826) | Support mapping to use certain symbols (Unicode)  | 🗒️Proposed
 | [#3936](https://github.com/microsoft/PowerToys/issues/3936) | Adding ability to input Triple modifier shortcuts | 🗒️Proposed |
 | [#4452](https://github.com/microsoft/PowerToys/issues/4452) | Exporting and loading Key remap file / presets | 🗒️Proposed |
-| [#4467](https://github.com/microsoft/PowerToys/issues/4467) | Keyboard Rebind to ASCII Characters (i.e. Alt + XYZ) | 🗒️Proposed |
-| [#4508](https://github.com/microsoft/PowerToys/issues/4508) | Chord / Dead key support | 🗒️Proposed |
+| [#4508](https://github.com/microsoft/PowerToys/issues/4508) | Chord / Dead key support | ✅Implemented |
 | [#4879](https://github.com/microsoft/PowerToys/issues/4879) | Toggle key for Keyboard Manager | 🗒️Proposed |
 | [#5074](https://github.com/microsoft/PowerToys/issues/5074) | Using KBM to replace text | 🗒️Proposed |
 | [#5670](https://github.com/microsoft/PowerToys/issues/5670) | Remap shortcuts without action keys (i.e. Alt + XYZ) | 🗒️Proposed |
 | [#5722](https://github.com/microsoft/PowerToys/issues/5722) | Allow a remap to engage multiple shortcuts | 🗒️Proposed |
 | [#6756](https://github.com/microsoft/PowerToys/issues/6756) | App-specific remapping for single Keys | 🗒️Proposed |
 | [#6223](https://github.com/microsoft/PowerToys/issues/6223) | Specify multiple targets applications | 🗒️Proposed |
-| [#20445](https://github.com/microsoft/PowerToys/issues/20445) | Keyboard lock (Also in the 🆕PowerToys Section) | 🗒️Proposed |
+| [#6976](https://github.com/microsoft/PowerToys/issues/6976) | Map to custom keys / diacritic character, not just keycode | 🗒️Proposed |
+| [#20445](https://github.com/microsoft/PowerToys/issues/20445) | Keyboard lock (Also in the 🆕PowerToys Section) | ❌Won't Fix |
 
 ## Peek:
 
@@ -138,25 +137,23 @@
 | [#3046](https://github.com/microsoft/PowerToys/issues/3046) | Close windows through WindowWalker | ❌Won't Fix |
 | [#3229](https://github.com/microsoft/PowerToys/issues/3229) | Power Toys Run should remember frequently used apps | ✅Implemented |
 | [#3233](https://github.com/microsoft/PowerToys/issues/3233) | Add settings to only enable currently running apps | 🗒️Proposed |
-| [#3311](https://github.com/microsoft/PowerToys/issues/3311) | Add ability to include/exclude certain drives/folders from PowerToys Run | 🗒️Proposed |
+| [#3311](https://github.com/microsoft/PowerToys/issues/3311) | Add ability to include/exclude certain drives/folders from PowerToys Run | ❌Won't Fix |
 | [#3309](https://github.com/microsoft/PowerToys/issues/3309) | Add dictionary | 🗒️Proposed |
 | [#3245](https://github.com/microsoft/PowerToys/issues/3245) | Be able to launch a web search | ✅Implemented |
 | [#3347](https://github.com/microsoft/PowerToys/issues/3347) | Have special characters to filter/change PowerToys Run behavior | ✅Implemented |
-| [#3311](https://github.com/microsoft/PowerToys/issues/3311) | Add ability to include/exclude certain drives/folders from PowerToys Run | 🗒️Proposed |
-| [#3357](https://github.com/microsoft/PowerToys/issues/3357) | Rethink integration of window walker into launcher | 🗒️Proposed |
+| [#3357](https://github.com/microsoft/PowerToys/issues/3357) | Rethink integration of window walker into launcher | ❌Won't Fix |
 | [#3386](https://github.com/microsoft/PowerToys/issues/3386) | Add control panel applets to Powertoys run | ✅Implemented |
 | [#3540](https://github.com/microsoft/PowerToys/issues/3540) | Power Toys Run: option to change position of the search box | 🗒️Proposed |
 | [#3838](https://github.com/microsoft/PowerToys/issues/3838) | default hotkey conflicts with window menu hotkey | ❌Won't Fix |
 | [#3884](https://github.com/microsoft/PowerToys/issues/3884) | Explicitly start new program instance with modifier key | 🗒️Proposed |
-| [#4203](https://github.com/microsoft/PowerToys/issues/4203) | Allow using a single key as a trigger | 🗒️Proposed |
-| [#4285](https://github.com/microsoft/PowerToys/issues/4285) | Add keyboard shortcuts to execute search result | 🗒️Proposed |
-| [#4599](https://github.com/microsoft/PowerToys/issues/4599) | Add support for time/time zone conversions | 🗒️Proposed |
+| [#3269](https://github.com/microsoft/PowerToys/issues/3269) | Allow using a single key as a trigger | 🗒️Proposed |
+| [#4599](https://github.com/microsoft/PowerToys/issues/4599) | Add support for time/time zone conversions | ✅Implemented |
 | [#4544](https://github.com/microsoft/PowerToys/issues/4544) | Allow for indexing of network drives | 🗒️Proposed |
-| [#4931](https://github.com/microsoft/PowerToys/issues/4931) | Support audio input | 🗒️Proposed |
+| [#4931](https://github.com/microsoft/PowerToys/issues/4931) | Support audio input | ❌Won't Fix |
 | [#4950](https://github.com/microsoft/PowerToys/issues/4950) | Support for Run commands | ✅Implemented |
 | [#5104](https://github.com/microsoft/PowerToys/issues/5104) | Exclude unwanted file extensions | 🗒️Proposed |
 | [#5273](https://github.com/microsoft/PowerToys/issues/5273) | Plugin management section (enable / disable, ...) | ✅Implemented |
-| [#5531](https://github.com/microsoft/PowerToys/issues/5531) | Add possibility to filter running processes | 🗒️Proposed |
+| [#5531](https://github.com/microsoft/PowerToys/issues/5531) | Add possibility to filter running processes | ✅Implemented |
 | [#5712](https://github.com/microsoft/PowerToys/issues/5712) | Search for folders only | 🗒️Proposed |
 
 
@@ -180,8 +177,8 @@
 
 | Issue | Description | Status |
 |---|---|---|
-| [#20312](https://github.com/microsoft/PowerToys/issues/20312) | Customize characters | 🗒️Proposed |
-| [#20393](https://github.com/microsoft/PowerToys/issues/20393) | Customize characters | 🗒️Proposed |
+| [#20312](https://github.com/microsoft/PowerToys/issues/20312) | Add own accented letters and edit the existing ones | 🗒️Proposed |
+| [#20393](https://github.com/microsoft/PowerToys/issues/20393) | Customizing and sorting | 🗒️Proposed |
 | [#20618](https://github.com/microsoft/PowerToys/issues/20618) | ¿ and ¡ with ? and ! keys instead of , | 🗒️Proposed |
 | [#20958](https://github.com/microsoft/PowerToys/issues/20958) | Change activation key | 🗒️Proposed |
 | [#22205](https://github.com/microsoft/PowerToys/issues/22205) | Global enable/disable | 🗒️Proposed |
