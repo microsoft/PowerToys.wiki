@@ -114,6 +114,7 @@
 | [#6976](https://github.com/microsoft/PowerToys/issues/6976) | Map to custom keys / diacritic character, not just keycode | 🗒️Proposed |
 | [#20445](https://github.com/microsoft/PowerToys/issues/20445) | Keyboard lock (Also in the 🆕PowerToys Section) | ❌Won't Fix |
 | [#9919](https://github.com/microsoft/PowerToys/issues/9919) | Enable/Disable individual remaps | 🗒️Proposed |
+| [#12349](https://github.com/microsoft/PowerToys/issues/12349) | Auto-select keymap according to keyboard being typed on | 🗒️Proposed|
 
 
 ## New+
