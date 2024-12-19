@@ -10,6 +10,7 @@
 | Text | [#671](https://github.com/microsoft/PowerToys/issues/671) | Enhanced Clipboard | 🗒️Proposed |
 | Text | [#907](https://github.com/microsoft/PowerToys/issues/907) | Change text Case | 🗒️Proposed |
 | Text | [#1758](https://github.com/microsoft/PowerToys/issues/1758) | Text Snippets | 🗒️Proposed |
+| Text | [#30902](https://github.com/microsoft/PowerToys/issues/30902) | Keyboard Remap to send variables | 🗒️Proposed |
 | Files | [#2686](https://github.com/microsoft/PowerToys/issues/2686) | Convert images | 🗒️Proposed |
 | Files | [#3442](https://github.com/microsoft/PowerToys/issues/3442) | Media converter with ffmpg | 🗒️Proposed |
 | Files | [#3098](https://github.com/microsoft/PowerToys/issues/3098) | Paste as Files | 🗒️Proposed |
@@ -31,6 +32,12 @@
 | System | [#1331](https://github.com/microsoft/PowerToys/issues/1331) | light/dark mode switch based key, on time or sunset/sunrise | 🗒️Proposed |
 | File Explorer | [#33](https://github.com/microsoft/PowerToys/issues/33) | Manage right-click - Customize context menu | 🗒️Proposed |
 | File Explorer | [#356](https://github.com/microsoft/PowerToys/issues/356) | Show folder size in explorer | 🗒️Proposed |
+
+
+## Advanced Paste
+| Issue | Description | Status |
+|---|---|---|
+
 
 ## Always On Top:
 
@@ -106,13 +113,20 @@
 | [#6223](https://github.com/microsoft/PowerToys/issues/6223) | Specify multiple targets applications | 🗒️Proposed |
 | [#6976](https://github.com/microsoft/PowerToys/issues/6976) | Map to custom keys / diacritic character, not just keycode | 🗒️Proposed |
 | [#20445](https://github.com/microsoft/PowerToys/issues/20445) | Keyboard lock (Also in the 🆕PowerToys Section) | ❌Won't Fix |
+| [#9919](https://github.com/microsoft/PowerToys/issues/9919) | Enable/Disable individual remaps | 🗒️Proposed |
+
+
+## New+
+| Issue | Description | Status |
+|---|---|---|
+
 
 ## Peek:
 
 | Issue | Description | Status |
 |---|---|---|
 | [#26143](https://github.com/microsoft/PowerToys/issues/26143) | Use just space | 🗒️Proposed |
-| [#26146](https://github.com/microsoft/PowerToys/issues/26146) | Preview within Zip | 🗒️Proposed |
+| [#26146](https://github.com/microsoft/PowerToys/issues/26146) | Preview files within a Zip | 🗒️Proposed |
 | [#26210](https://github.com/microsoft/PowerToys/issues/26210) | Preview Office Files | ✅Implemented |
 | [#26760](https://github.com/microsoft/PowerToys/issues/26760) | Open unknown files as Text | 🗒️Proposed |
 
@@ -183,4 +197,9 @@
 | [#20958](https://github.com/microsoft/PowerToys/issues/20958) | Change activation key | 🗒️Proposed |
 | [#22205](https://github.com/microsoft/PowerToys/issues/22205) | Global enable/disable | 🗒️Proposed |
 | [#28723](https://github.com/microsoft/PowerToys/issues/28723) | Hold Key, better experience | 🗒️Proposed |
+
+
+## Workspaces
+| Issue | Description | Status |
+|---|---|---|
 
