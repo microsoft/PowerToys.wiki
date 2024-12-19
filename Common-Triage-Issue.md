@@ -31,6 +31,7 @@
 | System | [#119](https://github.com/microsoft/PowerToys/issues/119) | Power Plan Switching (automatic too) | 🗒️Proposed |
 | System | [#1331](https://github.com/microsoft/PowerToys/issues/1331) | light/dark mode switch based key, on time or sunset/sunrise | 🗒️Proposed |
 | File Explorer | [#33](https://github.com/microsoft/PowerToys/issues/33) | Manage right-click - Customize context menu | 🗒️Proposed |
+| File Explorer | [#150](https://github.com/microsoft/PowerToys/issues/150) | Improved file tagging system | 🗒️Proposed |
 | File Explorer | [#356](https://github.com/microsoft/PowerToys/issues/356) | Show folder size in explorer | 🗒️Proposed |
 
 
