@@ -10,6 +10,7 @@
 | Text | [#671](https://github.com/microsoft/PowerToys/issues/671) | Enhanced Clipboard | 🗒️Proposed |
 | Text | [#907](https://github.com/microsoft/PowerToys/issues/907) | Change text Case | 🗒️Proposed |
 | Text | [#1758](https://github.com/microsoft/PowerToys/issues/1758) | Text Snippets | 🗒️Proposed |
+| Text | [#5074](https://github.com/microsoft/PowerToys/issues/5074) | Text Replacement / expander | 🗒️Proposed |
 | Text | [#30902](https://github.com/microsoft/PowerToys/issues/30902) | Keyboard Remap to send variables | 🗒️Proposed |
 | Files | [#2686](https://github.com/microsoft/PowerToys/issues/2686) | Convert images | 🗒️Proposed |
 | Files | [#3442](https://github.com/microsoft/PowerToys/issues/3442) | Media converter with ffmpg | 🗒️Proposed |
