@@ -10,7 +10,7 @@
 
 ## Localization issues
 
-- [Loc issues that need followup](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Loc-Sent+To+Team%22+-label%3AResolution-Fix-Committed+label%3AArea-Localization+label%3AIssue-Translation)
+- [Loc issues that need followup](https://github.com/microsoft/PowerToys/issues?q=is%3Aissue%20is%3Aopen%20-label%3A%22Loc-Sent%20To%20Team%22%20-label%3A%22Resolution-Fix%20Committed%22%20%20label%3AArea-Localization%20label%3AIssue-Translation)
    - [Direct loc template [msft only]](https://aka.ms/gsh_openabug)
 
 ## Watson queries [msft only]
